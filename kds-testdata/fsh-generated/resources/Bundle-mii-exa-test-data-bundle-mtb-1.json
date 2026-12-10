@@ -5499,6 +5499,16 @@
                 "offset": 30
               }
             },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 960,
+                  "code": "mg",
+                  "system": "http://unitsofmeasure.org",
+                  "unit": "mg"
+                }
+              }
+            ],
             "asNeededCodeableConcept": {
               "coding": [
                 {
@@ -5558,6 +5568,11 @@
             "reference": "Condition/mii-exa-test-data-mtb-diagnose-primaertumor-1"
           }
         ],
+        "note": [
+          {
+            "text": "Ausschleichen über 1-2 Wochen"
+          }
+        ],
         "dosageInstruction": [
           {
             "timing": {
@@ -5578,7 +5593,16 @@
                 }
               }
             },
-            "text": "Ausschleichen über 1-2 Wochen"
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 2,
+                  "code": "mg",
+                  "system": "http://unitsofmeasure.org",
+                  "unit": "mg"
+                }
+              }
+            ]
           }
         ],
         "status": "draft",
