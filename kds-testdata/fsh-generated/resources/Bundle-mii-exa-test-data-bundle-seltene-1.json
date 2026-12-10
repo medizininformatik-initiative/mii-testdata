@@ -1352,20 +1352,6 @@
           }
         ],
         "onsetAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "41847000",
-                    "system": "http://snomed.info/sct",
-                    "display": "Adulthood (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
           "value": 28,
           "unit": "years",
           "system": "http://unitsofmeasure.org",
@@ -1571,26 +1557,6 @@
             ]
           }
         ],
-        "abatementAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "41847000",
-                    "system": "http://snomed.info/sct",
-                    "display": "Adulthood (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 29,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        },
         "note": [
           {
             "text": "Beidseitige Linsenluxation, operativ versorgt (Lensektomie mit IOL); seither behoben."
@@ -1620,6 +1586,12 @@
         },
         "onsetAge": {
           "value": 25,
+          "code": "a",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Jahre"
+        },
+        "abatementAge": {
+          "value": 29,
           "code": "a",
           "system": "http://unitsofmeasure.org",
           "unit": "Jahre"
@@ -1742,20 +1714,6 @@
           }
         ],
         "onsetAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "41847000",
-                    "system": "http://snomed.info/sct",
-                    "display": "Adulthood (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
           "value": 28,
           "unit": "years",
           "system": "http://unitsofmeasure.org",
@@ -1927,46 +1885,6 @@
             ]
           }
         ],
-        "onsetAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "255407002",
-                    "system": "http://snomed.info/sct",
-                    "display": "Neonatal (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 2,
-          "code": "wk",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Wochen"
-        },
-        "abatementAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "3658006",
-                    "system": "http://snomed.info/sct",
-                    "display": "Infancy (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 9,
-          "code": "mo",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Monate"
-        },
         "note": [
           {
             "text": "Anamnestisch transienter neonataler Diabetes mellitus, unter Insulintherapie im Saeuglingsalter remittiert."
@@ -1993,6 +1911,18 @@
         },
         "encounter": {
           "reference": "Encounter/mii-exa-test-data-seltene-encounter-1"
+        },
+        "onsetAge": {
+          "value": 2,
+          "code": "wk",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Wochen"
+        },
+        "abatementAge": {
+          "value": 9,
+          "code": "mo",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Monate"
         },
         "recordedDate": "2025-04-15"
       }

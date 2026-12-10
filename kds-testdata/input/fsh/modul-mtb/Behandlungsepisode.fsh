@@ -107,7 +107,6 @@ Description: "Minimal-Variante fuer die MS-Choice-Alternativen abatementDateTime
 * code.coding[icd10-gm].version = "2018"
 * onsetAge = 46 'a'
 * onsetAge.unit = "Jahre"
-* onsetAge.extension[Lebensphase-Beginn].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 * abatementDateTime = "2019-06-30"
 
 // Variante: abgeschlossene Diagnose mit abatementAge (MS-Choice-Variante)
@@ -129,7 +128,6 @@ Description: "Minimal-Variante fuer die MS-Choice-Alternative abatementAge"
 * code.coding[icd10-gm].version = "2015"
 * abatementAge = 45 'a'
 * abatementAge.unit = "Jahre"
-* abatementAge.extension[Lebensphase-Ende].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 
 // Variante: histologische Transformation des EGFR-mutierten Adenokarzinoms in ein
 // kleinzelliges Lungenkarzinom unter TKI-Therapie (Condition.extension:transformationVon)
