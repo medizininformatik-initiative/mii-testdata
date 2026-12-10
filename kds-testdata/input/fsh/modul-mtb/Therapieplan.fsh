@@ -129,6 +129,7 @@ Description: "Test instance for second therapy recommendation (part of combinati
 * dosageInstruction.timing.repeat.boundsDuration.unit = "Tage"
 * dosageInstruction.timing.repeat.when[+] = #MORN
 * dosageInstruction.timing.repeat.offset = 30
+* dosageInstruction.doseAndRate.doseQuantity = 960 'mg' "mg"
 
 Instance: mii-exa-test-data-mtb-therapieempfehlung-3
 InstanceOf: MII_PR_MTB_Therapieempfehlung
@@ -145,11 +146,12 @@ Description: "Test instance for third therapy recommendation (part of combinatio
 * medicationCodeableConcept.coding = $atc#L01EE01 "Trametinib"
 * medicationCodeableConcept.coding.version = "2024"
 * reasonReference[Primaertumor] = Reference(mii-exa-test-data-mtb-diagnose-primaertumor-1)
-* dosageInstruction.text = "Ausschleichen über 1-2 Wochen"
+* note.text = "Ausschleichen über 1-2 Wochen"
 * dosageInstruction.timing.repeat.boundsRange.low = 1 'wk'
 * dosageInstruction.timing.repeat.boundsRange.low.unit = "Wochen"
 * dosageInstruction.timing.repeat.boundsRange.high = 2 'wk'
 * dosageInstruction.timing.repeat.boundsRange.high.unit = "Wochen"
+* dosageInstruction.doseAndRate.doseQuantity = 2 'mg' "mg"
 
 // =============================================================================
 // 37. MII_PR_MTB_Therapieempfehlung_Kombination (RequestGroup, extends Onko)
