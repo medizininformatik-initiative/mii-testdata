@@ -35,11 +35,11 @@ Description: "Onkologie Test Diagnose - Ovarialkarzinom"
 * extension[dueTo].valueCodeableConcept = $SCT#718220008 "Hereditary breast and ovarian cancer syndrome"
 * extension[ReferenzPrimaerdiagnose].valueReference = Reference(mii-exa-test-data-onko-diagnose-2)
 
-// Variante: abgeschlossene Diagnose mit onsetAge (inkl. Lebensphase) und abatementDateTime
+// Variante: abgeschlossene Diagnose mit onsetRange (inkl. Lebensphase) und abatementDateTime
 Instance: mii-exa-test-data-onko-diagnose-2
 InstanceOf: MII_PR_Onko_Diagnose_Primaertumor
 Usage: #example
-Description: "Onkologie Diagnose-Variante - abgeschlossen, onsetAge mit Lebensphase-Beginn und abatementDateTime"
+Description: "Onkologie Diagnose-Variante - abgeschlossen, onsetRange mit Lebensphase-Beginn und abatementDateTime"
 * insert TestDataLabel
 * meta.source = "https://www.charite.de/fhir/kds-testdata"
 * extension[Feststellungsdatum].valueDateTime = "2015-03-01"
@@ -51,8 +51,8 @@ Description: "Onkologie Diagnose-Variante - abgeschlossen, onsetAge mit Lebensph
 * subject = Reference(mii-exa-test-data-onko-patient-1)
 * recordedDate = "2015-03-01"
 // Seit Onkologie 2027.0.0 haengt die Lebensphase am Range-Slice (onsetRange), nicht mehr an onsetAge.
-* onsetRange.low = 50 'a' "Jahre"
-* onsetRange.high = 54 'a' "Jahre"
+* onsetRange.low = 55 'a' "Jahre"
+* onsetRange.high = 59 'a' "Jahre"
 * onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 * abatementDateTime = "2016-06-30"
 // Das invasive Mammakarzinom ist aus dem 2014 diagnostizierten DCIS hervorgegangen
@@ -74,13 +74,16 @@ Description: "Onkologie Diagnose - DCIS (Vorstufe, Ziel der transformationVon-Ex
 * code.text = "Duktales Carcinoma in situ (DCIS), oberer äußerer Quadrant links"
 * subject = Reference(mii-exa-test-data-onko-patient-1)
 * recordedDate = "2014-11-20"
+// Age-Variante ohne Lebensphase (die ist nur an Range zulaessig)
+* onsetAge = 58 'a' "Jahre"
+* abatementAge = 58 'a' "Jahre"
 * bodySite.coding[icd-o-3] = $ICDO3|2019#C50.4 "Oberer äußerer Quadrant der Brust"
 
-// Variante: abgeschlossene Diagnose mit abatementAge
+// Variante: abgeschlossene Diagnose mit abatementRange (inkl. Lebensphase)
 Instance: mii-exa-test-data-onko-diagnose-3
 InstanceOf: MII_PR_Onko_Diagnose_Primaertumor
 Usage: #example
-Description: "Onkologie Diagnose-Variante - abgeschlossen mit abatementAge"
+Description: "Onkologie Diagnose-Variante - abgeschlossen mit abatementRange und Lebensphase-Ende"
 * insert TestDataLabel
 * meta.source = "https://www.charite.de/fhir/kds-testdata"
 * extension[Feststellungsdatum].valueDateTime = "2010-05-01"
@@ -91,8 +94,8 @@ Description: "Onkologie Diagnose-Variante - abgeschlossen mit abatementAge"
 * code.coding[icd10-gm].version = "2010"
 * subject = Reference(mii-exa-test-data-onko-patient-1)
 * recordedDate = "2010-05-01"
-* abatementRange.low = 45 'a' "Jahre"
-* abatementRange.high = 49 'a' "Jahre"
+* abatementRange.low = 50 'a' "Jahre"
+* abatementRange.high = 54 'a' "Jahre"
 * abatementRange.extension[Lebensphase-Ende].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 
 // Previous Tumor Disease

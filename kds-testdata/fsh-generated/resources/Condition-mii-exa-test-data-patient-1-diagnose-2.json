@@ -29,6 +29,34 @@
       "text": "Masernotitis"
     }
   ],
+  "abatementRange": {
+    "extension": [
+      {
+        "url": "http://fhir.de/StructureDefinition/lebensphase",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "code": "41847000",
+              "system": "http://snomed.info/sct",
+              "display": "Adulthood (qualifier value)"
+            }
+          ]
+        }
+      }
+    ],
+    "low": {
+      "value": 45,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    },
+    "high": {
+      "value": 49,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    }
+  },
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/condition-related",
@@ -40,7 +68,7 @@
   "clinicalStatus": {
     "coding": [
       {
-        "code": "active",
+        "code": "resolved",
         "system": "http://terminology.hl7.org/CodeSystem/condition-clinical"
       }
     ]

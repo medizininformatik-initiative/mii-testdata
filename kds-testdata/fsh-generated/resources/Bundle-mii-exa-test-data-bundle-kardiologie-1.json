@@ -180,45 +180,33 @@
         "asserter": {
           "display": "Facharzt fuer Kardiologie"
         },
-        "onsetAge": {
+        "onsetRange": {
           "extension": [
             {
               "url": "http://fhir.de/StructureDefinition/lebensphase",
               "valueCodeableConcept": {
                 "coding": [
                   {
-                    "code": "41847000",
+                    "code": "271872005",
                     "system": "http://snomed.info/sct",
-                    "display": "Adulthood (qualifier value)"
+                    "display": "Old age (qualifier value)"
                   }
                 ]
               }
             }
           ],
-          "value": 51,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        },
-        "abatementAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "41847000",
-                    "system": "http://snomed.info/sct",
-                    "display": "Adulthood (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 51,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
+          "low": {
+            "value": 70,
+            "code": "a",
+            "system": "http://unitsofmeasure.org",
+            "unit": "Jahre"
+          },
+          "high": {
+            "value": 74,
+            "code": "a",
+            "system": "http://unitsofmeasure.org",
+            "unit": "Jahre"
+          }
         },
         "note": [
           {
@@ -256,6 +244,12 @@
         },
         "encounter": {
           "reference": "Encounter/mii-exa-test-data-kardiologie-encounter-1"
+        },
+        "abatementAge": {
+          "value": 70,
+          "code": "a",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Jahre"
         },
         "recordedDate": "2025-03-10"
       }
@@ -453,7 +447,7 @@
         "asserter": {
           "display": "Facharzt fuer Kardiologie"
         },
-        "onsetAge": {
+        "abatementRange": {
           "extension": [
             {
               "url": "http://fhir.de/StructureDefinition/lebensphase",
@@ -468,30 +462,18 @@
               }
             }
           ],
-          "value": 74,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        },
-        "abatementAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "271872005",
-                    "system": "http://snomed.info/sct",
-                    "display": "Old age (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 75,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
+          "low": {
+            "value": 75,
+            "code": "a",
+            "system": "http://unitsofmeasure.org",
+            "unit": "Jahre"
+          },
+          "high": {
+            "value": 79,
+            "code": "a",
+            "system": "http://unitsofmeasure.org",
+            "unit": "Jahre"
+          }
         },
         "note": [
           {
@@ -529,6 +511,12 @@
         },
         "encounter": {
           "reference": "Encounter/mii-exa-test-data-kardiologie-encounter-1"
+        },
+        "onsetAge": {
+          "value": 74,
+          "code": "a",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Jahre"
         },
         "recordedDate": "2025-03-10"
       }
