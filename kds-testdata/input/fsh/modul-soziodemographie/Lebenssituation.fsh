@@ -69,7 +69,7 @@ Description: "Soziodemographie: Betreuung auf Anfrage (Hausnotruf)"
 * insert SddObservationBase
 * code.coding = $sct#224475003
 * code.text = "Betreuungssituation"
-* valueCodeableConcept.coding = $sdd-cs-betreuungssituation#B "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)"
+* valueCodeableConcept.coding = $sdd-cs-betreuungssituation#B "Care on request (e.g. assisted living, home emergency call system)"
 * valueCodeableConcept.text = "Betreuung auf Anfrage, Hausnotruf vorhanden"
 
 // Schwerbehindertenausweis (LOINC 101720-1) mit GdB, Merkzeichen, Gueltigkeit
@@ -86,7 +86,7 @@ Description: "Soziodemographie: Schwerbehindertenausweis mit GdB 60 und Merkzeic
 * valueCodeableConcept.coding[0] = $v2-0136#Y "Yes"
 * valueCodeableConcept.coding[+] = $v2-0532#Y "Yes"
 * component[gradDerBehinderung].valueQuantity = 60 '%' "%"
-* component[merkzeichen].valueCodeableConcept = $sdd-cs-merkzeichen#G "G – erhebliche Gehbehinderung"
+* component[merkzeichen].valueCodeableConcept = $sdd-cs-merkzeichen#G "G – significant impairment of mobility in road traffic"
 * component[gueltigkeitszeitraum].valuePeriod.start = "2022-08-01"
 * component[gueltigkeitszeitraum].valuePeriod.end = "2027-07-31"
 

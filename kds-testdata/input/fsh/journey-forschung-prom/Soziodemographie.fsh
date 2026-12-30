@@ -32,7 +32,7 @@ Description: "Soziodemographie: Baseline-Erhebung Patient 11 (Selbstauskunft zur
 * code.coding[loinc] = $loinc#45970-1
 * code.coding[snomed] = $sct#302147001
 * code.text = "Soziodemographische Datenerhebung"
-* method = $sdd-cs-erhebungsmethode#selbstangabe "Selbstangabe"
+* method = $sdd-cs-erhebungsmethode#selbstangabe "Self-report"
 * hasMember[partnerschaft] = Reference(mii-exa-test-data-patient-11-sdd-partnerschaft-1)
 * hasMember[haushaltsgroesse] = Reference(mii-exa-test-data-patient-11-sdd-haushaltsgroesse-1)
 * hasMember[schulabschluss] = Reference(mii-exa-test-data-patient-11-sdd-schulabschluss-1)
@@ -74,7 +74,7 @@ Description: "Soziodemographie: Hauptschulabschluss (Patient 11)"
 * insert JourneySddBase
 * code.coding = $sct#105421008
 * code.text = "Hoechster allgemeinbildender Schulabschluss"
-* valueCodeableConcept.coding = $sdd-cs-schulabschluss#C "Hauptschulabschluss, Volksschulabschluss oder vergleichbarer Abschluss"
+* valueCodeableConcept.coding = $sdd-cs-schulabschluss#C "secondary general school certificate"
 * valueCodeableConcept.text = "Hauptschulabschluss"
 
 Instance: mii-exa-test-data-patient-11-sdd-schuljahre-1
@@ -93,7 +93,7 @@ Description: "Soziodemographie: abgeschlossene Lehre (Patient 11)"
 * insert JourneySddBase
 * code.coding = $loinc#82589-3
 * code.text = "Hoechster beruflicher Ausbildungsabschluss"
-* valueCodeableConcept.coding = $sdd-cs-ausbildung#C "Lehre (beruflich-betriebliche Berufsausbildung)"
+* valueCodeableConcept.coding = $sdd-cs-ausbildung#C "apprenticeship, vocational training in the dual system"
 * valueCodeableConcept.text = "Abgeschlossene Lehre als Näherin"
 
 Instance: mii-exa-test-data-patient-11-sdd-beschaeftigung-1
@@ -103,7 +103,7 @@ Description: "Soziodemographie: Rentnerin (Patient 11)"
 * insert JourneySddBase
 * code.coding = $loinc#67875-5
 * code.text = "Beschaeftigungsstatus"
-* valueCodeableConcept.coding[lang] = $sdd-cs-beschaeftigungsstatus-lang#G "Rentner:in, Pensionär:in"
+* valueCodeableConcept.coding[lang] = $sdd-cs-beschaeftigungsstatus-lang#G "retired"
 * valueCodeableConcept.text = "Altersrente seit 2023"
 
 Instance: mii-exa-test-data-patient-11-sdd-stellung-1
@@ -113,7 +113,7 @@ Description: "Soziodemographie: zuletzt Arbeiterin (Patient 11)"
 * insert JourneySddBase
 * code.coding = $loinc#85104-8
 * code.text = "Berufliche Stellung"
-* valueCodeableConcept.coding[lang] = $sdd-cs-berufliche-stellung-lang#F "Arbeiter:in (Arbeiter verrichten mehrheitlich körperliche Arbeit)"
+* valueCodeableConcept.coding[lang] = $sdd-cs-berufliche-stellung-lang#F "wage earner (workers who primarily perform physical work)"
 * valueCodeableConcept.text = "Zuletzt Arbeiterin in der Textilfertigung"
 
 Instance: mii-exa-test-data-patient-11-sdd-einkommen-1
@@ -123,7 +123,7 @@ Description: "Soziodemographie: Haushaltsnettoeinkommen 1.000 bis unter 1.500 Eu
 * insert JourneySddBase
 * code.coding = $loinc#98161-3
 * code.text = "Monatliches Nettoeinkommen des Haushalts"
-* valueCodeableConcept.coding = $sdd-cs-einkommen#1000-1500 "1.000 € - unter 1.500 €"
+* valueCodeableConcept.coding = $sdd-cs-einkommen#1000-1500 "1,000 € to less than 1,500 €"
 
 // dataAbsentReason-Varianten: Frage gestellt, Angabe abgelehnt (kein value[x]).
 Instance: mii-exa-test-data-patient-11-sdd-ausbildung-dar-1

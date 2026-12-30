@@ -35,7 +35,7 @@
   ],
   "note": [
     {
-      "text": "CarboTax Schema"
+      "text": "CarboTax Schema; AUC5 i.v. bei Bedarfsanpassung nach Nierenfunktion"
     }
   ],
   "dosage": [
@@ -54,7 +54,16 @@
           "offset": 30
         }
       },
-      "text": "AUC5 i.v. bei Bedarfsanpassung nach Nierenfunktion",
+      "doseAndRate": [
+        {
+          "doseQuantity": {
+            "value": 450,
+            "code": "mg",
+            "system": "http://unitsofmeasure.org",
+            "unit": "mg"
+          }
+        }
+      ],
       "asNeededCodeableConcept": {
         "coding": [
           {

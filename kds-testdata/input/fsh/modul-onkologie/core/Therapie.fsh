@@ -192,13 +192,14 @@ Description: "Onkologie Test Medikation - Carboplatin"
 * effectivePeriod.start = "2021-07-05"
 * effectivePeriod.end = "2021-09-05"
 * partOf[systemischeTherapie] = Reference(mii-exa-test-data-onko-systemische-therapie-1)
-* note.text = "CarboTax Schema"
-* dosage.text = "AUC5 i.v. bei Bedarfsanpassung nach Nierenfunktion"
+* note.text = "CarboTax Schema; AUC5 i.v. bei Bedarfsanpassung nach Nierenfunktion"
 * dosage.asNeededCodeableConcept = $SCT#236423003 "Renal impairment"
 * dosage.timing.repeat.boundsDuration = 8 'wk'
 * dosage.timing.repeat.boundsDuration.unit = "Wochen"
 * dosage.timing.repeat.when[+] = #MORN
 * dosage.timing.repeat.offset = 30
+// AUC5 nach Calvert: 5 x (GFR 65 + 25) = 450 mg
+* dosage.doseAndRate.doseQuantity = 450 'mg' "mg"
 
 // Systemische Therapie Medikation mit UNII (for drugs without ATC)
 Instance: mii-exa-test-data-onko-medikation-3
@@ -213,12 +214,12 @@ Description: "Onkologie Test Medikation - Niraparib (PARP-Inhibitor)"
 * subject = Reference(mii-exa-test-data-onko-patient-1)
 * effectivePeriod.start = "2022-01-25"
 * partOf[systemischeTherapie] = Reference(mii-exa-test-data-onko-systemische-therapie-1)
-* note.text = "Erhaltungstherapie mit PARP-Inhibitor"
-* dosage.text = "Einschleichen über 2-4 Wochen"
+* note.text = "Erhaltungstherapie mit PARP-Inhibitor; Einschleichen über 2-4 Wochen"
 * dosage.timing.repeat.boundsRange.low = 2 'wk'
 * dosage.timing.repeat.boundsRange.low.unit = "Wochen"
 * dosage.timing.repeat.boundsRange.high = 4 'wk'
 * dosage.timing.repeat.boundsRange.high.unit = "Wochen"
+* dosage.doseAndRate.doseQuantity = 200 'mg' "mg"
 
 // ============================================================================
 // Strahlentherapie Bestrahlung (for SearchParameter coverage)

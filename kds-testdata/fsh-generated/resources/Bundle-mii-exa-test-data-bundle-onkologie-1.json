@@ -5436,7 +5436,7 @@
         ],
         "note": [
           {
-            "text": "CarboTax Schema"
+            "text": "CarboTax Schema; AUC5 i.v. bei Bedarfsanpassung nach Nierenfunktion"
           }
         ],
         "dosage": [
@@ -5455,7 +5455,16 @@
                 "offset": 30
               }
             },
-            "text": "AUC5 i.v. bei Bedarfsanpassung nach Nierenfunktion",
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 450,
+                  "code": "mg",
+                  "system": "http://unitsofmeasure.org",
+                  "unit": "mg"
+                }
+              }
+            ],
             "asNeededCodeableConcept": {
               "coding": [
                 {
@@ -5515,7 +5524,7 @@
         ],
         "note": [
           {
-            "text": "Erhaltungstherapie mit PARP-Inhibitor"
+            "text": "Erhaltungstherapie mit PARP-Inhibitor; Einschleichen über 2-4 Wochen"
           }
         ],
         "dosage": [
@@ -5538,7 +5547,16 @@
                 }
               }
             },
-            "text": "Einschleichen über 2-4 Wochen"
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 200,
+                  "code": "mg",
+                  "system": "http://unitsofmeasure.org",
+                  "unit": "mg"
+                }
+              }
+            ]
           }
         ],
         "status": "completed",

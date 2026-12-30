@@ -25,7 +25,7 @@ Description: "Soziodemographie: Berufsausbildung Lehre"
 * insert SddObservationBase
 * code.coding = $loinc#82589-3
 * code.text = "Hoechster beruflicher Ausbildungsabschluss"
-* valueCodeableConcept.coding = $sdd-cs-ausbildung#C "Lehre (beruflich-betriebliche Berufsausbildung)"
+* valueCodeableConcept.coding = $sdd-cs-ausbildung#C "apprenticeship, vocational training in the dual system"
 * valueCodeableConcept.text = "Abgeschlossene Lehre als Industriekauffrau"
 
 // Beschaeftigungsstatus (LOINC 67875-5) - lang-Slice
@@ -36,7 +36,7 @@ Description: "Soziodemographie: Beschaeftigungsstatus Rentnerin (lang-Slice)"
 * insert SddObservationBase
 * code.coding = $loinc#67875-5
 * code.text = "Beschaeftigungsstatus"
-* valueCodeableConcept.coding[lang] = $sdd-cs-beschaeftigungsstatus-lang#G "Rentner:in, Pensionär:in"
+* valueCodeableConcept.coding[lang] = $sdd-cs-beschaeftigungsstatus-lang#G "retired"
 * valueCodeableConcept.text = "Rentnerin"
 
 // Beschaeftigungsstatus (LOINC 67875-5) - minimal-Slice
@@ -47,7 +47,7 @@ Description: "Soziodemographie: Beschaeftigungsstatus Rente (minimal-Slice)"
 * insert SddObservationBase
 * code.coding = $loinc#67875-5
 * code.text = "Beschaeftigungsstatus"
-* valueCodeableConcept.coding[minimal] = $sdd-cs-beschaeftigungsstatus-minimal#C "Rente, Hausfrau/-mann, etc."
+* valueCodeableConcept.coding[minimal] = $sdd-cs-beschaeftigungsstatus-minimal#C "retired, housewife/househusband"
 * valueCodeableConcept.text = "Rente"
 
 // Berufliche Stellung (LOINC 85104-8) - lang-Slice
@@ -58,7 +58,7 @@ Description: "Soziodemographie: Berufliche Stellung Angestellte (lang-Slice)"
 * insert SddObservationBase
 * code.coding = $loinc#85104-8
 * code.text = "Berufliche Stellung"
-* valueCodeableConcept.coding[lang] = $sdd-cs-berufliche-stellung-lang#E "Angestellte:r (Angestellte sind Beschäftigte mit überwiegend geistiger Arbeit/Bürotätigkeiten)"
+* valueCodeableConcept.coding[lang] = $sdd-cs-berufliche-stellung-lang#E "salary earner (employees who predominantly perform intellectual/office work)"
 * valueCodeableConcept.text = "Zuletzt Angestellte"
 
 // Berufliche Stellung (LOINC 85104-8) - minimal-Slice
@@ -69,7 +69,7 @@ Description: "Soziodemographie: Berufliche Stellung Angestellte (minimal-Slice)"
 * insert SddObservationBase
 * code.coding = $loinc#85104-8
 * code.text = "Berufliche Stellung"
-* valueCodeableConcept.coding[minimal] = $sdd-cs-berufliche-stellung-minimal#C "Angestellte"
+* valueCodeableConcept.coding[minimal] = $sdd-cs-berufliche-stellung-minimal#C "salary earner"
 * valueCodeableConcept.text = "Angestellte"
 
 // Monatliches Nettoeinkommen des Haushalts (LOINC 98161-3)
@@ -80,7 +80,7 @@ Description: "Soziodemographie: Haushaltsnettoeinkommen 2.000 bis unter 3.000 Eu
 * insert SddObservationBase
 * code.coding = $loinc#98161-3
 * code.text = "Monatliches Nettoeinkommen des Haushalts"
-* valueCodeableConcept.coding = $sdd-cs-einkommen#2000-3000 "2.000 € - unter 3.000 €"
+* valueCodeableConcept.coding = $sdd-cs-einkommen#2000-3000 "2,000 € to less than 3,000 €"
 
 // Hoechster allgemeinbildender Schulabschluss (SNOMED 105421008)
 Instance: mii-exa-test-data-soziodemographie-schulabschluss-1
@@ -90,7 +90,7 @@ Description: "Soziodemographie: Realschulabschluss"
 * insert SddObservationBase
 * code.coding = $sct#105421008
 * code.text = "Hoechster allgemeinbildender Schulabschluss"
-* valueCodeableConcept.coding = $sdd-cs-schulabschluss#E "Realschulabschluss, Mittlere Reife oder vergleichbarer Abschluss"
+* valueCodeableConcept.coding = $sdd-cs-schulabschluss#E "intermediate school certificate, intermediate school-leaving certificate or equivalent"
 * valueCodeableConcept.text = "Realschulabschluss"
 
 // Anzahl Schuljahre (LOINC 82590-1)

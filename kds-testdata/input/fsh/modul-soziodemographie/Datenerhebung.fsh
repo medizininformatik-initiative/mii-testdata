@@ -14,7 +14,7 @@ Description: "Soziodemographie: Datenerhebung per Selbstauskunft mit allen Einze
 * code.coding[loinc] = $loinc#45970-1
 * code.coding[snomed] = $sct#302147001
 * code.text = "Soziodemographische Datenerhebung"
-* method = $sdd-cs-erhebungsmethode#selbstangabe "Selbstangabe"
+* method = $sdd-cs-erhebungsmethode#selbstangabe "Self-report"
 * hasMember[geburtslandMutter] = Reference(mii-exa-test-data-soziodemographie-geburtsland-mutter-1)
 * hasMember[geburtslandVater] = Reference(mii-exa-test-data-soziodemographie-geburtsland-vater-1)
 * hasMember[partnerschaft] = Reference(mii-exa-test-data-soziodemographie-partnerschaft-1)

@@ -64,9 +64,9 @@ Description: "PRO QuestionnaireResponse: PHQ-9 for Patient 1 (mild depression, s
 * item[=].answer[0].valueCoding = $loinc#LA6573-5 "Somewhat difficult"
 * basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
 // Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
-* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Ambulanter Termin"
 * extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
-* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring / Verlaufskontrolle"
 
 
 // -----------------------------------------------------------------------------
