@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"
     ]
   },
   "category": [
@@ -32,14 +32,14 @@
   "code": {
     "coding": [
       {
-        "code": "251944000",
         "system": "http://snomed.info/sct",
+        "code": "251944000",
         "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Forced expired volume in one second/forced vital capacity ratio (observable entity)"
       },
       {
-        "code": "19926-5",
         "system": "http://loinc.org",
+        "code": "19926-5",
         "display": "FEV1/FVC"
       }
     ]

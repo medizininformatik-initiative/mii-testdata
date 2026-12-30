@@ -2427,11 +2427,11 @@
               },
               {
                 "url": "rekrutierungsziel",
-                "valueInteger": 450
+                "valueUnsignedInt": 450
               },
               {
                 "url": "rekrutierungsstand",
-                "valueInteger": 38
+                "valueUnsignedInt": 38
               },
               {
                 "url": "rekrutierungsstand-genauigkeit",
@@ -3012,7 +3012,7 @@
         "method": {
           "coding": [
             {
-              "code": "selbstauskunft",
+              "code": "selbstangabe",
               "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-erhebungsmethode",
               "display": "Selbstangabe"
             }
@@ -3064,7 +3064,7 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "code": "224083004"
+              "code": "408821002"
             }
           ],
           "text": "Aktuelle Partnerschaft"
@@ -3129,23 +3129,23 @@
         "code": {
           "coding": [
             {
-              "system": "http://loinc.org",
-              "code": "86639-2"
+              "code": "86639-2",
+              "system": "http://loinc.org"
             }
           ],
           "text": "Haushaltsgroesse"
+        },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "1",
+          "value": 1,
+          "unit": "Personen"
         },
         "status": "final",
         "subject": {
           "reference": "Patient/mii-exa-test-data-patient-11"
         },
-        "effectiveDateTime": "2025-02-10",
-        "valueQuantity": {
-          "value": 1,
-          "code": "1",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Personen"
-        }
+        "effectiveDateTime": "2025-02-10"
       }
     },
     {
@@ -3192,7 +3192,7 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "code": "276031006"
+              "code": "105421008"
             }
           ],
           "text": "Hoechster allgemeinbildender Schulabschluss"
@@ -3200,7 +3200,7 @@
         "valueCodeableConcept": {
           "coding": [
             {
-              "code": "3",
+              "code": "C",
               "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schulabschluss",
               "display": "Hauptschulabschluss, Volksschulabschluss oder vergleichbarer Abschluss"
             }
@@ -3263,17 +3263,17 @@
           ],
           "text": "Anzahl Schuljahre"
         },
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "code": "a",
+          "value": 9,
+          "unit": "Jahre"
+        },
         "status": "final",
         "subject": {
           "reference": "Patient/mii-exa-test-data-patient-11"
         },
-        "effectiveDateTime": "2025-02-10",
-        "valueQuantity": {
-          "value": 9,
-          "code": "1",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        }
+        "effectiveDateTime": "2025-02-10"
       }
     },
     {
@@ -3328,7 +3328,7 @@
         "valueCodeableConcept": {
           "coding": [
             {
-              "code": "3",
+              "code": "C",
               "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-ausbildung",
               "display": "Lehre (beruflich-betriebliche Berufsausbildung)"
             }
@@ -3395,7 +3395,7 @@
           "coding": [
             {
               "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-beschaeftigungsstatus-lang",
-              "code": "7",
+              "code": "G",
               "display": "Rentner:in, Pensionär:in"
             }
           ],
@@ -3452,7 +3452,7 @@
           "coding": [
             {
               "system": "http://loinc.org",
-              "code": "67875-5"
+              "code": "85104-8"
             }
           ],
           "text": "Berufliche Stellung"
@@ -3461,7 +3461,7 @@
           "coding": [
             {
               "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-berufliche-stellung-lang",
-              "code": "6",
+              "code": "F",
               "display": "Arbeiter:in (Arbeiter verrichten mehrheitlich körperliche Arbeit)"
             }
           ],
@@ -3493,7 +3493,7 @@
           ],
           "source": "https://www.charite.de/fhir/kds-testdata",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-einkommen"
+            "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-monatliches-einkommen"
           ]
         },
         "category": [
@@ -3527,7 +3527,7 @@
           "coding": [
             {
               "code": "1000-1500",
-              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-einkommen",
+              "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-monatliches-einkommen",
               "display": "1.000 € - unter 1.500 €"
             }
           ]
@@ -3698,9 +3698,9 @@
           }
         ],
         "valueQuantity": {
-          "unit": "1",
+          "unit": "{score}",
           "system": "http://unitsofmeasure.org",
-          "code": "1",
+          "code": "{score}",
           "value": 0.512
         },
         "interpretation": [
@@ -3798,9 +3798,9 @@
           }
         ],
         "valueQuantity": {
-          "unit": "1",
+          "unit": "{score}",
           "system": "http://unitsofmeasure.org",
-          "code": "1",
+          "code": "{score}",
           "value": 45
         },
         "interpretation": [
@@ -4368,9 +4368,9 @@
           }
         ],
         "valueQuantity": {
-          "unit": "1",
+          "unit": "{score}",
           "system": "http://unitsofmeasure.org",
-          "code": "1",
+          "code": "{score}",
           "value": 0.712
         },
         "interpretation": [
@@ -4463,9 +4463,9 @@
           }
         ],
         "valueQuantity": {
-          "unit": "1",
+          "unit": "{score}",
           "system": "http://unitsofmeasure.org",
-          "code": "1",
+          "code": "{score}",
           "value": 60
         },
         "interpretation": [
@@ -4773,9 +4773,9 @@
           }
         ],
         "valueQuantity": {
-          "unit": "1",
+          "unit": "{score}",
           "system": "http://unitsofmeasure.org",
-          "code": "1",
+          "code": "{score}",
           "value": 0.823
         },
         "interpretation": [
@@ -4868,9 +4868,9 @@
           }
         ],
         "valueQuantity": {
-          "unit": "1",
+          "unit": "{score}",
           "system": "http://unitsofmeasure.org",
-          "code": "1",
+          "code": "{score}",
           "value": 70
         },
         "interpretation": [

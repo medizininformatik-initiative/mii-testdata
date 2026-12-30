@@ -45,7 +45,7 @@ Description: "Mikrobio Probe: Sputum (fuer spezifische Mikroskopie auf saeurefes
 * type.coding[sct] = $sct#119334006 "Sputum specimen (specimen)"
 * subject = Reference(mii-exa-test-data-mikrobio-patient-1)
 * extension[probenebene].valueCoding = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene#PRIMÄRPROBE "Primärprobe"
-* extension[infektiositaetsstatus].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
+* extension[biosafety-level].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
 * collection.collectedDateTime = "2026-04-02T07:45:00+02:00"
 * collection.bodySite.coding[sct] = $sct#39607008 "Lung structure (body structure)"
 * collection.quantity = 5 'mL' "mL"
@@ -61,6 +61,12 @@ Description: "Mikrobio Probe: Sputum (fuer spezifische Mikroskopie auf saeurefes
 * request = Reference(mii-exa-test-data-mikrobio-servicerequest-1)
 * note.text = "Morgensputum, makroskopisch purulent; Transport gekuehlt."
 * receivedTime = "2026-04-02T08:15:00+02:00"
+// Zusatz im Behaelter, Fokus, Elternprobe und Zusatz bei der Verarbeitung
+* container.additiveCodeableConcept = http://terminology.hl7.org/CodeSystem/v2-0371#NONE "None"
+* extension[focus].url = "http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus"
+* extension[focus].valueReference = Reference(mii-exa-test-data-mikrobio-substance-nacl-1)
+* parent = Reference(mii-exa-test-data-mikrobio-specimen-1)
+* processing[lagerprozess].additive = Reference(mii-exa-test-data-mikrobio-substance-nacl-1)
 
 // ----------------------------------------------------------------------------
 // Probe (mii-pr-mikrobio-probe): intraoperativ entnommene Gewebeprobe.
@@ -79,7 +85,7 @@ Description: "Mikrobio Probe: intraoperative Kolon-Gewebeprobe zur Erregerdiagno
 * type.coding[sct] = $sct#128159001 "Tissue specimen from colon (specimen)"
 * subject = Reference(mii-exa-test-data-mikrobio-patient-1)
 * extension[probenebene].valueCoding = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene#PRIMÄRPROBE "Primärprobe"
-* extension[infektiositaetsstatus].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
+* extension[biosafety-level].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
 * collection.collectedDateTime = "2026-04-04T09:15:00+02:00"
 * collection.extension[einstellungBlutversorgung].url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung"
 * collection.extension[einstellungBlutversorgung].valueDateTime = "2026-04-04T09:05:00+02:00"
@@ -97,3 +103,14 @@ Description: "Mikrobio Probe: intraoperative Kolon-Gewebeprobe zur Erregerdiagno
 * request = Reference(mii-exa-test-data-mikrobio-servicerequest-1)
 * note.text = "Intraoperative Gewebeprobe bei Verdacht auf Anastomoseninsuffizienz; Abklemmen der Blutversorgung 09:05."
 * receivedTime = "2026-04-04T09:40:00+02:00"
+
+// Spuelloesung der BAL: Fokus der Probe und Zusatz bei der Verarbeitung
+Instance: mii-exa-test-data-mikrobio-substance-nacl-1
+InstanceOf: Substance
+Usage: #example
+Description: "Mikrobiologie Substance: isotone Kochsalzloesung (Spuelloesung der BAL)"
+* insert TestDataLabel
+* meta.source = "https://www.charite.de/fhir/kds-testdata"
+* status = #active
+* code = $sct#387390002 "Sodium chloride"
+* code.text = "Isotone Kochsalzloesung 0,9 %"

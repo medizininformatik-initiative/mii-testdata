@@ -175,6 +175,8 @@ Description: "Genetic Diagnosis: Transienter neonataler Diabetes mellitus (6q24)
 * abatementAge.extension[0].valueCodeableConcept = $sct#3658006 "Infancy (qualifier value)"
 * recordedDate = "2025-04-15"
 * note.text = "Anamnestisch transienter neonataler Diabetes mellitus, unter Insulintherapie im Saeuglingsalter remittiert."
+* code.coding[=].extension[0].url = "http://fhir.de/StructureDefinition/seitenlokalisation"
+* code.coding[=].extension[0].valueCoding = $seitenlokalisation#B "beidseits"
 
 // =============================================================================
 // Symptom Condition 1: Tall stature - ALL 4 code slices + all optional fields

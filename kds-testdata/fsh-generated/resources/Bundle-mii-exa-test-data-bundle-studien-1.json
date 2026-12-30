@@ -330,11 +330,11 @@
               },
               {
                 "url": "rekrutierungsziel",
-                "valueInteger": 200
+                "valueUnsignedInt": 200
               },
               {
                 "url": "rekrutierungsstand",
-                "valueInteger": 87
+                "valueUnsignedInt": 87
               },
               {
                 "url": "rekrutierungsstand-genauigkeit",
@@ -350,6 +350,12 @@
           {
             "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-finanzierung",
             "valueString": "Öffentliche Förderinstitutionen, aus Steuermitteln getragene Institutionen (DFG, BMBF u. a.)"
+          },
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
+            "valueReference": {
+              "reference": "Group/mii-exa-test-data-studien-group-1"
+            }
           }
         ],
         "identifier": [
@@ -402,6 +408,11 @@
           {
             "name": "Kontrollarm",
             "description": "Standardtherapie"
+          }
+        ],
+        "protocol": [
+          {
+            "reference": "PlanDefinition/mii-exa-test-data-studien-plandefinition-1"
           }
         ],
         "title": "Biomarker-basierte Verlaufsprognose endokriner Erkrankungen",
@@ -894,6 +905,39 @@
           }
         ],
         "active": true
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "PlanDefinition/mii-exa-test-data-studien-plandefinition-1"
+      },
+      "fullUrl": "https://www.medizininformatik-initiative.de/PlanDefinition/mii-exa-test-data-studien-plandefinition-1",
+      "resource": {
+        "resourceType": "PlanDefinition",
+        "id": "mii-exa-test-data-studien-plandefinition-1",
+        "meta": {
+          "security": [
+            {
+              "code": "HTEST",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "display": "test health data"
+            }
+          ],
+          "source": "https://www.charite.de/fhir/kds-testdata"
+        },
+        "status": "active",
+        "title": "Studienprotokoll Version 1.0",
+        "type": {
+          "coding": [
+            {
+              "code": "protocol",
+              "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+              "display": "Protocol"
+            }
+          ]
+        },
+        "date": "2024-01-15"
       }
     }
   ],

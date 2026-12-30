@@ -30,6 +30,8 @@ Description: "Symptom Observation: Kopfschmerz mit Begleitsymptom und Schmerzint
 * hasMember = Reference(mii-exa-test-data-symptom-observation-2)
 * component.code = $sct#260864003 "Frequency (attribute)"
 * component.valueString = "Kopfschmerzen an mehr als 15 Tagen pro Monat"
+* performer = Reference(mii-exa-test-data-symptom-patient-1)
+* note.text = "Angabe der Patientin im Anamnesegespraech."
 
 // Observation 2: Schmerzintensitaet (NRS) aus dem digitalen Kopfschmerztagebuch
 Instance: mii-exa-test-data-symptom-observation-2

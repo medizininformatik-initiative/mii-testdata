@@ -33,3 +33,8 @@ Description: "Bundle: Soziodemographie Testdaten Patient-1"
 * insert AddBundleEntry(mii-exa-test-data-soziodemographie-einkommen-1, Observation)
 * insert AddBundleEntry(mii-exa-test-data-soziodemographie-schulabschluss-1, Observation)
 * insert AddBundleEntry(mii-exa-test-data-soziodemographie-schuljahre-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-soziodemographie-betreuungssituation-dar-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-soziodemographie-geburtsland-mutter-dar-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-soziodemographie-geburtsland-vater-dar-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-soziodemographie-soziooekonom-faktoren-dar-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-soziodemographie-vertrauensperson-dar-1, Observation)

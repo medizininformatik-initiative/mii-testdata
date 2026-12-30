@@ -69,6 +69,7 @@ Description: "Onkologie Test Strahlentherapie - Adjuvante Bestrahlung"
 * bodySite.coding[snomed-ct] = $SCT#12921003 "Pelvic structure (body structure)"
 * bodySite.coding[snomed-ct].version = "http://snomed.info/sct/900000000000207008/version/20240201"
 * note.text = "Adjuvante Bestrahlung des Beckens nach Operation."
+* code.coding[ops].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#B "beidseits"
 
 // Systemische Therapie (Chapter 16)
 Instance: mii-exa-test-data-onko-systemische-therapie-1
@@ -104,6 +105,7 @@ Description: "Onkologie Test Systemische Therapie - Neoadjuvante Chemotherapie C
 * bodySite.coding[snomed-ct] = $SCT#15497006 "Ovarian structure (body structure)"
 * bodySite.coding[snomed-ct].version = "http://snomed.info/sct/900000000000207008/version/20240201"
 * note.text = "Neoadjuvante Chemotherapie nach CarboTax-Schema."
+* code.coding[ops].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#B "beidseits"
 
 // Systemische Therapie Medikation - Paclitaxel
 Instance: mii-exa-test-data-onko-medikation-1
@@ -265,6 +267,7 @@ Description: "Onkologie Test Strahlentherapie Bestrahlung - mit allen Dosisangab
 * extension[Dokumentationsdatum].valueDateTime = "2022-03-16"
 * extension[durchfuehrungsabsicht].valueCoding = $SCT#262202000 "Therapeutic"
 * note.text = "Perkutane Bestrahlung des Beckens, 25 Fraktionen à 2 Gy."
+* code.coding[ops].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#B "beidseits"
 
 // ============================================================================
 // Nuklearmedizinische Bestrahlung (Radionuklidtherapie)
@@ -311,3 +314,4 @@ Description: "Onkologie Test Nuklearmedizinische Bestrahlung - Radiojod-Therapie
 * extension[Dokumentationsdatum].valueDateTime = "2022-04-04"
 * extension[durchfuehrungsabsicht].valueCoding = $SCT#262202000 "Therapeutic"
 * note.text = "Radiojodtherapie mit 3700 MBq I-131."
+* code.coding[ops].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#B "beidseits"

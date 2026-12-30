@@ -61,15 +61,14 @@
         "coding": [
           {
             "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-            "code": "gdb",
-            "display": "Grad der Behinderung"
+            "code": "gdb"
           }
         ]
       },
       "valueQuantity": {
-        "value": 60,
-        "code": "%",
         "system": "http://unitsofmeasure.org",
+        "code": "%",
+        "value": 60,
         "unit": "%"
       }
     },
@@ -78,8 +77,7 @@
         "coding": [
           {
             "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-            "code": "merkzeichen",
-            "display": "Merkzeichen"
+            "code": "merkzeichen"
           }
         ]
       },
@@ -94,28 +92,18 @@
       }
     },
     {
+      "valuePeriod": {
+        "start": "2022-08-01",
+        "end": "2027-07-31"
+      },
       "code": {
         "coding": [
           {
             "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-            "code": "gueltig-von",
-            "display": "Gültigkeitszeitraum von"
+            "code": "gueltigkeitszeitraum"
           }
         ]
-      },
-      "valueDateTime": "2022-08-01"
-    },
-    {
-      "code": {
-        "coding": [
-          {
-            "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/CodeSystem/mii-cs-sdd-schwerbehindertenausweis",
-            "code": "gueltig-bis",
-            "display": "Gültigkeitszeitraum bis"
-          }
-        ]
-      },
-      "valueDateTime": "2027-07-31"
+      }
     }
   ],
   "status": "final",

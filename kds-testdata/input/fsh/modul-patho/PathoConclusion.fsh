@@ -53,6 +53,7 @@ Description: "Grouper for all diagnostic conclusion findings in biopsy specimens
 * note.text = "Diagnose auf Basis von Mikroskopie und Immunhistochemie beider Stanzen."
 * specimen = Reference(mii-exa-test-data-patho-specimen-01-slide)
 * bodySite = $sct#41216001 "Prostate"
+* extension[bodyStructure].valueReference = Reference(mii-exa-test-data-patho-body-structure-1)
 
 // Histological Type (ICD-O-3)
 Instance: mii-exa-test-data-patho-histological-type-icdo-3
@@ -452,6 +453,7 @@ Description: "Presence of atypical small acinar proliferation"
 * performer = Reference(mii-exa-test-data-patho-practitioner-1)
 * basedOn = Reference(mii-exa-test-data-patho-request-1)
 * valueCodeableConcept = $sct#373067005 "No (qualifier value)"
+* extension[bodyStructure].valueReference = Reference(mii-exa-test-data-patho-body-structure-1)
 
 // High-grade PIN
 Instance: mii-exa-test-data-patho-high-grade-pin

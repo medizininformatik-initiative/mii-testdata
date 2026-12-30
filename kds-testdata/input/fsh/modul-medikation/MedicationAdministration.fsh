@@ -69,7 +69,7 @@ Description: "MedicationAdministration: Morphin 10 mg oral bei Schmerzen"
 // PZN- und ATC-Codings direkt in der Gabe-Dokumentation
 * medicationCodeableConcept.coding[Pharmazentralnummer] = $pzn#02746517 "MORPHIN Merck Tropfen 0,5 %"
 * medicationCodeableConcept.coding[atcClassDe] = $atc|2023#N02AA01 "Morphin"
-* medicationCodeableConcept.coding[atcClassEn] = $atc-who#N02AA01 "morphine"
+* medicationCodeableConcept.coding[atcClassEn] = $atc-who|2023#N02AA01 "morphine"
 * medicationCodeableConcept.text = "Morphin 10 mg oral"
 * subject = Reference(mii-exa-test-data-patient-2)
 * context = Reference(mii-exa-test-data-patient-2-encounter-1)

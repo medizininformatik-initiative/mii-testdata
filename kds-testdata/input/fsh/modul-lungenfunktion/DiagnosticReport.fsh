@@ -24,12 +24,12 @@ RuleSet: LufuBefundBase
 
 // Spirometrie-Befund
 Instance: mii-exa-test-data-lungenfunktion-spirometrie-befund-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie
 Usage: #example
 Description: "Lungenfunktion Spirometrie-Befund: leichte obstruktive Ventilationsstoerung"
 * insert LufuBefundBase
 * code.coding[sct] = $sct20260701#127783003 "Spirometry (procedure)"
-* code.coding[loinc] = $loinc#18759-1 "Spirometry study"
+* code.coding[+] = $loinc#18759-1 "Spirometry study"
 * effectiveDateTime = "2025-02-18T09:00:00+01:00"
 * result[FEV_FVC] = Reference(mii-exa-test-data-lungenfunktion-fev-fvc-1)
 * result[FEV] = Reference(mii-exa-test-data-lungenfunktion-fev-1)
@@ -48,7 +48,7 @@ Description: "Lungenfunktion Spirometrie-Befund: leichte obstruktive Ventilation
 
 // Bodyplethysmographie-Befund
 Instance: mii-exa-test-data-lungenfunktion-bodyplethysmografie-befund-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie
 Usage: #example
 Description: "Lungenfunktion Bodyplethysmographie-Befund: erhoehter Atemwegswiderstand, leichte Ueberblaehung"
 * insert LufuBefundBase
@@ -79,7 +79,7 @@ Description: "Lungenfunktion Bodyplethysmographie-Befund: erhoehter Atemwegswide
 
 // Diffusions-Befund
 Instance: mii-exa-test-data-lungenfunktion-diffusion-befund-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion
 Usage: #example
 Description: "Lungenfunktion Diffusions-Befund: normale CO-Diffusionskapazitaet"
 * insert LufuBefundBase
@@ -100,7 +100,7 @@ Description: "Lungenfunktion Diffusions-Befund: normale CO-Diffusionskapazitaet"
 
 // Provokationstest-Befund
 Instance: mii-exa-test-data-lungenfunktion-provokationstest-befund-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest
 Usage: #example
 Description: "Lungenfunktion Provokationstest-Befund: positiver Methacholin-Provokationstest"
 * insert LufuBefundBase

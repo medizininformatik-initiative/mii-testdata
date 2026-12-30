@@ -144,6 +144,46 @@
       "linkId": "phq-phq9-difficulty"
     }
   ],
+  "basedOn": [
+    {
+      "reference": "ServiceRequest/mii-exa-test-data-pro-servicerequest-1"
+    }
+  ],
+  "extension": [
+    {
+      "extension": [
+        {
+          "url": "triggerType",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "outpatient-appointment",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Outpatient appointment"
+              }
+            ]
+          }
+        },
+        {
+          "url": "triggerDate",
+          "valueDate": "2024-03-15"
+        },
+        {
+          "url": "purpose",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "monitoring",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Monitoring"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
+    }
+  ],
   "status": "completed",
   "language": "de",
   "subject": {

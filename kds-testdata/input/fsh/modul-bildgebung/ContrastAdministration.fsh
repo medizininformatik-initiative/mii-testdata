@@ -14,7 +14,7 @@ Description: "MedicationAdministration: kontrastmittelgabe"
 // medicationCodeableConcept-Variante: Kontrastmittel mit PZN- und ATC-Codings
 * medicationCodeableConcept.coding[Pharmazentralnummer] = $pzn#01309008 "Ultravist 300 Injektionsloesung"
 * medicationCodeableConcept.coding[atcClassDe] = $atc|2024#V08AB05 "Iopromid"
-* medicationCodeableConcept.coding[atcClassEn] = $atc-who#V08AB05 "iopromide"
+* medicationCodeableConcept.coding[atcClassEn] = $atc-who|2023#V08AB05 "iopromide"
 * medicationCodeableConcept.text = "Iopromid 300 mg Iod/mL Injektionsloesung"
 * context = Reference(mii-exa-test-data-bildgebung-encounter-1)
 * effectivePeriod.end = "2024-07-19T12:22:45+02:00"
@@ -48,7 +48,7 @@ Description: "MedicationAdministration: NaCl-Nachspuelung nach Kontrastmittelgab
 * category = $medication-admin-category#inpatient "Inpatient"
 * subject = Reference(mii-exa-test-data-bildgebung-patient-1)
 * medicationCodeableConcept.coding[atcClassDe] = $atc|2024#B05XA03 "Natriumchlorid"
-* medicationCodeableConcept.coding[atcClassEn] = $atc-who#B05XA03 "sodium chloride"
+* medicationCodeableConcept.coding[atcClassEn] = $atc-who|2023#B05XA03 "sodium chloride"
 * medicationCodeableConcept.text = "Natriumchlorid 0,9 % Injektionsloesung (Nachspuelung)"
 * context = Reference(mii-exa-test-data-bildgebung-encounter-1)
 * effectivePeriod.start = "2024-07-19T12:22:45+02:00"

@@ -36,9 +36,9 @@
     }
   ],
   "valueQuantity": {
-    "unit": "1",
+    "unit": "{score}",
     "system": "http://unitsofmeasure.org",
-    "code": "1",
+    "code": "{score}",
     "value": 3
   },
   "method": {
@@ -72,14 +72,52 @@
     {
       "url": "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical",
       "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity"
+    },
+    {
+      "extension": [
+        {
+          "url": "triggerType",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "outpatient-appointment",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Outpatient appointment"
+              }
+            ]
+          }
+        },
+        {
+          "url": "triggerDate",
+          "valueDate": "2024-03-15"
+        },
+        {
+          "url": "purpose",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "monitoring",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Monitoring"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
+    }
+  ],
+  "basedOn": [
+    {
+      "reference": "ServiceRequest/mii-exa-test-data-pro-servicerequest-1"
     }
   ],
   "code": {
     "coding": [
       {
         "system": "http://loinc.org",
-        "code": "75261-8",
-        "display": "How intense was your average pain in the past 7 days [PROMIS]"
+        "code": "61583-1",
+        "display": "How would you rate your pain on average in past 7 days [PROMIS]"
       }
     ]
   },
@@ -87,5 +125,8 @@
   "subject": {
     "reference": "Patient/mii-exa-test-data-pro-patient-1"
   },
-  "effectiveDateTime": "2024-03-15T11:30:00+01:00"
+  "effectiveDateTime": "2024-03-15T11:30:00+01:00",
+  "encounter": {
+    "reference": "Encounter/mii-exa-test-data-pro-encounter-1"
+  }
 }

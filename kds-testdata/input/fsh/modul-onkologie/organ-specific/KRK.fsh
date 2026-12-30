@@ -38,6 +38,7 @@ Description: "Onkologie Test KRK Operation - Anteriore Resektion"
 * note.text = "Tiefe anteriore Rektumresektion mit protektivem Enterostoma."
 * outcome = $mii-cs-onko-residualstatus#R0 "Kein Residualtumor"
 * partOf = Reference(mii-exa-test-data-onko-systemische-therapie-1)
+* code.coding[ops].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#B "beidseits"
 
 // Abstand Tumor Anokutanlinie
 Instance: mii-exa-test-data-onko-krk-abstand-anokutan-1

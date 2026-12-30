@@ -52,6 +52,7 @@ Description: "Gruppierung der intraoperativen Beobachtungen (Schnellschnitt)"
 * bodySite = $sct#41216001 "Prostate"
 * derivedFrom[attached-image] = Reference(mii-exa-test-data-patho-image-1)
 * derivedFrom[dicom-image] = Reference(mii-exa-test-data-patho-imaging-study-1)
+* extension[bodyStructure].valueReference = Reference(mii-exa-test-data-patho-body-structure-1)
 
 // ----------------------------------------------------------------------------
 // Zusätzliche Beobachtung (Immunhistochemie p63) + Grouper
@@ -101,6 +102,7 @@ Description: "Gruppierung der zusätzlichen Beobachtungen (Immunhistochemie)"
 * bodySite = $sct#41216001 "Prostate"
 * derivedFrom[attached-image] = Reference(mii-exa-test-data-patho-image-1)
 * derivedFrom[dicom-image] = Reference(mii-exa-test-data-patho-imaging-study-1)
+* extension[bodyStructure].valueReference = Reference(mii-exa-test-data-patho-body-structure-1)
 
 // ImagingStudy (Ziel der dicom-image-Referenzen der Grouper und des Reports)
 Instance: mii-exa-test-data-patho-imaging-study-1

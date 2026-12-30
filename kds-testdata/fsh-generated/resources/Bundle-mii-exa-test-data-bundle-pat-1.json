@@ -223,6 +223,29 @@
               }
             ],
             "url": "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender"
+          },
+          {
+            "extension": [
+              {
+                "url": "value",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "code": "male-typical",
+                      "system": "http://terminology.hl7.org/CodeSystem/sex-parameter-for-clinical-use",
+                      "display": "Apply male-typical setting or reference range"
+                    }
+                  ]
+                }
+              },
+              {
+                "valuePeriod": {
+                  "start": "2024-02-14"
+                },
+                "url": "period"
+              }
+            ],
+            "url": "http://hl7.org/fhir/StructureDefinition/patient-sexParameterForClinicalUse"
           }
         ],
         "link": [
@@ -2080,10 +2103,10 @@
           {
             "extension": [
               {
-                "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+                "url": "http://fhir.de/StructureDefinition/WirkstofftypEX",
                 "valueCoding": {
                   "code": "IN",
-                  "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+                  "system": "http://fhir.de/CodeSystem/WirkstofftypCS",
                   "display": "ingredient"
                 }
               },
@@ -2509,7 +2532,8 @@
         "authoredOn": "2024-02-16T08:37:00+01:00",
         "requester": {
           "reference": "Practitioner/mii-exa-test-data-practitioner-physician-1"
-        }
+        },
+        "doNotPerform": false
       }
     },
     {
@@ -2879,6 +2903,7 @@
             {
               "system": "http://www.whocc.no/atc",
               "code": "B01AC06",
+              "version": "2023",
               "display": "acetylsalicylic acid"
             }
           ],

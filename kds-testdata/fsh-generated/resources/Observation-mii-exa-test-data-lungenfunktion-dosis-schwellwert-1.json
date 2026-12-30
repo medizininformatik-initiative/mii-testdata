@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"
     ]
   },
   "category": [
@@ -29,21 +29,6 @@
       "reference": "MedicationAdministration/mii-exa-test-data-lungenfunktion-dosis-gabe-2"
     }
   ],
-  "code": {
-    "coding": [
-      {
-        "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-        "code": "1376040001",
-        "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
-      },
-      {
-        "system": "http://loinc.org",
-        "code": "65866-6",
-        "display": "Methacholine [Mass] of Dose"
-      }
-    ]
-  },
   "interpretation": [
     {
       "coding": [
@@ -55,6 +40,16 @@
       ]
     }
   ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "1376040001",
+        "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
+      }
+    ]
+  },
   "status": "final",
   "subject": {
     "reference": "Patient/mii-exa-test-data-lungenfunktion-patient-1"

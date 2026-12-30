@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"
     ]
   },
   "category": [
@@ -33,13 +33,13 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "251952002",
-        "display": "Transfer coefficient (respiratory measure) (observable entity)"
+        "display": "Transfer coefficient (respiratory measure) (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       },
       {
-        "code": "19916-6",
         "system": "http://loinc.org",
+        "code": "19916-6",
         "display": "Diffusion capacity/Alveolar volume"
       }
     ]

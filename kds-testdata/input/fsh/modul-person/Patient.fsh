@@ -71,6 +71,9 @@ Description: "Patient: Patient-1"
       * valueCoding = http://fhir.de/sid/destatis/ags#11000000
   * postalCode = "13051"
   * country = "DE"
+// Geschlechtsparameter fuer die klinische Anwendung (Referenzbereiche, Dosierung)
+* extension[sexParameterForClinicalUse].extension[value].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/sex-parameter-for-clinical-use#male-typical "Apply male-typical setting or reference range"
+* extension[sexParameterForClinicalUse].extension[period].valuePeriod.start = "2024-02-14"
 
 // Patient-2
 Instance: mii-exa-test-data-patient-2

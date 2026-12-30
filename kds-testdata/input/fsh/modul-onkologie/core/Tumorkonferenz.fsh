@@ -128,6 +128,7 @@ Description: "Onkologie Test Therapieempfehlung Medikation - Carboplatin"
 * reasonCode = $ICD10GM|2021#C56 "Bösartige Neubildung des Ovars"
 * requester = Reference(mii-exa-test-data-organization-charite)
 * substitution.allowedBoolean = false
+* doNotPerform = false
 
 // Second Therapieempfehlung Medikation
 Instance: mii-exa-test-data-onko-therapieempfehlung-medikation-2

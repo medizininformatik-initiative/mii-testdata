@@ -51,6 +51,7 @@ Description: "Onkologie Test Fernmetastasen - Leber"
 * valueCodeableConcept.coding = $mii-cs-onko-fernmetastasen#HEP "Leber"
 * focus = Reference(mii-exa-test-data-onko-diagnose-1)
 * bodySite = $SCT#10200004 "Liver structure (body structure)"
+* bodySite.coding[icd-o-3] = $ICDO3|2019#C22.0 "Leber"
 
 // Allgemeiner Leistungszustand ECOG (Chapter 12)
 Instance: mii-exa-test-data-onko-ecog-1

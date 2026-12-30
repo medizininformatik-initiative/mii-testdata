@@ -29,24 +29,24 @@ Description: "Soziodemographie: Geburtsland des Vaters (Deutschland)"
 * valueCodeableConcept.coding = $iso3166#DE
 * valueCodeableConcept.text = "Deutschland"
 
-// Aktuelle Partnerschaft (SNOMED 224083004)
+// Aktuelle Partnerschaft (SNOMED 408821002)
 Instance: mii-exa-test-data-soziodemographie-partnerschaft-1
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-partnerschaft
 Usage: #example
 Description: "Soziodemographie: Aktuelle Partnerschaft vorhanden"
 * insert SddObservationBase
-* code.coding = $sct#224083004
+* code.coding = $sct#408821002
 * code.text = "Aktuelle Partnerschaft"
 * valueCodeableConcept.coding = $v2-0136#Y "Yes"
 * valueCodeableConcept.text = "Ja, verheiratet"
 
-// Vertrauensperson (SNOMED 445091000124106)
+// Vertrauensperson (SNOMED 405076007)
 Instance: mii-exa-test-data-soziodemographie-vertrauensperson-1
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-vertrauensperson
 Usage: #example
 Description: "Soziodemographie: Vertrauensperson vorhanden"
 * insert SddObservationBase
-* code.coding = $sct#445091000124106
+* code.coding = $sct#405076007
 * code.text = "Vertrauensperson vorhanden"
 * valueCodeableConcept.coding = $v2-0136#Y "Yes"
 * valueCodeableConcept.text = "Ja, der Ehemann"
@@ -61,15 +61,15 @@ Description: "Soziodemographie: Haushaltsgroesse 2 Personen"
 * code.text = "Haushaltsgroesse"
 * valueQuantity = 2 '1' "Personen"
 
-// Betreuungssituation (SNOMED 305060004)
+// Betreuungssituation (SNOMED 224475003)
 Instance: mii-exa-test-data-soziodemographie-betreuungssituation-1
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-betreuungssituation
 Usage: #example
 Description: "Soziodemographie: Betreuung auf Anfrage (Hausnotruf)"
 * insert SddObservationBase
-* code.coding = $sct#305060004
+* code.coding = $sct#224475003
 * code.text = "Betreuungssituation"
-* valueCodeableConcept.coding = $sdd-cs-betreuungssituation#2 "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf) "
+* valueCodeableConcept.coding = $sdd-cs-betreuungssituation#B "Betreuung auf Anfrage (z. B. betreutes Wohnen, Hausnotruf)"
 * valueCodeableConcept.text = "Betreuung auf Anfrage, Hausnotruf vorhanden"
 
 // Schwerbehindertenausweis (LOINC 101720-1) mit GdB, Merkzeichen, Gueltigkeit
@@ -87,16 +87,11 @@ Description: "Soziodemographie: Schwerbehindertenausweis mit GdB 60 und Merkzeic
 * valueCodeableConcept.coding[+] = $v2-0532#Y "Yes"
 * component[gradDerBehinderung].valueQuantity = 60 '%' "%"
 * component[merkzeichen].valueCodeableConcept = $sdd-cs-merkzeichen#G "G – erhebliche Gehbehinderung"
-* component[gueltigVon].valueDateTime = "2022-08-01"
-* component[gueltigBis].valueDateTime = "2027-07-31"
+* component[gueltigkeitszeitraum].valuePeriod.start = "2022-08-01"
+* component[gueltigkeitszeitraum].valuePeriod.end = "2027-07-31"
 
 // dataAbsentReason-Variante: Frage nach Schwerbehindertenausweis nicht beantwortet.
-// Nur hier moeglich: bei mii-pr-sdd-betreuungssituation, -haushaltsgroesse,
-// -partnerschaft und -vertrauensperson ist value[x] auf 1..1 gesetzt, waehrend
-// dataAbsentReason als MS gefuehrt wird. obs-6 ("dataAbsentReason SHALL only be
-// present if value[x] is not present") macht eine DAR-Instanz dort strukturell
-// unmoeglich — der MS-Knoten bleibt in diesen vier Profilen offen.
-// Upstream-Widerspruch, Kandidat fuer Ballot-Feedback (Fix: value[x] auf 0..1).
+// Weitere Varianten fuer die uebrigen Profile: DataAbsentReason.fsh.
 Instance: mii-exa-test-data-soziodemographie-schwerbehindertenausweis-3
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-soziodemographie/StructureDefinition/mii-pr-sdd-schwerbehindertenausweis
 Usage: #example

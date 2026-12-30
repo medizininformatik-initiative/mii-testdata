@@ -25,8 +25,8 @@ Description: "ResearchStudy: MII-BIOMARKER-2024 - Biomarker bei endokrinen Erkra
 * extension[Eligibility].valueReference = Reference(mii-exa-test-data-studien-group-1)
 * extension[Akronym].valueString = "MII-BIOMARKER-2024"
 * extension[Rekrutierung].extension[rekrutierungsstart].valueDate = "2024-01-15"
-* extension[Rekrutierung].extension[rekrutierungsziel].valueInteger = 200
-* extension[Rekrutierung].extension[rekrutierungsstand].valueInteger = 87
+* extension[Rekrutierung].extension[rekrutierungsziel].valueUnsignedInt = 200
+* extension[Rekrutierung].extension[rekrutierungsstand].valueUnsignedInt = 87
 * extension[Rekrutierung].extension[rekrutierungsstand-genauigkeit].valueString = "exakt"
 * extension[Rekrutierung].extension[rekrutierungsstand-datum].valueDate = "2024-07-01"
 * extension[Finanzierung].valueString = "Öffentliche Förderinstitutionen, aus Steuermitteln getragene Institutionen (DFG, BMBF u. a.)"
@@ -49,3 +49,17 @@ Description: "ResearchStudy: MII-BIOMARKER-2024 - Biomarker bei endokrinen Erkra
 * arm[0].description = "Biomarker-gesteuerte Therapieanpassung"
 * arm[1].name = "Kontrollarm"
 * arm[1].description = "Standardtherapie"
+* extension[RecruitmentEligibility].valueReference = Reference(mii-exa-test-data-studien-group-1)
+* protocol = Reference(mii-exa-test-data-studien-plandefinition-1)
+
+// Studienprotokoll (protocol-Ziel der Studie)
+Instance: mii-exa-test-data-studien-plandefinition-1
+InstanceOf: PlanDefinition
+Usage: #example
+Description: "Studie PlanDefinition: Studienprotokoll (Visitenplan) der Beispielstudie"
+* insert TestDataLabel
+* meta.source = "https://www.charite.de/fhir/kds-testdata"
+* status = #active
+* title = "Studienprotokoll Version 1.0"
+* type = http://terminology.hl7.org/CodeSystem/plan-definition-type#protocol "Protocol"
+* date = "2024-01-15"

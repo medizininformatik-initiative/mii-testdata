@@ -43,7 +43,7 @@
       }
     ]
   },
-  "abatementAge": {
+  "abatementRange": {
     "extension": [
       {
         "valueCodeableConcept": {
@@ -58,10 +58,18 @@
         "url": "http://fhir.de/StructureDefinition/lebensphase"
       }
     ],
-    "value": 48,
-    "code": "a",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Jahre"
+    "low": {
+      "value": 45,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    },
+    "high": {
+      "value": 49,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    }
   },
   "category": [
     {

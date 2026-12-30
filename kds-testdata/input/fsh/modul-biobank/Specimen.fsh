@@ -99,7 +99,7 @@ Description: "Specimen: Gewebeprobe aus dem Kolon"
 * collection.extension[einstellungBlutversorgung].url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung"
 * collection.extension[einstellungBlutversorgung].valueDateTime = "2022-03-24T12:30:00+01:00"
 * collection.bodySite.coding[sct] = $sct#71854001 "Colon structure (body structure)"
-* collection.bodySite.coding[icd-o-3] = $icd-o-3#C18.9 "Colon"
+* collection.bodySite.coding[icd-o-3] = $icd-o-3|2019#C18.9 "Colon"
 * identifier.system = "https://www.charite.de/fhir/sid/Bioproben"
 * identifier.value = "BP_000002"
 * status = #available
@@ -625,7 +625,7 @@ Description: "Specimen (Core): DNA-Probe, extrahiert aus dem EDTA-Blut von Bioba
 * meta.source = "https://www.charite.de/fhir/kds-testdata"
 // Probenebene und Infektiositaetsstatus (SpecimenCore-Extensions)
 * extension[probenebene].valueCoding = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene#ALIQUOT "Aliquot"
-* extension[infektiositaetsstatus].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
+* extension[biosafety-level].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
 * identifier.system = "https://www.charite.de/fhir/sid/Bioproben"
 * identifier.value = "BP_000021"
 * status = #available
@@ -702,7 +702,7 @@ Description: "Specimen (Core): Umgebungsabstrich aus dem CO2-Inkubator der Zellk
 * insert TestDataLabel
 * meta.source = "https://www.charite.de/fhir/kds-testdata"
 * extension[probenebene].valueCoding = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene#PRIMÄRPROBE "Primärprobe"
-* extension[infektiositaetsstatus].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
+* extension[biosafety-level].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
 * extension[focus].url = "http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus"
 * extension[focus].valueReference = Reference(mii-exa-test-data-biobank-device-inkubator-1)
 * identifier.system = "https://www.charite.de/fhir/sid/Bioproben"

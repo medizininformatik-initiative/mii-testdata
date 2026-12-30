@@ -45,6 +45,11 @@ Description: "Mikrobio: Allgemeine Kultur (Blutkultur) — positiv"
 * device = Reference(mii-exa-test-data-mikrobio-device-bactec-1)
 * device.identifier.system = "https://www.charite.de/fhir/sid/device-identifier"
 * device.identifier.value = "BACTEC-001"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 // ----------------------------------------------------------------------------
 // 2. Spezifische Bestimmung — S. aureus Identifikation
@@ -92,6 +97,13 @@ Description: "Mikrobio: Spezifische Bestimmung — S. aureus identifiziert"
 * basedOn = Reference(mii-exa-test-data-mikrobio-servicerequest-1)
 * code.coding.version = "2.80"
 * valueCodeableConcept.coding.version = "http://snomed.info/sct/900000000000207008/version/20250401"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
+* component[menge].code = $sct#103392008 "Semi-quantitative value (qualifier value)"
+* component[menge].valueCodeableConcept = $sct#441517005 "Present two plus out of three plus (qualifier value)"
 
 // ----------------------------------------------------------------------------
 // 3. Allgemeine Bestimmung — Erreger-Nachweis (qualitativ)
@@ -136,6 +148,13 @@ Description: "Mikrobio: Allgemeine Bestimmung — Bakterien-Nachweis"
 * device = Reference(mii-exa-test-data-mikrobio-device-maldi-1)
 * device.identifier.system = "https://www.charite.de/fhir/sid/device-identifier"
 * device.identifier.value = "MALDI-TOF-001"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
+* component[menge].code = $sct#103392008 "Semi-quantitative value (qualifier value)"
+* component[menge].valueCodeableConcept = $sct#441517005 "Present two plus out of three plus (qualifier value)"
 
 // ----------------------------------------------------------------------------
 // 4. Mikroskopie — Gram-positive Kokken in Haufen
@@ -184,6 +203,11 @@ Description: "Mikrobio: Mikroskopie — Gram-positive Kokken in Haufen"
 * device.identifier.value = "MIKROSKOP-001"
 * component[menge].code = $sct#103392008 "Semi-quantitative value (qualifier value)"
 * component[menge].valueCodeableConcept = $sct#441517005 "Present two plus out of three plus (qualifier value)"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 // ----------------------------------------------------------------------------
 // 5. Keimzahl — Quantitative Urinkultur (E. coli, signifikant)
@@ -404,6 +428,11 @@ Description: "Mikrobio: Resistenzkategorie-Status — MRSA-Status positiv"
 * valueCodeableConcept.coding.version = "http://snomed.info/sct/900000000000207008/version/20250401"
 * derivedFrom = Reference(mii-exa-test-data-mikrobio-resistenzmechanismen-1)
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 // ----------------------------------------------------------------------------
 // 9. MRGN-Klasse — E. coli (2MRGN)
@@ -448,6 +477,11 @@ Description: "Mikrobio: MRGN-Klasse 3MRGN (E. coli)"
 * interpretation = $v3-ObservationInterpretation#R "Resistant"
 * method.coding = $sct#14788002 "Antimicrobial susceptibility test (procedure)"
 * method.coding.display = "Antimicrobial susceptibility test (procedure)"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 // ----------------------------------------------------------------------------
 // 10. Resistenzmechanismen / Determinanten — mecA-Gen
@@ -543,6 +577,11 @@ Description: "Mikrobio: Virulenzfaktor PVL nicht nachgewiesen"
 * basedOn = Reference(mii-exa-test-data-mikrobio-servicerequest-1)
 * code.coding.version = "2.80"
 * valueCodeableConcept.coding.version = "http://snomed.info/sct/900000000000207008/version/20250401"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 // ----------------------------------------------------------------------------
 // 12. Antigen-/Antikörper-Bestimmung (quantitativ)
@@ -868,6 +907,11 @@ Description: "Mikrobio: Bartlett-Score (verwertbar)"
 * device = Reference(mii-exa-test-data-mikrobio-device-mikroskop-1)
 * device.identifier.system = "https://www.charite.de/fhir/sid/device-identifier"
 * device.identifier.value = "MIKROSKOP-001"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 // ----------------------------------------------------------------------------
 // 18. Nugent-Score
@@ -1017,3 +1061,9 @@ Description: "Mikrobio: Spezifische Mikroskopie — saeurefeste Staebchen im Spu
 * extension[=].extension[=].valueReference = Reference(mii-exa-test-data-mikrobio-mikroskopie-1)
 * extension[=].extension[+].url = "type"
 * extension[=].extension[=].valueCode = #reflex
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
+* modifierExtension[interpretationsbeeinflussendeEigenschaft].valueCoding = $sct#118128002 "Specimen hemolyzed"

@@ -1060,6 +1060,11 @@ Description: "Mikrobio: resistenzmechanismen-determinanten — Alt-Variante zur 
 * method.coding.display = "Molecular genetics technique (qualifier value)"
 * interpretation = $v3-ObservationInterpretation#A "Abnormal"
 * note[+].text = "Alt-Variante zur MS-Coverage (resistenzmechanismen-determinanten)"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 Instance: mii-exa-test-data-mikrobio-resistenz-mech-dar-1
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-resistenzmechanismen-determinanten
@@ -1377,6 +1382,11 @@ Description: "Mikrobio: voraussichtliche-empfindlichkeit — Alt-Variante zur MS
 * method.coding.display = "Genotype determination technique (qualifier value)"
 * interpretation = $v3-ObservationInterpretation#A "Abnormal"
 * note[+].text = "Alt-Variante zur MS-Coverage (voraussichtliche-empfindlichkeit)"
+// Referenzbereich: erwarteter Normalbefund
+* referenceRange.type = $referencerange-meaning#normal "Normal Range"
+* referenceRange.low = 0 '1' "1"
+* referenceRange.high = 0 '1' "1"
+* referenceRange.text = "Kein Nachweis / unauffaellig"
 
 Instance: mii-exa-test-data-mikrobio-voraus-empf-dar-1
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-voraussichtliche-empfindlichkeit
@@ -1450,3 +1460,45 @@ Description: "Mikrobio: empfindlichkeit — SIR-Ergebnis als valueCodeableConcep
 * method.coding = $sct#14788002 "Antimicrobial susceptibility test (procedure)"
 * note[+].text = "SIR-Kategorisierung nach EUCAST-Grenzwerten."
 
+// Keimzahl als semiquantitatives Ergebnis (value[x]:valueCodeableConcept)
+Instance: mii-exa-test-data-mikrobio-keimzahl-sq-1
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-mikrobio/StructureDefinition/mii-pr-mikrobio-keimzahl
+Usage: #example
+Description: "Mikrobiologie Keimzahl: semiquantitatives Ergebnis (valueCodeableConcept)"
+* insert TestDataLabel
+* meta.source = "https://www.charite.de/fhir/mikrobiologie-lab-system"
+* identifier[analyseBefundCode].type.coding[observationInstanceV2] = $v2-0203#OBI
+* identifier[analyseBefundCode].system = "https://www.charite.de/fhir/sid/test-lab-results"
+* identifier[analyseBefundCode].value = "keimzahl-sq-1"
+* identifier[analyseBefundCode].assigner.identifier.system = "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
+* identifier[analyseBefundCode].assigner.identifier.value = "DIZ-CHA"
+* status = #final
+* category[observation-category] = $observation-category#laboratory
+* category[mibi-category] = $v2-0074#MB "Microbiology"
+* subject = Reference(mii-exa-test-data-mikrobio-patient-1)
+* subject.identifier.system = "https://www.charite.de/fhir/sid/patientenidentifikation"
+* subject.identifier.value = "MIKROBIO-TEST-001"
+* encounter = Reference(mii-exa-test-data-mikrobio-encounter-1)
+* encounter.identifier.system = "https://www.charite.de/fhir/sid/encounter-identifier"
+* encounter.identifier.value = "MIKROBIO-ENC-001"
+* effectiveDateTime = "2026-04-05T10:00:00+02:00"
+* effectiveDateTime.extension[+].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/QuelleKlinischesBezugsdatum"
+* effectiveDateTime.extension[=].valueCoding = $sct#399445004 "Specimen collection date (observable entity)"
+* issued = "2026-04-05T11:00:00+02:00"
+* specimen = Reference(mii-exa-test-data-mikrobio-specimen-1)
+* specimen.identifier.system = "https://www.charite.de/fhir/sid/Probennummer"
+* specimen.identifier.value = "BLOOD-CULT-001"
+* modifierExtension[interpretationsbeeinflussendeEigenschaft].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft"
+* modifierExtension[interpretationsbeeinflussendeEigenschaft].valueCoding = $sct#118127007 "Specimen lipemic (finding)"
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.triggeredBy"
+* extension[=].extension[+].url = "observation"
+* extension[=].extension[=].valueReference = Reference(mii-exa-test-data-mikrobio-allgemeine-kultur-1)
+* extension[=].extension[+].url = "type"
+* extension[=].extension[=].valueCode = #repeat
+* code.coding = $loinc#49223-1
+* method.coding = $sct#410681005
+* method.coding.display = "Count of entities (property) (qualifier value)"
+* note[+].text = "Alt-Variante zur MS-Coverage (keimzahl)"
+* valueCodeableConcept = $sct#260348001 "Two plus out of four plus"
+* valueCodeableConcept.coding.version = "http://snomed.info/sct/900000000000207008/version/20260701"
+* valueCodeableConcept.text = "++ (maessig viel)"

@@ -211,4 +211,7 @@ Description: "Vollst√§ndiges Transaktionsbundle mit allen Onkologie-Testdaten f√
 * insert AddBundleEntry(mii-exa-test-data-onko-melanom-ldh-1, Observation)
 * insert AddBundleEntry(mii-exa-test-data-onko-melanom-ldh-2, Observation)
 * insert AddBundleEntry(mii-exa-test-data-onko-melanom-exzision-1, Procedure)
+* insert AddBundleEntry(mii-exa-test-data-onko-ecog-dar-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-onko-karnofsky-dar-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-onko-tnm-t-kategorie-dar-1, Observation)
 

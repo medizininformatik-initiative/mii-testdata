@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"
     ]
   },
   "category": [
@@ -32,14 +32,14 @@
   "code": {
     "coding": [
       {
-        "code": "55532004",
         "system": "http://snomed.info/sct",
+        "code": "55532004",
         "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Expiratory reserve volume (observable entity)"
       },
       {
-        "code": "19924-0",
         "system": "http://loinc.org",
+        "code": "19924-0",
         "display": "Expiratory reserve"
       }
     ]

@@ -7,7 +7,7 @@
 
 // Atemfrequenz nach Methacholin-Gabe
 Instance: mii-exa-test-data-lungenfunktion-bf-prov-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf
 Usage: #example
 Description: "Lungenfunktion BF (Provokation, nach Methacholin): 20/min"
 * insert TestDataLabel
@@ -28,7 +28,7 @@ Description: "Lungenfunktion BF (Provokation, nach Methacholin): 20/min"
 
 // FEV1 vor Methacholin-Gabe (Baseline)
 Instance: mii-exa-test-data-lungenfunktion-fev-prov-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev
 Usage: #example
 Description: "Lungenfunktion FEV1 (Provokation, Baseline): 2.10 L"
 * insert LufuObsBase
@@ -40,7 +40,7 @@ Description: "Lungenfunktion FEV1 (Provokation, Baseline): 2.10 L"
 
 // FEV1 nach letzter Methacholin-Dosisstufe (maximaler Abfall)
 Instance: mii-exa-test-data-lungenfunktion-fev-prov-2
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev
 Usage: #example
 Description: "Lungenfunktion FEV1 (Provokation, nach Methacholin): 1.55 L (-26 %)"
 * insert LufuObsBase
@@ -52,7 +52,7 @@ Description: "Lungenfunktion FEV1 (Provokation, nach Methacholin): 1.55 L (-26 %
 
 // PEF nach Methacholin-Gabe
 Instance: mii-exa-test-data-lungenfunktion-pef-prov-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef
 Usage: #example
 Description: "Lungenfunktion PEF (Provokation, nach Methacholin): 4.10 L/s"
 * insert LufuObsBase
@@ -64,7 +64,7 @@ Description: "Lungenfunktion PEF (Provokation, nach Methacholin): 4.10 L/s"
 
 // R_tot nach Methacholin-Gabe
 Instance: mii-exa-test-data-lungenfunktion-r-prov-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r
 Usage: #example
 Description: "Lungenfunktion R_tot (Provokation, nach Methacholin): 0.55 kPa/(L/s)"
 * insert LufuObsBase
@@ -76,7 +76,7 @@ Description: "Lungenfunktion R_tot (Provokation, nach Methacholin): 0.55 kPa/(L/
 
 // sR_tot nach Methacholin-Gabe
 Instance: mii-exa-test-data-lungenfunktion-sr-prov-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch
 Usage: #example
 Description: "Lungenfunktion sR_tot (Provokation, nach Methacholin): 1.80 kPa.s"
 * insert LufuObsBase
@@ -88,7 +88,7 @@ Description: "Lungenfunktion sR_tot (Provokation, nach Methacholin): 1.80 kPa.s"
 
 // FRC nach Methacholin-Gabe
 Instance: mii-exa-test-data-lungenfunktion-frc-prov-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc
 Usage: #example
 Description: "Lungenfunktion FRC (Provokation, nach Methacholin): 3.60 L"
 * insert LufuObsBase
@@ -100,24 +100,22 @@ Description: "Lungenfunktion FRC (Provokation, nach Methacholin): 3.60 L"
 
 // Methacholin-Dosis-Schwellwert (PD20)
 Instance: mii-exa-test-data-lungenfunktion-dosis-schwellwert-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert
 Usage: #example
 Description: "Lungenfunktion Dosis-Schwellwert (PD20): 0.30 mg Methacholin"
 * insert LufuObsBase
 * partOf = Reference(mii-exa-test-data-lungenfunktion-dosis-gabe-2)
-* code.coding[sct] = $sct20260701#1376040001 "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
-* code.coding[loinc] = $loinc#65866-6 "Methacholine [Mass] of Dose"
+* code = $sct20260701#1376040001 "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
 * valueQuantity = 0.30 'mg' "mg"
 * interpretation = $v3-ObservationInterpretation#A "Abnormal"
 
 // Kumulierte Methacholin-Dosis
 Instance: mii-exa-test-data-lungenfunktion-dosis-kumuliert-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert
 Usage: #example
 Description: "Lungenfunktion Dosis kumuliert: 0.34 mg Methacholin"
 * insert LufuObsBase
 * partOf = Reference(mii-exa-test-data-lungenfunktion-dosis-gabe-2)
-* code.coding[sct] = $sct20260701#1376040001 "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
-* code.coding[loinc] = $loinc#65866-6 "Methacholine [Mass] of Dose"
+* code = $loinc#65866-6 "Methacholine [Mass] of Dose"
 * valueQuantity = 0.34 'mg' "mg"
 * interpretation = $v3-ObservationInterpretation#A "Abnormal"

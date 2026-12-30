@@ -1,4 +1,5 @@
 [mii-exa-test-data-patient-1-allergie-1]: AllergyIntolerance-mii-exa-test-data-patient-1-allergie-1.html
+[mii-exa-test-data-patient-1-allergie-2]: AllergyIntolerance-mii-exa-test-data-patient-1-allergie-2.html
 [mii-exa-test-data-patient-1-todesursache-1]: Condition-mii-exa-test-data-patient-1-todesursache-1.html
 [mii-exa-test-data-patient-2-todesursache-1]: Condition-mii-exa-test-data-patient-2-todesursache-1.html
 [mii-exa-test-data-patient-8-todesursache-1]: Condition-mii-exa-test-data-patient-8-todesursache-1.html
@@ -580,8 +581,6 @@
 [mii-exa-test-data-lungenfunktion-frc-1]: Observation-mii-exa-test-data-lungenfunktion-frc-1.html
 [mii-exa-test-data-lungenfunktion-frc-prov-1]: Observation-mii-exa-test-data-lungenfunktion-frc-prov-1.html
 [mii-exa-test-data-lungenfunktion-fvc-1]: Observation-mii-exa-test-data-lungenfunktion-fvc-1.html
-[mii-exa-test-data-lungenfunktion-gewicht-1]: Observation-mii-exa-test-data-lungenfunktion-gewicht-1.html
-[mii-exa-test-data-lungenfunktion-gewicht-2]: Observation-mii-exa-test-data-lungenfunktion-gewicht-2.html
 [mii-exa-test-data-lungenfunktion-hb-1]: Observation-mii-exa-test-data-lungenfunktion-hb-1.html
 [mii-exa-test-data-lungenfunktion-hb-2]: Observation-mii-exa-test-data-lungenfunktion-hb-2.html
 [mii-exa-test-data-lungenfunktion-ic-1]: Observation-mii-exa-test-data-lungenfunktion-ic-1.html
@@ -645,6 +644,7 @@
 [mii-exa-test-data-mikrobio-keimzahl-1]: Observation-mii-exa-test-data-mikrobio-keimzahl-1.html
 [mii-exa-test-data-mikrobio-keimzahl-alt-1]: Observation-mii-exa-test-data-mikrobio-keimzahl-alt-1.html
 [mii-exa-test-data-mikrobio-keimzahl-dar-1]: Observation-mii-exa-test-data-mikrobio-keimzahl-dar-1.html
+[mii-exa-test-data-mikrobio-keimzahl-sq-1]: Observation-mii-exa-test-data-mikrobio-keimzahl-sq-1.html
 [mii-exa-test-data-mikrobio-mikroskopie-1]: Observation-mii-exa-test-data-mikrobio-mikroskopie-1.html
 [mii-exa-test-data-mikrobio-mikroskopie-alt-1]: Observation-mii-exa-test-data-mikrobio-mikroskopie-alt-1.html
 [mii-exa-test-data-mikrobio-mikroskopie-dar-1]: Observation-mii-exa-test-data-mikrobio-mikroskopie-dar-1.html
@@ -661,6 +661,7 @@
 [mii-exa-test-data-mikrobio-resistenz-mech-dar-1]: Observation-mii-exa-test-data-mikrobio-resistenz-mech-dar-1.html
 [mii-exa-test-data-mikrobio-resistenzkategorie-status-1]: Observation-mii-exa-test-data-mikrobio-resistenzkategorie-status-1.html
 [mii-exa-test-data-mikrobio-resistenzkategorie-status-alt-1]: Observation-mii-exa-test-data-mikrobio-resistenzkategorie-status-alt-1.html
+[mii-exa-test-data-mikrobio-resistenzkategorie-status-dar-1]: Observation-mii-exa-test-data-mikrobio-resistenzkategorie-status-dar-1.html
 [mii-exa-test-data-mikrobio-resistenzkategorie-status-neg-1]: Observation-mii-exa-test-data-mikrobio-resistenzkategorie-status-neg-1.html
 [mii-exa-test-data-mikrobio-resistenzmechanismen-1]: Observation-mii-exa-test-data-mikrobio-resistenzmechanismen-1.html
 [mii-exa-test-data-mikrobio-spezifische-bestimmung-1]: Observation-mii-exa-test-data-mikrobio-spezifische-bestimmung-1.html
@@ -684,6 +685,7 @@
 [mii-exa-test-data-mikrobio-probe-2]: Specimen-mii-exa-test-data-mikrobio-probe-2.html
 [mii-exa-test-data-mikrobio-specimen-1]: Specimen-mii-exa-test-data-mikrobio-specimen-1.html
 [mii-exa-test-data-mikrobio-specimen-2]: Specimen-mii-exa-test-data-mikrobio-specimen-2.html
+[mii-exa-test-data-mikrobio-substance-nacl-1]: Substance-mii-exa-test-data-mikrobio-substance-nacl-1.html
 [mii-exa-test-data-bundle-molgen-1]: Bundle-mii-exa-test-data-bundle-molgen-1.html
 [mii-exa-test-data-molgen-diagnose-1]: Condition-mii-exa-test-data-molgen-diagnose-1.html
 [mii-exa-test-data-molgen-diagnose-2]: Condition-mii-exa-test-data-molgen-diagnose-2.html
@@ -824,6 +826,7 @@
 [mii-exa-test-data-onko-anzahl-untersuchte-sentinel-lymphknoten-1]: Observation-mii-exa-test-data-onko-anzahl-untersuchte-sentinel-lymphknoten-1.html
 [mii-exa-test-data-onko-asa-1]: Observation-mii-exa-test-data-onko-asa-1.html
 [mii-exa-test-data-onko-ecog-1]: Observation-mii-exa-test-data-onko-ecog-1.html
+[mii-exa-test-data-onko-ecog-dar-1]: Observation-mii-exa-test-data-onko-ecog-dar-1.html
 [mii-exa-test-data-onko-fernmetastasen-1]: Observation-mii-exa-test-data-onko-fernmetastasen-1.html
 [mii-exa-test-data-onko-figo-1]: Observation-mii-exa-test-data-onko-figo-1.html
 [mii-exa-test-data-onko-genetische-variante-1]: Observation-mii-exa-test-data-onko-genetische-variante-1.html
@@ -831,6 +834,7 @@
 [mii-exa-test-data-onko-grading-1]: Observation-mii-exa-test-data-onko-grading-1.html
 [mii-exa-test-data-onko-histologie-icdo3-1]: Observation-mii-exa-test-data-onko-histologie-icdo3-1.html
 [mii-exa-test-data-onko-karnofsky-1]: Observation-mii-exa-test-data-onko-karnofsky-1.html
+[mii-exa-test-data-onko-karnofsky-dar-1]: Observation-mii-exa-test-data-onko-karnofsky-dar-1.html
 [mii-exa-test-data-onko-krk-abstand-aboral-1]: Observation-mii-exa-test-data-onko-krk-abstand-aboral-1.html
 [mii-exa-test-data-onko-krk-abstand-anokutan-1]: Observation-mii-exa-test-data-onko-krk-abstand-anokutan-1.html
 [mii-exa-test-data-onko-krk-abstand-crm-1]: Observation-mii-exa-test-data-onko-krk-abstand-crm-1.html
@@ -884,6 +888,7 @@
 [mii-exa-test-data-onko-tnm-t-kategorie-2]: Observation-mii-exa-test-data-onko-tnm-t-kategorie-2.html
 [mii-exa-test-data-onko-tnm-t-kategorie-3]: Observation-mii-exa-test-data-onko-tnm-t-kategorie-3.html
 [mii-exa-test-data-onko-tnm-t-kategorie-4]: Observation-mii-exa-test-data-onko-tnm-t-kategorie-4.html
+[mii-exa-test-data-onko-tnm-t-kategorie-dar-1]: Observation-mii-exa-test-data-onko-tnm-t-kategorie-dar-1.html
 [mii-exa-test-data-onko-tnm-v-kategorie-1]: Observation-mii-exa-test-data-onko-tnm-v-kategorie-1.html
 [mii-exa-test-data-onko-tnm-y-symbol-1]: Observation-mii-exa-test-data-onko-tnm-y-symbol-1.html
 [mii-exa-test-data-onko-tod-1]: Observation-mii-exa-test-data-onko-tod-1.html
@@ -1026,6 +1031,7 @@
 [mii-exa-test-data-patient-1-pro-promis29-response]: QuestionnaireResponse-mii-exa-test-data-patient-1-pro-promis29-response.html
 [mii-exa-test-data-patient-1-pro-schmerz-zusatz-response]: QuestionnaireResponse-mii-exa-test-data-patient-1-pro-schmerz-zusatz-response.html
 [mii-exa-test-data-patient-1-pro-whodas12-response]: QuestionnaireResponse-mii-exa-test-data-patient-1-pro-whodas12-response.html
+[mii-exa-test-data-pro-servicerequest-1]: ServiceRequest-mii-exa-test-data-pro-servicerequest-1.html
 [mii-exa-test-data-bundle-seltene-1]: Bundle-mii-exa-test-data-bundle-seltene-1.html
 [mii-exa-test-data-patient-3-seltene-therapieplan-1]: CarePlan-mii-exa-test-data-patient-3-seltene-therapieplan-1.html
 [mii-exa-test-data-patient-3-seltene-clinical-impression-1]: ClinicalImpression-mii-exa-test-data-patient-3-seltene-clinical-impression-1.html
@@ -1074,10 +1080,13 @@
 [mii-exa-test-data-soziodemographie-beschaeftigungsstatus-1]: Observation-mii-exa-test-data-soziodemographie-beschaeftigungsstatus-1.html
 [mii-exa-test-data-soziodemographie-beschaeftigungsstatus-2]: Observation-mii-exa-test-data-soziodemographie-beschaeftigungsstatus-2.html
 [mii-exa-test-data-soziodemographie-betreuungssituation-1]: Observation-mii-exa-test-data-soziodemographie-betreuungssituation-1.html
+[mii-exa-test-data-soziodemographie-betreuungssituation-dar-1]: Observation-mii-exa-test-data-soziodemographie-betreuungssituation-dar-1.html
 [mii-exa-test-data-soziodemographie-datenerhebung-1]: Observation-mii-exa-test-data-soziodemographie-datenerhebung-1.html
 [mii-exa-test-data-soziodemographie-einkommen-1]: Observation-mii-exa-test-data-soziodemographie-einkommen-1.html
 [mii-exa-test-data-soziodemographie-geburtsland-mutter-1]: Observation-mii-exa-test-data-soziodemographie-geburtsland-mutter-1.html
+[mii-exa-test-data-soziodemographie-geburtsland-mutter-dar-1]: Observation-mii-exa-test-data-soziodemographie-geburtsland-mutter-dar-1.html
 [mii-exa-test-data-soziodemographie-geburtsland-vater-1]: Observation-mii-exa-test-data-soziodemographie-geburtsland-vater-1.html
+[mii-exa-test-data-soziodemographie-geburtsland-vater-dar-1]: Observation-mii-exa-test-data-soziodemographie-geburtsland-vater-dar-1.html
 [mii-exa-test-data-soziodemographie-haushaltsgroesse-1]: Observation-mii-exa-test-data-soziodemographie-haushaltsgroesse-1.html
 [mii-exa-test-data-soziodemographie-partnerschaft-1]: Observation-mii-exa-test-data-soziodemographie-partnerschaft-1.html
 [mii-exa-test-data-soziodemographie-schulabschluss-1]: Observation-mii-exa-test-data-soziodemographie-schulabschluss-1.html
@@ -1085,8 +1094,10 @@
 [mii-exa-test-data-soziodemographie-schwerbehindertenausweis-1]: Observation-mii-exa-test-data-soziodemographie-schwerbehindertenausweis-1.html
 [mii-exa-test-data-soziodemographie-schwerbehindertenausweis-2]: Observation-mii-exa-test-data-soziodemographie-schwerbehindertenausweis-2.html
 [mii-exa-test-data-soziodemographie-schwerbehindertenausweis-3]: Observation-mii-exa-test-data-soziodemographie-schwerbehindertenausweis-3.html
+[mii-exa-test-data-soziodemographie-soziooekonom-faktoren-dar-1]: Observation-mii-exa-test-data-soziodemographie-soziooekonom-faktoren-dar-1.html
 [mii-exa-test-data-soziodemographie-soziooekonomische-faktoren-1]: Observation-mii-exa-test-data-soziodemographie-soziooekonomische-faktoren-1.html
 [mii-exa-test-data-soziodemographie-vertrauensperson-1]: Observation-mii-exa-test-data-soziodemographie-vertrauensperson-1.html
+[mii-exa-test-data-soziodemographie-vertrauensperson-dar-1]: Observation-mii-exa-test-data-soziodemographie-vertrauensperson-dar-1.html
 [mii-exa-test-data-soziodemographie-patient-1]: Patient-mii-exa-test-data-soziodemographie-patient-1.html
 [mii-exa-test-data-bundle-studien-1]: Bundle-mii-exa-test-data-bundle-studien-1.html
 [mii-exa-test-data-studien-diagnose-1]: Condition-mii-exa-test-data-studien-diagnose-1.html
@@ -1097,12 +1108,16 @@
 [mii-exa-test-data-studien-group-1]: Group-mii-exa-test-data-studien-group-1.html
 [mii-exa-test-data-studien-register-1]: Library-mii-exa-test-data-studien-register-1.html
 [mii-exa-test-data-studien-patient-1]: Patient-mii-exa-test-data-studien-patient-1.html
+[mii-exa-test-data-studien-plandefinition-1]: PlanDefinition-mii-exa-test-data-studien-plandefinition-1.html
 [mii-exa-test-data-studien-studie-1]: ResearchStudy-mii-exa-test-data-studien-studie-1.html
 [mii-exa-test-data-studien-proband-1]: ResearchSubject-mii-exa-test-data-studien-proband-1.html
 [mii-exa-test-data-studie-einschluss-anfrage-1]: ServiceRequest-mii-exa-test-data-studie-einschluss-anfrage-1.html
 [mii-exa-test-data-bundle-symptom-1]: Bundle-mii-exa-test-data-bundle-symptom-1.html
 [mii-exa-test-data-symptom-condition-1]: Condition-mii-exa-test-data-symptom-condition-1.html
 [mii-exa-test-data-symptom-condition-2]: Condition-mii-exa-test-data-symptom-condition-2.html
+[mii-exa-test-data-symptom-condition-abat-1]: Condition-mii-exa-test-data-symptom-condition-abat-1.html
+[mii-exa-test-data-symptom-condition-abat-2]: Condition-mii-exa-test-data-symptom-condition-abat-2.html
+[mii-exa-test-data-symptom-condition-abat-3]: Condition-mii-exa-test-data-symptom-condition-abat-3.html
 [mii-exa-test-data-symptom-device-1]: Device-mii-exa-test-data-symptom-device-1.html
 [mii-exa-test-data-symptom-encounter-1]: Encounter-mii-exa-test-data-symptom-encounter-1.html
 [mii-exa-test-data-symptom-observation-1]: Observation-mii-exa-test-data-symptom-observation-1.html
@@ -1235,14 +1250,22 @@
 [mii-exa-test-data-patient-11-pro-phq9-score-t0]: Observation-mii-exa-test-data-patient-11-pro-phq9-score-t0.html
 [mii-exa-test-data-patient-11-pro-phq9-score-t6]: Observation-mii-exa-test-data-patient-11-pro-phq9-score-t6.html
 [mii-exa-test-data-patient-11-sdd-ausbildung-1]: Observation-mii-exa-test-data-patient-11-sdd-ausbildung-1.html
+[mii-exa-test-data-patient-11-sdd-ausbildung-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-ausbildung-dar-1.html
 [mii-exa-test-data-patient-11-sdd-beschaeftigung-1]: Observation-mii-exa-test-data-patient-11-sdd-beschaeftigung-1.html
+[mii-exa-test-data-patient-11-sdd-beschaeftigung-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-beschaeftigung-dar-1.html
 [mii-exa-test-data-patient-11-sdd-einkommen-1]: Observation-mii-exa-test-data-patient-11-sdd-einkommen-1.html
+[mii-exa-test-data-patient-11-sdd-einkommen-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-einkommen-dar-1.html
 [mii-exa-test-data-patient-11-sdd-erhebung-1]: Observation-mii-exa-test-data-patient-11-sdd-erhebung-1.html
 [mii-exa-test-data-patient-11-sdd-haushaltsgroesse-1]: Observation-mii-exa-test-data-patient-11-sdd-haushaltsgroesse-1.html
+[mii-exa-test-data-patient-11-sdd-haushaltsgroesse-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-haushaltsgroesse-dar-1.html
 [mii-exa-test-data-patient-11-sdd-partnerschaft-1]: Observation-mii-exa-test-data-patient-11-sdd-partnerschaft-1.html
+[mii-exa-test-data-patient-11-sdd-partnerschaft-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-partnerschaft-dar-1.html
 [mii-exa-test-data-patient-11-sdd-schulabschluss-1]: Observation-mii-exa-test-data-patient-11-sdd-schulabschluss-1.html
+[mii-exa-test-data-patient-11-sdd-schulabschluss-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-schulabschluss-dar-1.html
 [mii-exa-test-data-patient-11-sdd-schuljahre-1]: Observation-mii-exa-test-data-patient-11-sdd-schuljahre-1.html
+[mii-exa-test-data-patient-11-sdd-schuljahre-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-schuljahre-dar-1.html
 [mii-exa-test-data-patient-11-sdd-stellung-1]: Observation-mii-exa-test-data-patient-11-sdd-stellung-1.html
+[mii-exa-test-data-patient-11-sdd-stellung-dar-1]: Observation-mii-exa-test-data-patient-11-sdd-stellung-dar-1.html
 [mii-exa-test-data-patient-11-prozedur-1]: Procedure-mii-exa-test-data-patient-11-prozedur-1.html
 [mii-exa-test-data-patient-11-pro-eq5d5l-qr-t0]: QuestionnaireResponse-mii-exa-test-data-patient-11-pro-eq5d5l-qr-t0.html
 [mii-exa-test-data-patient-11-pro-eq5d5l-qr-t3]: QuestionnaireResponse-mii-exa-test-data-patient-11-pro-eq5d5l-qr-t3.html

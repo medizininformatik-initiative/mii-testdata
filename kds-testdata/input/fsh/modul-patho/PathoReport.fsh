@@ -68,3 +68,5 @@ Description: "Pathologiebericht für die 2-Stanzen-Prostatabiopsie (Stanze 01 po
 * presentedForm.language = #de
 * presentedForm.url = "https://www.charite.de/fhir/sid/patho/report/E_24_001.pdf"
 * presentedForm.title = "Histopathologischer Befundbericht E_24_001 (PDF)"
+* conclusionCode[icd-o-3] = $ICDO3|2019#8140/3 "Adenokarzinom o.n.A."
+* conclusionCode[icd10-gm] = $ICD10GM|2024#C61 "Bösartige Neubildung der Prostata"

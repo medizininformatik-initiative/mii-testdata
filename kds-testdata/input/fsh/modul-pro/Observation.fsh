@@ -36,6 +36,11 @@ Description: "PRO Observation: PHQ-9 Score for Patient 1 (mild depression, score
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-phq-9"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -129,6 +134,11 @@ Description: "PRO Observation: BDI-II Total Score for Patient 1 (mild depression
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-bdi-ii"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -153,9 +163,9 @@ Description: "PRO Observation: EQ-5D-5L Index Value for Patient 1"
 * effectiveDateTime = "2024-03-15T11:00:00+01:00"
 * performer = Reference(mii-exa-test-data-pro-patient-1)
 * valueQuantity.value = 0.812
-* valueQuantity.unit = "1"
+* valueQuantity.unit = "{score}"
 * valueQuantity.system = $ucum
-* valueQuantity.code = #1
+* valueQuantity.code = #"{score}"
 * method = http://snomed.info/sct#73041000052103 "EuroQoL five dimension five level questionnaire"
 * note[+].text = "Reference: Ludwig, K., Graf von der Schulenburg, JM. & Greiner, W. German Value Set for the EQ-5D-5L. PharmacoEconomics 36, 663-674 (2018). https://doi.org/10.1007/s40273-018-0615-8"
 * interpretation = $v3-ObservationInterpretation#N "Normal"
@@ -163,6 +173,11 @@ Description: "PRO Observation: EQ-5D-5L Index Value for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-eq5d5l-index"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -187,9 +202,9 @@ Description: "PRO Observation: EQ-5D-5L VAS Score for Patient 1"
 * effectiveDateTime = "2024-03-15T11:00:00+01:00"
 * performer = Reference(mii-exa-test-data-pro-patient-1)
 * valueQuantity.value = 75
-* valueQuantity.unit = "1"
+* valueQuantity.unit = "{score}"
 * valueQuantity.system = $ucum
-* valueQuantity.code = #1
+* valueQuantity.code = #"{score}"
 * method = http://snomed.info/sct#73041000052103 "EuroQoL five dimension five level questionnaire"
 * interpretation = $v3-ObservationInterpretation#N "Normal"
 * interpretation.text = "Good self-rated health"
@@ -197,6 +212,11 @@ Description: "PRO Observation: EQ-5D-5L VAS Score for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-eq5d5l-vas"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -229,6 +249,11 @@ Description: "PRO Observation: EQ-5D-5L Profile String for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-eq5d5l-profile"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -244,7 +269,7 @@ Description: "PRO Observation: PROMIS-29 Anxiety T-Score for Patient 1"
 * identifier[+].system = "https://www.charite.de/fhir/sid/pro-observation-id"
 * identifier[=].value = "PRO-OBS-P29-ANX-PAT1-001"
 * status = #final
-* code = $loinc#71967-4 "PROMIS-29 Anxiety score T-score"
+* code = $loinc#77862-1 "PROMIS emotional distress - anxiety - version 1.0 Tscore"
 * subject = Reference(mii-exa-test-data-pro-patient-1)
 * focus = Reference(mii-exa-test-data-pro-diagnose-1)
 * encounter = Reference(mii-exa-test-data-pro-encounter-1)
@@ -262,6 +287,11 @@ Description: "PRO Observation: PROMIS-29 Anxiety T-Score for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -293,6 +323,12 @@ Description: "PRO Observation: PROMIS-29 Depression T-Score for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-depression-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -324,6 +360,12 @@ Description: "PRO Observation: PROMIS-29 Fatigue T-Score for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-fatigue-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -338,7 +380,7 @@ Description: "PRO Observation: PROMIS-29 Pain Intensity for Patient 1"
 * insert TestDataLabel
 * meta.source = "https://www.charite.de/fhir/kds-testdata"
 * status = #final
-* code = $loinc#75261-8 "How intense was your average pain in the past 7 days [PROMIS]"
+* code = $loinc#61583-1 "How would you rate your pain on average in past 7 days [PROMIS]"
 * subject = Reference(mii-exa-test-data-pro-patient-1)
 * identifier[+].system = "https://www.charite.de/fhir/sid/pro-observation-id"
 * identifier[=].value = "PRO-OBS-P29PIN-PAT1-001"
@@ -347,9 +389,9 @@ Description: "PRO Observation: PROMIS-29 Pain Intensity for Patient 1"
 * note.text = "Numerische Schmerzintensitaet aus PROMIS-29."
 * effectiveDateTime = "2024-03-15T11:30:00+01:00"
 * valueQuantity.value = 3
-* valueQuantity.unit = "1"
+* valueQuantity.unit = "{score}"
 * valueQuantity.system = $ucum
-* valueQuantity.code = #1
+* valueQuantity.code = #"{score}"
 * method.coding = $pro-qc#promis-promis29 "PROMIS-29 Questionnaire"
 * method.text = "PROMIS-29 Profile v2.1 - Pain Intensity single item"
 * interpretation = $v3-ObservationInterpretation#N "Normal"
@@ -357,6 +399,12 @@ Description: "PRO Observation: PROMIS-29 Pain Intensity for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-pain-intensity"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -388,6 +436,12 @@ Description: "PRO Observation: PROMIS-29 Pain Interference T-Score for Patient 1
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-pain-interference-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -419,6 +473,12 @@ Description: "PRO Observation: PROMIS-29 Physical Function T-Score for Patient 1
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-physical-function-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -450,6 +510,12 @@ Description: "PRO Observation: PROMIS-29 Sleep Disturbance T-Score for Patient 1
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-sleep-disturbance-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -481,6 +547,12 @@ Description: "PRO Observation: PROMIS-29 Social Function T-Score for Patient 1"
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-social-function-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -519,6 +591,11 @@ Description: "PRO Observation: PROMIS Cognitive Function SF4a Raw Score for Pati
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-raw-score"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -554,6 +631,11 @@ Description: "PRO Observation: PROMIS Cognitive Function SF4a T-Score for Patien
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-cognitive-function-sf4a-tscore"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -590,6 +672,11 @@ Description: "PRO Observation: PHQ-9 Score (spezifisches Profil) for Patient 1 (
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq9-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-phq-9"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -624,6 +711,11 @@ Description: "PRO Observation: PHQ-15 Total Score for Patient 1 (medium somatic 
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-phq15-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-phq-15"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
 
 
 // -----------------------------------------------------------------------------
@@ -659,3 +751,22 @@ Description: "PRO Observation: WHODAS 2.0 12-Item Simple Sum Score for Patient 1
 * derivedFrom = Reference(mii-exa-test-data-patient-1-pro-whodas12-response)
 * extension[instantiatesCanonical].url = "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical"
 * extension[instantiatesCanonical].valueCanonical = "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-whodas12-simple-sum"
+* basedOn = Reference(mii-exa-test-data-pro-servicerequest-1)
+// Erhebungskontext: Anlass, Stichtag und Zweck der PRO-Erhebung
+* extension[collectionContext].extension[triggerType].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#outpatient-appointment "Outpatient appointment"
+* extension[collectionContext].extension[triggerDate].valueDate = "2024-03-15"
+* extension[collectionContext].extension[purpose].valueCodeableConcept = https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type#monitoring "Monitoring"
+
+// Anordnung der PRO-Erhebung (basedOn-Ziel der PRO-Observations und -Responses)
+Instance: mii-exa-test-data-pro-servicerequest-1
+InstanceOf: ServiceRequest
+Usage: #example
+Description: "PRO ServiceRequest: Anordnung der PRO-Erhebung fuer Patient 1"
+* insert TestDataLabel
+* meta.source = "https://www.charite.de/fhir/kds-testdata"
+* status = #completed
+* intent = #order
+* code = $sct#445536008 "Assessment using assessment scale"
+* subject = Reference(mii-exa-test-data-pro-patient-1)
+* encounter = Reference(mii-exa-test-data-pro-encounter-1)
+* authoredOn = "2024-03-14T09:00:00+01:00"

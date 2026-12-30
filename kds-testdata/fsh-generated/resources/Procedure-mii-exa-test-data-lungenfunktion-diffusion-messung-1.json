@@ -11,16 +11,16 @@
     ],
     "source": "https://www.charite.de/fhir/kds-testdata",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
     ]
   },
   "category": {
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "23426006",
-        "display": "Measurement of respiratory function (procedure)"
+        "display": "Measurement of respiratory function (procedure)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       }
     ]
   },
@@ -28,9 +28,9 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "36421003",
-        "display": "Carbon monoxide diffusing capacity measurement (procedure)"
+        "display": "Carbon monoxide diffusing capacity measurement (procedure)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       },
       {
         "extension": [

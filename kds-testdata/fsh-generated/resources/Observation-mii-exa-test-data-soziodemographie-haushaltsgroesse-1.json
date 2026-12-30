@@ -35,21 +35,21 @@
   "code": {
     "coding": [
       {
-        "system": "http://loinc.org",
-        "code": "86639-2"
+        "code": "86639-2",
+        "system": "http://loinc.org"
       }
     ],
     "text": "Haushaltsgroesse"
+  },
+  "valueQuantity": {
+    "system": "http://unitsofmeasure.org",
+    "code": "1",
+    "value": 2,
+    "unit": "Personen"
   },
   "status": "final",
   "subject": {
     "reference": "Patient/mii-exa-test-data-soziodemographie-patient-1"
   },
-  "effectiveDateTime": "2025-05-12",
-  "valueQuantity": {
-    "value": 2,
-    "code": "1",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Personen"
-  }
+  "effectiveDateTime": "2025-05-12"
 }

@@ -72,14 +72,52 @@
     {
       "url": "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical",
       "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-promis-29-anxiety-tscore"
+    },
+    {
+      "extension": [
+        {
+          "url": "triggerType",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "outpatient-appointment",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Outpatient appointment"
+              }
+            ]
+          }
+        },
+        {
+          "url": "triggerDate",
+          "valueDate": "2024-03-15"
+        },
+        {
+          "url": "purpose",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "monitoring",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Monitoring"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
+    }
+  ],
+  "basedOn": [
+    {
+      "reference": "ServiceRequest/mii-exa-test-data-pro-servicerequest-1"
     }
   ],
   "code": {
     "coding": [
       {
         "system": "http://loinc.org",
-        "code": "71967-4",
-        "display": "PROMIS-29 Anxiety score T-score"
+        "code": "77862-1",
+        "display": "PROMIS emotional distress - anxiety - version 1.0 Tscore"
       }
     ]
   },

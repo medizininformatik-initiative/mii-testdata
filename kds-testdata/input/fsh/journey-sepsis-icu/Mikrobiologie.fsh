@@ -83,7 +83,7 @@ Description: "Mikrobio Probe: Blutkultur aerob/anaerob (Patient 12)"
 * status = #available
 * type.coding[sct] = $sct#119297000 "Blood specimen (specimen)"
 * extension[probenebene].valueCoding = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene#PRIMÄRPROBE "Primärprobe"
-* extension[infektiositaetsstatus].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
+* extension[biosafety-level].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
 * subject = Reference(mii-exa-test-data-patient-12)
 * request = Reference(mii-exa-test-data-patient-12-mibi-anforderung-1)
 * collection.collectedDateTime = "2025-03-08T18:30:00+01:00"
@@ -104,7 +104,7 @@ Description: "Mikrobio Probe: Trachealsekret (Patient 12)"
 * type.coding[sct] = $sct#57741000052105 "Tracheal secretion specimen (specimen)"
 * subject = Reference(mii-exa-test-data-patient-12)
 * extension[probenebene].valueCoding = https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene#PRIMÄRPROBE "Primärprobe"
-* extension[infektiositaetsstatus].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
+* extension[biosafety-level].valueCodeableConcept = $sct#409603009 "Biosafety level 2 (qualifier value)"
 * collection.collectedDateTime = "2025-03-08T18:35:00+01:00"
 * collection.bodySite.coding[sct] = $sct#44567001 "Tracheal structure"
 * collection.quantity = 3 'mL' "mL"

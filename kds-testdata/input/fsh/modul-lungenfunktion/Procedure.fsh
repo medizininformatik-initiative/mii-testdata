@@ -4,7 +4,7 @@
 // ============================================================================
 
 Instance: mii-exa-test-data-lungenfunktion-spirometrie-messung-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung
 Usage: #example
 Description: "Lungenfunktion Spirometrie-Messung"
 * insert TestDataLabel
@@ -31,7 +31,7 @@ Description: "Lungenfunktion Spirometrie-Messung"
 * partOf = Reference(mii-exa-test-data-lungenfunktion-untersuchung-1)
 
 Instance: mii-exa-test-data-lungenfunktion-bodyplethysmographie-messung-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung
 Usage: #example
 Description: "Lungenfunktion Bodyplethysmographie-Messung"
 * insert TestDataLabel
@@ -55,7 +55,7 @@ Description: "Lungenfunktion Bodyplethysmographie-Messung"
 * partOf = Reference(mii-exa-test-data-lungenfunktion-untersuchung-1)
 
 Instance: mii-exa-test-data-lungenfunktion-diffusion-messung-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung
 Usage: #example
 Description: "Lungenfunktion Diffusionsmessung (CO-Diffusionskapazitaet, Single-Breath)"
 * insert TestDataLabel
@@ -79,14 +79,14 @@ Description: "Lungenfunktion Diffusionsmessung (CO-Diffusionskapazitaet, Single-
 * partOf = Reference(mii-exa-test-data-lungenfunktion-untersuchung-1)
 
 Instance: mii-exa-test-data-lungenfunktion-provokationstest-messung-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung
 Usage: #example
 Description: "Lungenfunktion Provokationstest-Messung (Methacholin-Provokation)"
 * insert TestDataLabel
 * meta.source = "https://www.charite.de/fhir/kds-testdata"
 * status = #completed
 * category.coding[sct].system = "http://snomed.info/sct"
-* category.coding[sct].code = #323426006
+* category.coding[sct].code = #23426006
 * category.coding[sct].display = "Measurement of respiratory function (procedure)"
 * category.coding[sct] insert SCT20260701
 * code.coding[sct] = $sct20260701#252520007 "Methacholine challenge (procedure)"

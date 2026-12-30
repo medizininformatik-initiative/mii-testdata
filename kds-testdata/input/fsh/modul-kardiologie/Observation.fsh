@@ -24,8 +24,8 @@ Description: "Kardio LVEF: 38 % (reduzierte Ejektionsfraktion, HFrEF)"
 * interpretation = $v3-ObservationInterpretation#L "Low"
 * bodySite = $sct20260701#87878005 "Left cardiac ventricular structure (body structure)"
 * method = $sct20260701#433236007 "Transthoracic echocardiography (procedure)"
-* referenceRange[reduced].high = 40 '%' "%"
-* referenceRange[reduced].text = "Reduced"
+* referenceRange.low = 50 '%' "%"
+* referenceRange.text = "Normal"
 
 // NYHA-Klasse
 Instance: mii-exa-test-data-kardiologie-nyha-1

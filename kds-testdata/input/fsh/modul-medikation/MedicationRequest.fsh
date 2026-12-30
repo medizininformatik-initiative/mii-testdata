@@ -39,6 +39,7 @@ Description: "MedicationRequest: Dalbavancin 1500 mg IV als 30-minütige Infusio
 * dosageInstruction.doseAndRate.rateRatio.denominator = 30 $ucum#min "Minuten"
 * dosageInstruction.maxDosePerAdministration = 1500 $ucum#mg "mg"
 * substitution.allowedBoolean = false
+* doNotPerform = false
 
 Instance: mii-exa-test-data-patient-1-medrequest-2
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/MedicationRequest
@@ -140,7 +141,7 @@ Description: "MedicationRequest: Metamizol 500-1000 mg oral bei Bedarf"
 // PZN- und ATC-Codings direkt in der Verordnung
 * medicationCodeableConcept.coding[Pharmazentralnummer] = $pzn#00651306 "Metamizol HEXAL® 500mg 20 Filmtbl."
 * medicationCodeableConcept.coding[atcClassDe] = $atc|2023#N02BB02 "Metamizol-Natrium"
-* medicationCodeableConcept.coding[atcClassEn] = $atc-who#N02BB02 "metamizole sodium"
+* medicationCodeableConcept.coding[atcClassEn] = $atc-who|2023#N02BB02 "metamizole sodium"
 * medicationCodeableConcept.text = "Metamizol 500 mg Filmtabletten"
 * subject = Reference(mii-exa-test-data-patient-3)
 * encounter = Reference(mii-exa-test-data-patient-3-encounter-1)

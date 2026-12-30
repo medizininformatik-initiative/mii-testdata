@@ -27,3 +27,4 @@ Description: "Bundle: Studien Testdaten Patient-1"
 // Infrastructure
 * insert AddBundleEntry(mii-exa-test-data-organization-charite, Organization)
 * insert AddBundleEntry(mii-exa-test-data-practitioner-physician-1, Practitioner)
+* insert AddBundleEntry(mii-exa-test-data-studien-plandefinition-1, PlanDefinition)

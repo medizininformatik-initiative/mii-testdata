@@ -67,7 +67,7 @@ Description: "Onkologie Test Tumorgröße - 22mm"
 * valueQuantity.system = $UCUM
 * valueQuantity.code = #mm
 * focus = Reference(mii-exa-test-data-onko-diagnose-1)
-* bodySite.coding = $ICDO3#C56.9 "Ovar"
+* bodySite.coding = $ICDO3|2019#C56.9 "Ovar"
 * method = $SCT#787377000 "Gross examination and sampling of tissue specimen"
 
 // Histology ICD-O-3
@@ -82,10 +82,10 @@ Description: "Onkologie Test Histologie ICD-O-3 - Seröses Adenokarzinom"
 * subject = Reference(mii-exa-test-data-onko-patient-1)
 * encounter = Reference(mii-exa-test-data-onko-encounter-1)
 * effectiveDateTime = "2021-10-05"
-* valueCodeableConcept.coding = $ICDO3#8441/3 "Seröses Zystadenokarzinom o.n.A."
+* valueCodeableConcept.coding = $ICDO3|2019#8441/3 "Seröses Zystadenokarzinom o.n.A."
 * valueCodeableConcept.text = "Seröses Adenokarzinom"
 * bodySite.coding[Seitenlokalisation] = $mii-cs-onko-seitenlokalisation#L "links"
-* bodySite.coding[icd-o-3] = $ICDO3#C56.9 "Ovar"
+* bodySite.coding[icd-o-3] = $ICDO3|2019#C56.9 "Ovar"
 * specimen = Reference(mii-exa-test-data-onko-specimen-1)
 * focus = Reference(mii-exa-test-data-onko-diagnose-1)
 
