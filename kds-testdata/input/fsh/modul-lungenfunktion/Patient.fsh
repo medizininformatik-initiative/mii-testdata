@@ -32,7 +32,7 @@ Description: "Lungenfunktion Test Encounter: ambulante Lungenfunktionsdiagnostik
 
 // Umgebung des Messplatzes (Lungenfunktionslabor)
 Instance: mii-exa-test-data-lungenfunktion-umgebung-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung
 Usage: #example
 Description: "Lungenfunktion Umgebung: Lungenfunktionslabor (Raum innerhalb eines Gebaeudes)"
 * insert TestDataLabel

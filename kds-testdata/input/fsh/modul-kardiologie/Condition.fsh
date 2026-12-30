@@ -28,14 +28,14 @@ Description: "Kardio Diagnose: Akuter transmuraler Myokardinfarkt der Vorderwand
 * encounter = Reference(mii-exa-test-data-kardiologie-encounter-1)
 * recorder.display = "Facharzt fuer Kardiologie"
 * asserter.display = "Facharzt fuer Kardiologie"
-// onsetAge-Variante mit Lebensphase-Beginn (statt onsetDateTime)
-* onsetAge = 51 'a' "Jahre"
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
-// abatementAge-Variante mit Lebensphase-Ende
-* abatementAge = 51 'a' "Jahre"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
+// onsetRange-Variante mit Lebensphase-Beginn (statt onsetDateTime)
+// Lebensphase ist laut de.basisprofil.r4 nur an Range (nicht an Age) zulaessig
+* onsetRange.low = 70 'a' "Jahre"
+* onsetRange.high = 74 'a' "Jahre"
+* onsetRange.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
+* onsetRange.extension[0].valueCodeableConcept = $sct#271872005 "Old age (qualifier value)"
+// abatementAge-Variante
+* abatementAge = 70 'a' "Jahre"
 * recordedDate = "2025-03-10"
 * note.text = "Z.n. Vorderwandinfarkt 03/2020 mit PCI und Stentimplantation RIVA."
 
@@ -97,13 +97,15 @@ Description: "Kardio Klappenvitium: hoehergradige Aortenklappenstenose"
 * encounter = Reference(mii-exa-test-data-kardiologie-encounter-1)
 * recorder.display = "Facharzt fuer Kardiologie"
 * asserter.display = "Facharzt fuer Kardiologie"
-// onsetAge-Variante mit Lebensphase-Beginn (statt onsetDateTime)
+// onsetAge-Variante (statt onsetDateTime)
 * onsetAge = 74 'a' "Jahre"
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#271872005 "Old age (qualifier value)"
-// abatementAge-Variante mit Lebensphase-Ende
-* abatementAge = 75 'a' "Jahre"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#271872005 "Old age (qualifier value)"
+// abatementRange-Variante mit Lebensphase-Ende
+// Lebensphase ist laut de.basisprofil.r4 nur an Range (nicht an Age) zulaessig
+* abatementRange.low = 75 'a' "Jahre"
+* abatementRange.high = 79 'a' "Jahre"
+* abatementRange.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
+* abatementRange.extension[0].valueCodeableConcept = $sct#271872005 "Old age (qualifier value)"
 * recordedDate = "2025-03-10"
 * note.text = "Echokardiographisch hochgradige Aortenklappenstenose (AOeF 0,9 cm2), nach Klappenersatz 03/2025 behoben."
+* code.coding[icd10-gm].extension[2].url = "http://fhir.de/StructureDefinition/seitenlokalisation"
+* code.coding[icd10-gm].extension[2].valueCoding = $seitenlokalisation#L "links"

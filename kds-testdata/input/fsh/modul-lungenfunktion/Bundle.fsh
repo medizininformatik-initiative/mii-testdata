@@ -67,8 +67,6 @@ Description: "Bundle: Lungenfunktion Testdaten Patient-1 (Spirometrie, Bodypleth
 * insert AddBundleEntry(mii-exa-test-data-lungenfunktion-co2-1, Observation)
 * insert AddBundleEntry(mii-exa-test-data-lungenfunktion-lufttemperatur-1, Observation)
 * insert AddBundleEntry(mii-exa-test-data-lungenfunktion-luftfeuchtigkeit-1, Observation)
-* insert AddBundleEntry(mii-exa-test-data-lungenfunktion-gewicht-1, Observation)
-* insert AddBundleEntry(mii-exa-test-data-lungenfunktion-gewicht-2, Observation)
 // Methacholin (Medication + Dosisgaben)
 * insert AddBundleEntry(mii-exa-test-data-lungenfunktion-methacholine-1, Medication)
 * insert AddBundleEntry(mii-exa-test-data-lungenfunktion-dosis-gabe-1, MedicationAdministration)

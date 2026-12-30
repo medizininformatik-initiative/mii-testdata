@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
     ]
   },
   "category": [
@@ -27,14 +27,14 @@
   "code": {
     "coding": [
       {
-        "code": "59328004",
         "system": "http://snomed.info/sct",
+        "code": "59328004",
         "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Forced expired volume in 1 second (observable entity)"
       },
       {
-        "code": "43255-9",
         "system": "http://loinc.org",
+        "code": "43255-9",
         "display": "FEV1 --post dose methacholine"
       }
     ]

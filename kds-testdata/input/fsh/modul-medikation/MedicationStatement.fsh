@@ -15,7 +15,7 @@ Description: "MedicationStatement: ASS 100 mg 1x täglich mittags eine Tablette 
 // PZN- und ATC-Codings direkt in der Medikationsangabe
 * medicationCodeableConcept.coding[Pharmazentralnummer] = $pzn#06312077 "ASS 100 - 1 A Pharma® TAH 100 Tbl. N3"
 * medicationCodeableConcept.coding[atcClassDe] = $atc|2023#B01AC06 "Acetylsalicylsäure"
-* medicationCodeableConcept.coding[atcClassEn] = $atc-who#B01AC06 "acetylsalicylic acid"
+* medicationCodeableConcept.coding[atcClassEn] = $atc-who|2023#B01AC06 "acetylsalicylic acid"
 * medicationCodeableConcept.text = "ASS 100 mg Tabletten"
 * subject = Reference(mii-exa-test-data-patient-1)
 * context = Reference(mii-exa-test-data-patient-1-encounter-1)

@@ -23,9 +23,22 @@ import sys
 import collections
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-BOM = os.path.expanduser(
-    "~/.fhir/packages/de.medizininformatikinitiative.kerndatensatz.complete"
-    "#2027.0.0-ballot.19/package")
+
+
+def _bom_dir():
+    """BOM-Pin aus sushi-config.yaml, wie in ms-coverage.py — sonst bricht die
+    Seite beim naechsten Bump."""
+    cfg = open(os.path.join(ROOT, "kds-testdata", "sushi-config.yaml"),
+               encoding="utf-8").read()
+    m = re.search(r"kerndatensatz\.complete:\s*\n\s*version:\s*(\S+)", cfg)
+    if not m:
+        sys.exit("BOM-Version nicht in sushi-config.yaml gefunden")
+    return os.path.expanduser(
+        "~/.fhir/packages/de.medizininformatikinitiative.kerndatensatz.complete"
+        f"#{m.group(1)}/package")
+
+
+BOM = _bom_dir()
 PLACEHOLDER = re.compile(r"(?i)(todo|tbd|x{2,})")
 
 

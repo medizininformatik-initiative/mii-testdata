@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
     ]
   },
   "category": [
@@ -32,14 +32,14 @@
   "code": {
     "coding": [
       {
-        "code": "251920002",
         "system": "http://snomed.info/sct",
+        "code": "251920002",
         "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Maximum expiratory flow rate at 50 percent of vital capacity (observable entity)"
       },
       {
-        "code": "65822-9",
         "system": "http://loinc.org",
+        "code": "65822-9",
         "display": "Gas flow FEV 50%"
       }
     ]
@@ -87,7 +87,6 @@
         "coding": [
           {
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "code": "1078210003",
             "display": "Z-score calculation technique (qualifier value)"
           }

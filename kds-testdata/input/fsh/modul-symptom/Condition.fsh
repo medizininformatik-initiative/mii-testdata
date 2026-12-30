@@ -69,3 +69,86 @@ Description: "Symptom Condition: Chronische Herzinsuffizienz, NYHA-Klasse II"
 * stage.summary = $sct#421704003 "New York Heart Association Classification - Class II"
 * stage.assessment = Reference(mii-exa-test-data-symptom-observation-3)
 * stage.type = $sct#260998006 "Clinical staging (qualifier value)"
+
+// Abklingen des Symptoms: je eine Variante pro abatement[x]-Slice (clinicalStatus resolved, con-4)
+Instance: mii-exa-test-data-symptom-condition-abat-1
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition
+Usage: #example
+Description: "Symptom Condition: Herzinsuffizienz-Symptomatik, abgeklungen (abatementDateTime)"
+* insert TestDataLabel
+* meta.source = "https://www.charite.de/fhir/kds-testdata"
+* extension[assertedDate].valueDateTime = "2023-11-20"
+* identifier.system = "https://www.charite.de/fhir/sid/symptom-condition"
+* identifier.value = "SYMP-CON-0002-A1"
+* clinicalStatus = $condition-clinical#resolved "Resolved"
+* verificationStatus = $condition-ver-status#confirmed "Confirmed"
+* category = $cs-hl7-condition-category#problem-list-item "Problem List Item"
+* severity = $sct#6736007 "Moderate (severity modifier)"
+* code.coding[+] = $sct#84114007 "Heart failure"
+* code.coding[+] = $icd-10-gm#I50.9 "Herzinsuffizienz, nicht näher bezeichnet"
+* code.coding[=].version = "2026"
+* code.text = "Chronische Herzinsuffizienz"
+* subject = Reference(mii-exa-test-data-symptom-patient-1)
+* encounter = Reference(mii-exa-test-data-symptom-encounter-1)
+* onsetDateTime = "2023-11-20"
+* recordedDate = "2025-03-04"
+* stage.summary = $sct#421704003 "New York Heart Association Classification - Class II"
+* stage.assessment = Reference(mii-exa-test-data-symptom-observation-3)
+* stage.type = $sct#260998006 "Clinical staging (qualifier value)"
+* abatementDateTime = "2024-09-30"
+
+
+Instance: mii-exa-test-data-symptom-condition-abat-2
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition
+Usage: #example
+Description: "Symptom Condition: Herzinsuffizienz-Symptomatik, abgeklungen (abatementPeriod)"
+* insert TestDataLabel
+* meta.source = "https://www.charite.de/fhir/kds-testdata"
+* extension[assertedDate].valueDateTime = "2023-11-20"
+* identifier.system = "https://www.charite.de/fhir/sid/symptom-condition"
+* identifier.value = "SYMP-CON-0002-A2"
+* clinicalStatus = $condition-clinical#resolved "Resolved"
+* verificationStatus = $condition-ver-status#confirmed "Confirmed"
+* category = $cs-hl7-condition-category#problem-list-item "Problem List Item"
+* severity = $sct#6736007 "Moderate (severity modifier)"
+* code.coding[+] = $sct#84114007 "Heart failure"
+* code.coding[+] = $icd-10-gm#I50.9 "Herzinsuffizienz, nicht näher bezeichnet"
+* code.coding[=].version = "2026"
+* code.text = "Chronische Herzinsuffizienz"
+* subject = Reference(mii-exa-test-data-symptom-patient-1)
+* encounter = Reference(mii-exa-test-data-symptom-encounter-1)
+* onsetDateTime = "2023-11-20"
+* recordedDate = "2025-03-04"
+* stage.summary = $sct#421704003 "New York Heart Association Classification - Class II"
+* stage.assessment = Reference(mii-exa-test-data-symptom-observation-3)
+* stage.type = $sct#260998006 "Clinical staging (qualifier value)"
+* abatementPeriod.start = "2024-08-01"
+* abatementPeriod.end = "2024-09-30"
+
+
+Instance: mii-exa-test-data-symptom-condition-abat-3
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition
+Usage: #example
+Description: "Symptom Condition: Herzinsuffizienz-Symptomatik, abgeklungen (abatementRange)"
+* insert TestDataLabel
+* meta.source = "https://www.charite.de/fhir/kds-testdata"
+* extension[assertedDate].valueDateTime = "2023-11-20"
+* identifier.system = "https://www.charite.de/fhir/sid/symptom-condition"
+* identifier.value = "SYMP-CON-0002-A3"
+* clinicalStatus = $condition-clinical#resolved "Resolved"
+* verificationStatus = $condition-ver-status#confirmed "Confirmed"
+* category = $cs-hl7-condition-category#problem-list-item "Problem List Item"
+* severity = $sct#6736007 "Moderate (severity modifier)"
+* code.coding[+] = $sct#84114007 "Heart failure"
+* code.coding[+] = $icd-10-gm#I50.9 "Herzinsuffizienz, nicht näher bezeichnet"
+* code.coding[=].version = "2026"
+* code.text = "Chronische Herzinsuffizienz"
+* subject = Reference(mii-exa-test-data-symptom-patient-1)
+* encounter = Reference(mii-exa-test-data-symptom-encounter-1)
+* onsetDateTime = "2023-11-20"
+* recordedDate = "2025-03-04"
+* stage.summary = $sct#421704003 "New York Heart Association Classification - Class II"
+* stage.assessment = Reference(mii-exa-test-data-symptom-observation-3)
+* stage.type = $sct#260998006 "Clinical staging (qualifier value)"
+* abatementRange.low = 60 'a' "Jahre"
+* abatementRange.high = 62 'a' "Jahre"

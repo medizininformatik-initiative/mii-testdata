@@ -72,6 +72,44 @@
     {
       "url": "http://hl7.org/fhir/StructureDefinition/workflow-instantiatesCanonical",
       "valueCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/ObservationDefinition/mii-obsdef-pro-score-phq-9"
+    },
+    {
+      "extension": [
+        {
+          "url": "triggerType",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "outpatient-appointment",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Outpatient appointment"
+              }
+            ]
+          }
+        },
+        {
+          "url": "triggerDate",
+          "valueDate": "2024-03-15"
+        },
+        {
+          "url": "purpose",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "monitoring",
+                "system": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/CodeSystem/mii-cs-pro-trigger-event-type",
+                "display": "Monitoring"
+              }
+            ]
+          }
+        }
+      ],
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-pro/StructureDefinition/mii-ex-pro-collection-context"
+    }
+  ],
+  "basedOn": [
+    {
+      "reference": "ServiceRequest/mii-exa-test-data-pro-servicerequest-1"
     }
   ],
   "code": {

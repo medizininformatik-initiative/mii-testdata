@@ -40,6 +40,7 @@ Description: "Gruppierung der makroskopischen Messungen beider Prostatastanzen"
 * specimen = Reference(mii-exa-test-data-patho-specimen-01-part)
 * derivedFrom[attached-image] = Reference(mii-exa-test-data-patho-image-1)
 * derivedFrom[dicom-image] = Reference(mii-exa-test-data-patho-imaging-study-1)
+* extension[bodyStructure].valueReference = Reference(mii-exa-test-data-patho-body-structure-1)
 
 // =============================================================================
 // MAKROSKOPISCHE MESSUNGEN - PROSTATA STANZEN

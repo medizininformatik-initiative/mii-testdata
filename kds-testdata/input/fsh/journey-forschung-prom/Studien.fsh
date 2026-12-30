@@ -23,8 +23,8 @@ Description: "ResearchStudy: MII-CARE-PRO-2025 - PROM-gestützte Verlaufsbeobach
 * extension[Eligibility].valueReference = Reference(mii-exa-test-data-patient-11-studien-group-1)
 * extension[Akronym].valueString = "MII-CARE-PRO-2025"
 * extension[Rekrutierung].extension[rekrutierungsstart].valueDate = "2025-01-02"
-* extension[Rekrutierung].extension[rekrutierungsziel].valueInteger = 450
-* extension[Rekrutierung].extension[rekrutierungsstand].valueInteger = 38
+* extension[Rekrutierung].extension[rekrutierungsziel].valueUnsignedInt = 450
+* extension[Rekrutierung].extension[rekrutierungsstand].valueUnsignedInt = 38
 * extension[Rekrutierung].extension[rekrutierungsstand-genauigkeit].valueString = "exakt"
 * extension[Rekrutierung].extension[rekrutierungsstand-datum].valueDate = "2025-02-28"
 * extension[Finanzierung].valueString = "Öffentliche Förderinstitutionen, aus Steuermitteln getragene Institutionen (DFG, BMBF u. a.)"

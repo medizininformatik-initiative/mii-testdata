@@ -131,6 +131,32 @@
     },
     "reference": "Device/mii-exa-test-data-mikrobio-device-bactec-1"
   },
+  "referenceRange": [
+    {
+      "type": {
+        "coding": [
+          {
+            "code": "normal",
+            "system": "http://terminology.hl7.org/CodeSystem/referencerange-meaning",
+            "display": "Normal Range"
+          }
+        ]
+      },
+      "low": {
+        "value": 0,
+        "code": "1",
+        "system": "http://unitsofmeasure.org",
+        "unit": "1"
+      },
+      "high": {
+        "value": 0,
+        "code": "1",
+        "system": "http://unitsofmeasure.org",
+        "unit": "1"
+      },
+      "text": "Kein Nachweis / unauffaellig"
+    }
+  ],
   "status": "final",
   "effectiveDateTime": "2026-04-02T10:00:00+02:00",
   "_effectiveDateTime": {

@@ -24,9 +24,9 @@ Description: "Onko Diagnose: Adenokarzinom des Colon sigmoideum, Erstdiagnose 20
 * subject = Reference(mii-exa-test-data-patient-14)
 * encounter = Reference(mii-exa-test-data-patient-14-encounter-1)
 * recordedDate = "2024-03-06"
-* bodySite.coding[icd-o-3] = $ICDO3#C18.7 "Colon sigmoideum"
+* bodySite.coding[icd-o-3] = $ICDO3|2019#C18.7 "Colon sigmoideum"
 * bodySite.coding[snomed-ct] = $SCT#60184004 "Sigmoid colon structure (body structure)"
-* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3#8140/3 "Adenokarzinom o.n.A."
+* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3|2019#8140/3 "Adenokarzinom o.n.A."
 * extension[morphology-behavior-icdo3].valueCodeableConcept.text = "Mäßig differenziertes Adenokarzinom"
 
 // ----------------------------------------------------------------------------
@@ -72,7 +72,7 @@ Description: "Onko Histologie ICD-O-3: Adenokarzinom o.n.A. (Patient 14)"
 * effectiveDateTime = "2024-03-20"
 * focus = Reference(mii-exa-test-data-patient-14-onko-diagnose-1)
 * specimen = Reference(mii-exa-test-data-patient-14-onko-specimen-1)
-* valueCodeableConcept.coding = $ICDO3#8140/3 "Adenokarzinom o.n.A."
+* valueCodeableConcept.coding = $ICDO3|2019#8140/3 "Adenokarzinom o.n.A."
 
 Instance: mii-exa-test-data-patient-14-onko-grading-1
 InstanceOf: MII_PR_Onko_Grading

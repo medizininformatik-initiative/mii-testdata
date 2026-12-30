@@ -4,12 +4,12 @@
 // ============================================================================
 
 Instance: mii-exa-test-data-lungenfunktion-methacholine-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine
 Usage: #example
 Description: "Lungenfunktion Medication: Methacholin-Provokationsloesung (Provokit 0,33%)"
 * insert TestDataLabel
 * meta.source = "https://www.charite.de/fhir/lungenfunktion-messplatz"
-* code.coding[Pharmazentralnummer] = $pzn#00171345 "Provokit® 0,33%"
+* code.coding[Pharmazentralnummer] = $pzn#00171345 "Provokit® 0,33% 10x2 Durchstechfl. N1"
 * code.coding[atcClassDe] = http://fhir.de/CodeSystem/bfarm/atc#V04CX03 "Methacholin"
 * code.coding[atcClassDe].version = "2026"
 * ingredient[Wirkstoff].itemCodeableConcept.coding[SNOMED] = $sct20260701#109196007 "Methacholine chloride (substance)"
@@ -21,19 +21,20 @@ Description: "Lungenfunktion Medication: Methacholin-Provokationsloesung (Provok
 * code.text = "Methacholinchlorid 0,33% Loesung zur Inhalation (Provokit)"
 * form.coding[EDQM] = $standardterms#11101000 "Nebuliser solution"
 * form.text = "Loesung fuer einen Vernebler"
-* ingredient[Wirkstoff].extension[Wirkstofftyp].valueCoding = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp#IN "ingredient"
+* ingredient[Wirkstoff].extension[Wirkstofftyp].valueCoding = http://fhir.de/CodeSystem/WirkstofftypCS#IN "ingredient"
 * ingredient[Wirkstoff].itemCodeableConcept.text = "Methacholinchlorid"
 // Wirkstoffrelation: Bezug auf die Substanz, auf die sich die Staerkeangabe
 // bezieht (hier identisch mit dem angegebenen Wirkstoff selbst) - gleiches
 // Muster wie mii-exa-test-data-medication-dalbavancin im Medikationsmodul
 * ingredient[Wirkstoff].extension[Wirkstoffrelation].extension[ingredientUri].valueUri = "http://snomed.info/sct#109196007"
-* ingredient[Loesung].extension[Wirkstofftyp].valueCoding = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp#IN "ingredient"
+* ingredient[Loesung].extension[Wirkstofftyp].valueCoding = http://fhir.de/CodeSystem/WirkstofftypCS#IN "ingredient"
 * ingredient[Loesung].itemCodeableConcept.text = "Wasser fuer Injektionszwecke"
 * ingredient[Loesung].extension[Wirkstoffrelation].extension[ingredientUri].valueUri = "http://snomed.info/sct#11713004"
+* status = #active
 
 // Erste Dosisstufe
 Instance: mii-exa-test-data-lungenfunktion-dosis-gabe-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe
 Usage: #example
 Description: "Lungenfunktion Dosisgabe 1: 0.04 mg Methacholin inhalativ"
 * insert TestDataLabel
@@ -61,7 +62,7 @@ Description: "Lungenfunktion Dosisgabe 1: 0.04 mg Methacholin inhalativ"
 
 // Zweite Dosisstufe (Abbruchdosis, PD20 erreicht)
 Instance: mii-exa-test-data-lungenfunktion-dosis-gabe-2
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe
 Usage: #example
 Description: "Lungenfunktion Dosisgabe 2: 0.30 mg Methacholin inhalativ"
 * insert TestDataLabel
@@ -89,7 +90,7 @@ Description: "Lungenfunktion Dosisgabe 2: 0.30 mg Methacholin inhalativ"
 // medication[x]-Variante: medicationCodeableConcept statt medicationReference
 // (beide MS-Alternativen koennen nicht in derselben Instanz koexistieren)
 Instance: mii-exa-test-data-lungenfunktion-dosis-gabe-var-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe
 Usage: #example
 Description: "Lungenfunktion Dosisgabe (Variante): medicationCodeableConcept 0.10 mg Methacholin"
 * insert TestDataLabel

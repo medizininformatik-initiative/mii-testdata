@@ -23,9 +23,7 @@ Description: "Condition: Masern mit Otitis für Patient 1"
 * recordedDate = "2024-02-21"
 // Abatement-Variante Age: Otitis ausgeheilt (con-4: clinicalStatus resolved)
 * clinicalStatus = $condition-clinical#resolved
-* abatementAge = 33 'a' "Jahre"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
+* abatementAge = 46 'a' "Jahre"
 
 Instance: mii-exa-test-data-patient-1-diagnose-2
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose
@@ -38,6 +36,13 @@ Description: "Condition: Otitis media bei anderenorts klassifizierten Viruskrank
 * code.coding[icd10-gm].display = "Otitis media bei anderenorts klassifizierten Viruskrankheiten"
 * onsetDateTime = "2024-02-21"
 * recordedDate = "2024-02-21"
+// Abatement-Variante Range mit Lebensphase-Ende (con-4: clinicalStatus resolved)
+// Lebensphase ist laut de.basisprofil.r4 nur an Range (nicht an Age) zulaessig
+* clinicalStatus = $condition-clinical#resolved
+* abatementRange.low = 45 'a' "Jahre"
+* abatementRange.high = 49 'a' "Jahre"
+* abatementRange.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
+* abatementRange.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 * extension[ReferenzPrimaerdiagnose].url = "http://hl7.org/fhir/StructureDefinition/condition-related"
 * extension[ReferenzPrimaerdiagnose].valueReference = Reference(mii-exa-test-data-patient-1-diagnose-1)
 
@@ -80,10 +85,8 @@ Description: "Condition: Bösartige Neubildung des Magens nicht näher bezeichne
 * meta.source = "https://www.charite.de/fhir/kds-testdata"
 //* meta.profile[0] = "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose|2024.0.0"
 * insert AddDiagnose(C16.9, 2022, mii-exa-test-data-patient-4, 2022-11-30, Bösartige Neubildung des Magens nicht näher bezeichnet)
-// onsetAge-Variante mit Lebensphase-Beginn
-* onsetAge = 61 'a' "Jahre"
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
+// onsetAge-Variante
+* onsetAge = 60 'a' "Jahre"
 
 // Patient-5
 Instance: mii-exa-test-data-patient-5-diagnose-1
@@ -112,6 +115,12 @@ Description: "Condition: Chronische Gastritis, nicht näher bezeichnet für Pati
 * code.coding[sct] = $sct#4556007 "Gastritis (disorder)"
 * bodySite.coding[snomed-ct] = $sct#69695003 "Stomach structure (body structure)"
 * recordedDate = "2022-03-12"
+// onsetRange-Variante mit Lebensphase-Beginn
+// Lebensphase ist laut de.basisprofil.r4 nur an Range (nicht an Age) zulaessig
+* onsetRange.low = 40 'a' "Jahre"
+* onsetRange.high = 44 'a' "Jahre"
+* onsetRange.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
+* onsetRange.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 
 // Patient-7
 Instance: mii-exa-test-data-patient-7-diagnose-1

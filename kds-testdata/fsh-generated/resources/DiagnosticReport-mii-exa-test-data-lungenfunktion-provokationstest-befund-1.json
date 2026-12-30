@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"
     ]
   },
   "category": [
@@ -28,9 +28,9 @@
         },
         {
           "system": "http://snomed.info/sct",
-          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
           "code": "720449003",
-          "display": "Pulmonary function report (record artifact)"
+          "display": "Pulmonary function report (record artifact)",
+          "version": "http://snomed.info/sct/900000000000207008/version/20260701"
         }
       ]
     }
@@ -39,9 +39,9 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "252520007",
-        "display": "Methacholine challenge (procedure)"
+        "display": "Methacholine challenge (procedure)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       }
     ]
   },

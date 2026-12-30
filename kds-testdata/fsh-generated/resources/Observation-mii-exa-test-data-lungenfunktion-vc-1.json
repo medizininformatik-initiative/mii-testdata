@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"
     ]
   },
   "category": [
@@ -32,14 +32,14 @@
   "code": {
     "coding": [
       {
-        "code": "83411002",
         "system": "http://snomed.info/sct",
+        "code": "83411002",
         "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "display": "Slow vital capacity (observable entity)"
       },
       {
-        "code": "19866-3",
         "system": "http://loinc.org",
+        "code": "19866-3",
         "display": "Vital capacity [Volume] Respiratory system by Spirometry"
       }
     ]

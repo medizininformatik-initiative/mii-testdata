@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc"
     ]
   },
   "category": [
@@ -33,13 +33,13 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "1366666000",
-        "display": "Residual volume/total lung capacity ratio (observable entity)"
+        "display": "Residual volume/total lung capacity ratio (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       },
       {
-        "code": "81454-1",
         "system": "http://loinc.org",
+        "code": "81454-1",
         "display": "Residual volume/Total capacity --pre bronchodilation"
       }
     ]

@@ -40,7 +40,7 @@
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.complete",
       "uri": "https://www.medizininformatik-initiative.de/fhir/core/complete/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.complete",
-      "version": "2027.0.0-ballot.19",
+      "version": "2027.0.0-rc.1",
       "id": "de_medizininformatikinitiative_kerndatensatz_complete"
     },
     {
@@ -66,6 +66,12 @@
       "version": "6.0.0",
       "uri": "http://fhir.org/packages/de.gematik.isik/ImplementationGuide/de.gematik.isik",
       "id": "de_gematik_isik"
+    },
+    {
+      "packageId": "de.basisprofil.r4",
+      "version": "1.6.0",
+      "uri": "http://fhir.org/packages/de.basisprofil.r4/ImplementationGuide/de.basisprofil.r4",
+      "id": "de_basisprofil_r4"
     }
   ],
   "definition": {
@@ -223,6 +229,15 @@
         },
         "name": "mii-exa-test-data-patient-1-allergie-1",
         "description": "AllergyIntolerance: Penicillin-Allergie (Urtikaria, moderat) fuer Patient 1",
+        "exampleBoolean": true,
+        "groupingId": "modul-person"
+      },
+      {
+        "reference": {
+          "reference": "AllergyIntolerance/mii-exa-test-data-patient-1-allergie-2"
+        },
+        "name": "mii-exa-test-data-patient-1-allergie-2",
+        "description": "AllergyIntolerance: Penicillin-Allergie fuer Patient 1, Beginn und Ende als Altersbereich mit Lebensphase",
         "exampleBoolean": true,
         "groupingId": "modul-person"
       },
@@ -5456,28 +5471,10 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-test-data-lungenfunktion-gewicht-1"
-        },
-        "name": "mii-exa-test-data-lungenfunktion-gewicht-1",
-        "description": "Lungenfunktion Koerpergewicht: 68 (Einheit 'ug' durch Profil-Pattern vorgegeben, fachlich 'kg')",
-        "exampleBoolean": true,
-        "groupingId": "modul-lungenfunktion"
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-test-data-lungenfunktion-gewicht-2"
-        },
-        "name": "mii-exa-test-data-lungenfunktion-gewicht-2",
-        "description": "Lungenfunktion Koerpergewicht, zweite Waegung (Einheit 'ug' durch Profil-Pattern vorgegeben, fachlich 'kg')",
-        "exampleBoolean": true,
-        "groupingId": "modul-lungenfunktion"
-      },
-      {
-        "reference": {
           "reference": "Observation/mii-exa-test-data-lungenfunktion-hb-1"
         },
         "name": "mii-exa-test-data-lungenfunktion-hb-1",
-        "description": "Lungenfunktion Hb: 13.8 g/dL",
+        "description": "Lungenfunktion Hb (Laboruntersuchung fuer die Hb-Korrektur): 13.8 g/dL",
         "exampleBoolean": true,
         "groupingId": "modul-lungenfunktion"
       },
@@ -6041,6 +6038,15 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-mikrobio-keimzahl-sq-1"
+        },
+        "name": "mii-exa-test-data-mikrobio-keimzahl-sq-1",
+        "description": "Mikrobiologie Keimzahl: semiquantitatives Ergebnis (valueCodeableConcept)",
+        "exampleBoolean": true,
+        "groupingId": "modul-mikrobio"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-mikrobio-mikroskopie-1"
         },
         "name": "mii-exa-test-data-mikrobio-mikroskopie-1",
@@ -6180,6 +6186,15 @@
         },
         "name": "mii-exa-test-data-mikrobio-resistenzkategorie-status-alt-1",
         "description": "Mikrobio: resistenzkategorie-status — Alt-Variante zur MS-Coverage",
+        "exampleBoolean": true,
+        "groupingId": "modul-mikrobio"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-mikrobio-resistenzkategorie-status-dar-1"
+        },
+        "name": "mii-exa-test-data-mikrobio-resistenzkategorie-status-dar-1",
+        "description": "Mikrobio: Resistenzkategorie-Status — MRSA-Status positiv - kein Wert, nur dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "modul-mikrobio"
       },
@@ -6387,6 +6402,15 @@
         },
         "name": "mii-exa-test-data-mikrobio-specimen-2",
         "description": "Mikrobio Specimen: Mittelstrahlurin",
+        "exampleBoolean": true,
+        "groupingId": "modul-mikrobio"
+      },
+      {
+        "reference": {
+          "reference": "Substance/mii-exa-test-data-mikrobio-substance-nacl-1"
+        },
+        "name": "mii-exa-test-data-mikrobio-substance-nacl-1",
+        "description": "Mikrobiologie Substance: isotone Kochsalzloesung (Spuelloesung der BAL)",
         "exampleBoolean": true,
         "groupingId": "modul-mikrobio"
       },
@@ -7475,7 +7499,7 @@
           "reference": "Condition/mii-exa-test-data-onko-diagnose-2"
         },
         "name": "mii-exa-test-data-onko-diagnose-2",
-        "description": "Onkologie Diagnose-Variante - abgeschlossen, onsetAge mit Lebensphase-Beginn und abatementDateTime",
+        "description": "Onkologie Diagnose-Variante - abgeschlossen, onsetRange mit Lebensphase-Beginn und abatementDateTime",
         "exampleBoolean": true,
         "groupingId": "modul-onkologie"
       },
@@ -7484,7 +7508,7 @@
           "reference": "Condition/mii-exa-test-data-onko-diagnose-3"
         },
         "name": "mii-exa-test-data-onko-diagnose-3",
-        "description": "Onkologie Diagnose-Variante - abgeschlossen mit abatementAge",
+        "description": "Onkologie Diagnose-Variante - abgeschlossen mit abatementRange und Lebensphase-Ende",
         "exampleBoolean": true,
         "groupingId": "modul-onkologie"
       },
@@ -7652,6 +7676,15 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-onko-ecog-dar-1"
+        },
+        "name": "mii-exa-test-data-onko-ecog-dar-1",
+        "description": "Onkologie Test ECOG - 1 - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "modul-onkologie"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-onko-fernmetastasen-1"
         },
         "name": "mii-exa-test-data-onko-fernmetastasen-1",
@@ -7710,6 +7743,15 @@
         },
         "name": "mii-exa-test-data-onko-karnofsky-1",
         "description": "Onkologie Test Karnofsky - 80%",
+        "exampleBoolean": true,
+        "groupingId": "modul-onkologie"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-onko-karnofsky-dar-1"
+        },
+        "name": "mii-exa-test-data-onko-karnofsky-dar-1",
+        "description": "Onkologie Test Karnofsky - 80% - kein Wert, nur dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "modul-onkologie"
       },
@@ -8187,6 +8229,15 @@
         },
         "name": "mii-exa-test-data-onko-tnm-t-kategorie-4",
         "description": "Onkologie Test TNM T-Kategorie klinisch - rcT3 (Rezidiv-Staging 2023)",
+        "exampleBoolean": true,
+        "groupingId": "modul-onkologie"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-onko-tnm-t-kategorie-dar-1"
+        },
+        "name": "mii-exa-test-data-onko-tnm-t-kategorie-dar-1",
+        "description": "Onkologie Test TNM T-Kategorie klinisch - ycT2(m), nach neoadjuvanter Therapie, multiple Tumoren - Komponenten mit dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "modul-onkologie"
       },
@@ -9470,6 +9521,15 @@
       },
       {
         "reference": {
+          "reference": "ServiceRequest/mii-exa-test-data-pro-servicerequest-1"
+        },
+        "name": "mii-exa-test-data-pro-servicerequest-1",
+        "description": "PRO ServiceRequest: Anordnung der PRO-Erhebung fuer Patient 1",
+        "exampleBoolean": true,
+        "groupingId": "modul-pro"
+      },
+      {
+        "reference": {
           "reference": "Bundle/mii-exa-test-data-bundle-seltene-1"
         },
         "name": "mii-exa-test-data-bundle-seltene-1",
@@ -9902,6 +9962,15 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-soziodemographie-betreuungssituation-dar-1"
+        },
+        "name": "mii-exa-test-data-soziodemographie-betreuungssituation-dar-1",
+        "description": "Soziodemographie: Betreuung auf Anfrage (Hausnotruf) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "modul-soziodemographie"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-soziodemographie-datenerhebung-1"
         },
         "name": "mii-exa-test-data-soziodemographie-datenerhebung-1",
@@ -9929,10 +9998,28 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-soziodemographie-geburtsland-mutter-dar-1"
+        },
+        "name": "mii-exa-test-data-soziodemographie-geburtsland-mutter-dar-1",
+        "description": "Soziodemographie: Geburtsland der Mutter (Polen) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "modul-soziodemographie"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-soziodemographie-geburtsland-vater-1"
         },
         "name": "mii-exa-test-data-soziodemographie-geburtsland-vater-1",
         "description": "Soziodemographie: Geburtsland des Vaters (Deutschland)",
+        "exampleBoolean": true,
+        "groupingId": "modul-soziodemographie"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-soziodemographie-geburtsland-vater-dar-1"
+        },
+        "name": "mii-exa-test-data-soziodemographie-geburtsland-vater-dar-1",
+        "description": "Soziodemographie: Geburtsland des Vaters (Deutschland) - kein Wert, nur dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "modul-soziodemographie"
       },
@@ -10001,6 +10088,15 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-soziodemographie-soziooekonom-faktoren-dar-1"
+        },
+        "name": "mii-exa-test-data-soziodemographie-soziooekonom-faktoren-dar-1",
+        "description": "Soziodemographie: Soziooekonomischer Faktor (generisch) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "modul-soziodemographie"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-soziodemographie-soziooekonomische-faktoren-1"
         },
         "name": "mii-exa-test-data-soziodemographie-soziooekonomische-faktoren-1",
@@ -10014,6 +10110,15 @@
         },
         "name": "mii-exa-test-data-soziodemographie-vertrauensperson-1",
         "description": "Soziodemographie: Vertrauensperson vorhanden",
+        "exampleBoolean": true,
+        "groupingId": "modul-soziodemographie"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-soziodemographie-vertrauensperson-dar-1"
+        },
+        "name": "mii-exa-test-data-soziodemographie-vertrauensperson-dar-1",
+        "description": "Soziodemographie: Vertrauensperson vorhanden - kein Wert, nur dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "modul-soziodemographie"
       },
@@ -10109,6 +10214,15 @@
       },
       {
         "reference": {
+          "reference": "PlanDefinition/mii-exa-test-data-studien-plandefinition-1"
+        },
+        "name": "Studienprotokoll Version 1.0",
+        "description": "Studie PlanDefinition: Studienprotokoll (Visitenplan) der Beispielstudie",
+        "exampleBoolean": true,
+        "groupingId": "modul-studien"
+      },
+      {
+        "reference": {
           "reference": "ResearchStudy/mii-exa-test-data-studien-studie-1"
         },
         "name": "Biomarker-basierte Verlaufsprognose endokriner Erkrankungen",
@@ -10158,6 +10272,33 @@
         },
         "name": "mii-exa-test-data-symptom-condition-2",
         "description": "Symptom Condition: Chronische Herzinsuffizienz, NYHA-Klasse II",
+        "exampleBoolean": true,
+        "groupingId": "modul-symptom"
+      },
+      {
+        "reference": {
+          "reference": "Condition/mii-exa-test-data-symptom-condition-abat-1"
+        },
+        "name": "mii-exa-test-data-symptom-condition-abat-1",
+        "description": "Symptom Condition: Herzinsuffizienz-Symptomatik, abgeklungen (abatementDateTime)",
+        "exampleBoolean": true,
+        "groupingId": "modul-symptom"
+      },
+      {
+        "reference": {
+          "reference": "Condition/mii-exa-test-data-symptom-condition-abat-2"
+        },
+        "name": "mii-exa-test-data-symptom-condition-abat-2",
+        "description": "Symptom Condition: Herzinsuffizienz-Symptomatik, abgeklungen (abatementPeriod)",
+        "exampleBoolean": true,
+        "groupingId": "modul-symptom"
+      },
+      {
+        "reference": {
+          "reference": "Condition/mii-exa-test-data-symptom-condition-abat-3"
+        },
+        "name": "mii-exa-test-data-symptom-condition-abat-3",
+        "description": "Symptom Condition: Herzinsuffizienz-Symptomatik, abgeklungen (abatementRange)",
         "exampleBoolean": true,
         "groupingId": "modul-symptom"
       },
@@ -11351,6 +11492,15 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-ausbildung-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-ausbildung-dar-1",
+        "description": "Soziodemographie: abgeschlossene Lehre (Patient 11) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-patient-11-sdd-beschaeftigung-1"
         },
         "name": "mii-exa-test-data-patient-11-sdd-beschaeftigung-1",
@@ -11360,10 +11510,28 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-beschaeftigung-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-beschaeftigung-dar-1",
+        "description": "Soziodemographie: Rentnerin (Patient 11) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-patient-11-sdd-einkommen-1"
         },
         "name": "mii-exa-test-data-patient-11-sdd-einkommen-1",
         "description": "Soziodemographie: Haushaltsnettoeinkommen 1.000 bis unter 1.500 Euro (Patient 11)",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-einkommen-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-einkommen-dar-1",
+        "description": "Soziodemographie: Haushaltsnettoeinkommen 1.000 bis unter 1.500 Euro (Patient 11) - kein Wert, nur dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "journey-forschung-prom"
       },
@@ -11387,10 +11555,28 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-haushaltsgroesse-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-haushaltsgroesse-dar-1",
+        "description": "Soziodemographie: Einpersonenhaushalt (Patient 11) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-patient-11-sdd-partnerschaft-1"
         },
         "name": "mii-exa-test-data-patient-11-sdd-partnerschaft-1",
         "description": "Soziodemographie: keine aktuelle Partnerschaft (Patient 11)",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-partnerschaft-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-partnerschaft-dar-1",
+        "description": "Soziodemographie: keine aktuelle Partnerschaft (Patient 11) - kein Wert, nur dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "journey-forschung-prom"
       },
@@ -11405,6 +11591,15 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-schulabschluss-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-schulabschluss-dar-1",
+        "description": "Soziodemographie: Hauptschulabschluss (Patient 11) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-patient-11-sdd-schuljahre-1"
         },
         "name": "mii-exa-test-data-patient-11-sdd-schuljahre-1",
@@ -11414,10 +11609,28 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-schuljahre-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-schuljahre-dar-1",
+        "description": "Soziodemographie: 9 Schuljahre (Patient 11) - kein Wert, nur dataAbsentReason",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-test-data-patient-11-sdd-stellung-1"
         },
         "name": "mii-exa-test-data-patient-11-sdd-stellung-1",
         "description": "Soziodemographie: zuletzt Arbeiterin (Patient 11)",
+        "exampleBoolean": true,
+        "groupingId": "journey-forschung-prom"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-test-data-patient-11-sdd-stellung-dar-1"
+        },
+        "name": "mii-exa-test-data-patient-11-sdd-stellung-dar-1",
+        "description": "Soziodemographie: zuletzt Arbeiterin (Patient 11) - kein Wert, nur dataAbsentReason",
         "exampleBoolean": true,
         "groupingId": "journey-forschung-prom"
       },

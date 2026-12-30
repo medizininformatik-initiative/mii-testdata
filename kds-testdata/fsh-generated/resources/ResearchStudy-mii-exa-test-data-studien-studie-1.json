@@ -98,11 +98,11 @@
         },
         {
           "url": "rekrutierungsziel",
-          "valueInteger": 200
+          "valueUnsignedInt": 200
         },
         {
           "url": "rekrutierungsstand",
-          "valueInteger": 87
+          "valueUnsignedInt": 87
         },
         {
           "url": "rekrutierungsstand-genauigkeit",
@@ -118,6 +118,12 @@
     {
       "url": "https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-finanzierung",
       "valueString": "Öffentliche Förderinstitutionen, aus Steuermitteln getragene Institutionen (DFG, BMBF u. a.)"
+    },
+    {
+      "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.recruitment.eligibility",
+      "valueReference": {
+        "reference": "Group/mii-exa-test-data-studien-group-1"
+      }
     }
   ],
   "identifier": [
@@ -170,6 +176,11 @@
     {
       "name": "Kontrollarm",
       "description": "Standardtherapie"
+    }
+  ],
+  "protocol": [
+    {
+      "reference": "PlanDefinition/mii-exa-test-data-studien-plandefinition-1"
     }
   ],
   "title": "Biomarker-basierte Verlaufsprognose endokriner Erkrankungen",

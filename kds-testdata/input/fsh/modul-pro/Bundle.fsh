@@ -43,3 +43,4 @@ Description: "Bundle: PRO Testdaten Patient-1"
 * insert AddBundleEntry(mii-exa-test-data-patient-1-pro-phq9-obs-1, Observation)
 * insert AddBundleEntry(mii-exa-test-data-patient-1-pro-phq15-score, Observation)
 * insert AddBundleEntry(mii-exa-test-data-patient-1-pro-whodas12-score, Observation)
+* insert AddBundleEntry(mii-exa-test-data-pro-servicerequest-1, ServiceRequest)

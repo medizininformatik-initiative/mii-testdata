@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
     ]
   },
   "category": [
@@ -33,13 +33,13 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "16162007",
-        "display": "Total airway resistance (observable entity)"
+        "display": "Total airway resistance (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       },
       {
-        "code": "20083-2",
         "system": "http://loinc.org",
+        "code": "20083-2",
         "display": "Airway resistance mean by Plethysmograph body box"
       }
     ]

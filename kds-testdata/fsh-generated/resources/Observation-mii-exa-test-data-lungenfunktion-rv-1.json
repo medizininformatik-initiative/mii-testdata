@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"
     ]
   },
   "category": [
@@ -33,13 +33,13 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "42457008",
-        "display": "Residual respiratory volume (observable entity)"
+        "display": "Residual respiratory volume (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       },
       {
-        "code": "20146-7",
         "system": "http://loinc.org",
+        "code": "20146-7",
         "display": "Residual volume"
       }
     ]

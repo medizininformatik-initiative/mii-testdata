@@ -50,6 +50,34 @@
       ]
     }
   ],
+  "onsetRange": {
+    "extension": [
+      {
+        "url": "http://fhir.de/StructureDefinition/lebensphase",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "code": "41847000",
+              "system": "http://snomed.info/sct",
+              "display": "Adulthood (qualifier value)"
+            }
+          ]
+        }
+      }
+    ],
+    "low": {
+      "value": 40,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    },
+    "high": {
+      "value": 44,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    }
+  },
   "clinicalStatus": {
     "coding": [
       {

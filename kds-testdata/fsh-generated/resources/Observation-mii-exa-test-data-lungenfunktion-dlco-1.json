@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"
     ]
   },
   "category": [
@@ -33,13 +33,13 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "1366665001",
-        "display": "Single breath carbon monoxide diffusing capacity (observable entity)"
+        "display": "Single breath carbon monoxide diffusing capacity (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       },
       {
-        "code": "19911-7",
         "system": "http://loinc.org",
+        "code": "19911-7",
         "display": "Diffusion capacity.carbon monoxide"
       }
     ]
@@ -60,8 +60,8 @@
       "code": {
         "coding": [
           {
-            "code": "19910-9",
             "system": "http://loinc.org",
+            "code": "19910-9",
             "display": "Diffusion capacity.carbon monoxide Predicted"
           }
         ]
@@ -77,8 +77,8 @@
       "code": {
         "coding": [
           {
-            "code": "98130-8",
             "system": "http://loinc.org",
+            "code": "98130-8",
             "display": "Diffusion capacity.carbon monoxide/Predicted"
           }
         ]

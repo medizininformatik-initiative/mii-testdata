@@ -39,4 +39,5 @@ Description: "Gruppierung der mikroskopischen Befunde beider Prostatastanzen"
 
 * hasMember[+] = Reference(mii-exa-test-data-patho-histo-typ-03)
 * hasMember[+] = Reference(mii-exa-test-data-patho-morph-text-03)
+* extension[bodyStructure].valueReference = Reference(mii-exa-test-data-patho-body-structure-1)
 

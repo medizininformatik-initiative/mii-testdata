@@ -44,6 +44,16 @@
         "display": "Transient neonatal diabetes mellitus"
       },
       {
+        "extension": [
+          {
+            "url": "http://fhir.de/StructureDefinition/seitenlokalisation",
+            "valueCoding": {
+              "code": "B",
+              "system": "https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION",
+              "display": "beidseits"
+            }
+          }
+        ],
         "code": "P70.2",
         "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
         "display": "Diabetes mellitus beim Neugeborenen",
@@ -72,46 +82,6 @@
       ]
     }
   ],
-  "onsetAge": {
-    "extension": [
-      {
-        "url": "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "255407002",
-              "system": "http://snomed.info/sct",
-              "display": "Neonatal (qualifier value)"
-            }
-          ]
-        }
-      }
-    ],
-    "value": 2,
-    "code": "wk",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Wochen"
-  },
-  "abatementAge": {
-    "extension": [
-      {
-        "url": "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "3658006",
-              "system": "http://snomed.info/sct",
-              "display": "Infancy (qualifier value)"
-            }
-          ]
-        }
-      }
-    ],
-    "value": 9,
-    "code": "mo",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Monate"
-  },
   "note": [
     {
       "text": "Anamnestisch transienter neonataler Diabetes mellitus, unter Insulintherapie im Saeuglingsalter remittiert."
@@ -138,6 +108,18 @@
   },
   "encounter": {
     "reference": "Encounter/mii-exa-test-data-seltene-encounter-1"
+  },
+  "onsetAge": {
+    "value": 2,
+    "code": "wk",
+    "system": "http://unitsofmeasure.org",
+    "unit": "Wochen"
+  },
+  "abatementAge": {
+    "value": 9,
+    "code": "mo",
+    "system": "http://unitsofmeasure.org",
+    "unit": "Monate"
   },
   "recordedDate": "2025-04-15"
 }

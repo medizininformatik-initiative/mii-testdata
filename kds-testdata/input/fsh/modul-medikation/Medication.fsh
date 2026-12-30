@@ -25,8 +25,8 @@ Description: "Medication: Dalbavancin"
 * form.coding[EDQM] = $standardterms#50043000 "Powder for concentrate for solution for infusion"
 // MS-Extensions am ingredient: Wirkstofftyp (Coding) und Wirkstoffrelation
 // (komplex, ingredientUri auf die ASK-Substanz)
-* ingredient.extension[0].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp"
-* ingredient.extension[0].valueCoding = https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp#IN "ingredient"
+* ingredient.extension[0].url = "http://fhir.de/StructureDefinition/WirkstofftypEX"
+* ingredient.extension[0].valueCoding = http://fhir.de/CodeSystem/WirkstofftypCS#IN "ingredient"
 * ingredient.extension[1].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation"
 * ingredient.extension[1].extension[0].url = "ingredientUri"
 * ingredient.extension[1].extension[0].valueUri = "http://fhir.de/CodeSystem/ask#33395"

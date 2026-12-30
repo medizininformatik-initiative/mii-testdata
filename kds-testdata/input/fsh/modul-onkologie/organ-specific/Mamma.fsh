@@ -179,4 +179,5 @@ Description: "Onkologie Test Mamma Sozialdienst - Psychosoziale Beratung"
 * note.text = "Psychosoziale Beratung durch den Sozialdienst."
 * outcome = $mii-cs-onko-residualstatus#R0 "Kein Residualtumor"
 * partOf = Reference(mii-exa-test-data-onko-mamma-operation-1)
+* code.coding[ops].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#B "beidseits"
 

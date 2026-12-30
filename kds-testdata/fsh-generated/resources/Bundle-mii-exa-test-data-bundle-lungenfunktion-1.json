@@ -102,7 +102,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-umgebung"
           ]
         },
         "type": [
@@ -148,16 +148,16 @@
           ],
           "source": "https://www.charite.de/fhir/kds-testdata",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie-messung"
           ]
         },
         "category": {
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "23426006",
-              "display": "Measurement of respiratory function (procedure)"
+              "display": "Measurement of respiratory function (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -165,9 +165,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "127783003",
-              "display": "Spirometry (procedure)"
+              "display": "Spirometry (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
               "extension": [
@@ -266,16 +266,16 @@
           ],
           "source": "https://www.charite.de/fhir/kds-testdata",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie-messung"
           ]
         },
         "category": {
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "23426006",
-              "display": "Measurement of respiratory function (procedure)"
+              "display": "Measurement of respiratory function (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -283,9 +283,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "28275007",
-              "display": "Total body plethysmography (procedure)"
+              "display": "Total body plethysmography (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
               "extension": [
@@ -384,16 +384,16 @@
           ],
           "source": "https://www.charite.de/fhir/kds-testdata",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion-messung"
           ]
         },
         "category": {
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "23426006",
-              "display": "Measurement of respiratory function (procedure)"
+              "display": "Measurement of respiratory function (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -401,9 +401,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "36421003",
-              "display": "Carbon monoxide diffusing capacity measurement (procedure)"
+              "display": "Carbon monoxide diffusing capacity measurement (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
               "extension": [
@@ -502,16 +502,16 @@
           ],
           "source": "https://www.charite.de/fhir/kds-testdata",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest-messung"
           ]
         },
         "category": {
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-              "code": "323426006",
-              "display": "Measurement of respiratory function (procedure)"
+              "code": "23426006",
+              "display": "Measurement of respiratory function (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -519,9 +519,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "252520007",
-              "display": "Methacholine challenge (procedure)"
+              "display": "Methacholine challenge (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
               "extension": [
@@ -740,7 +740,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-spirometrie"
           ]
         },
         "category": [
@@ -757,9 +757,9 @@
               },
               {
                 "system": "http://snomed.info/sct",
-                "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                 "code": "720449003",
-                "display": "Pulmonary function report (record artifact)"
+                "display": "Pulmonary function report (record artifact)",
+                "version": "http://snomed.info/sct/900000000000207008/version/20260701"
               }
             ]
           }
@@ -768,13 +768,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "127783003",
-              "display": "Spirometry (procedure)"
+              "display": "Spirometry (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "system": "http://loinc.org",
               "code": "18759-1",
+              "system": "http://loinc.org",
               "display": "Spirometry study"
             }
           ]
@@ -855,7 +855,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bodyplethysmographie"
           ]
         },
         "category": [
@@ -872,9 +872,9 @@
               },
               {
                 "system": "http://snomed.info/sct",
-                "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                 "code": "720449003",
-                "display": "Pulmonary function report (record artifact)"
+                "display": "Pulmonary function report (record artifact)",
+                "version": "http://snomed.info/sct/900000000000207008/version/20260701"
               }
             ]
           }
@@ -883,9 +883,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "28275007",
-              "display": "Total body plethysmography (procedure)"
+              "display": "Total body plethysmography (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -989,7 +989,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-diffusion"
           ]
         },
         "category": [
@@ -1006,9 +1006,9 @@
               },
               {
                 "system": "http://snomed.info/sct",
-                "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                 "code": "720449003",
-                "display": "Pulmonary function report (record artifact)"
+                "display": "Pulmonary function report (record artifact)",
+                "version": "http://snomed.info/sct/900000000000207008/version/20260701"
               }
             ]
           }
@@ -1017,9 +1017,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "36421003",
-              "display": "Carbon monoxide diffusing capacity measurement (procedure)"
+              "display": "Carbon monoxide diffusing capacity measurement (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -1093,7 +1093,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-provokationstest"
           ]
         },
         "category": [
@@ -1110,9 +1110,9 @@
               },
               {
                 "system": "http://snomed.info/sct",
-                "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                 "code": "720449003",
-                "display": "Pulmonary function report (record artifact)"
+                "display": "Pulmonary function report (record artifact)",
+                "version": "http://snomed.info/sct/900000000000207008/version/20260701"
               }
             ]
           }
@@ -1121,9 +1121,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "252520007",
-              "display": "Methacholine challenge (procedure)"
+              "display": "Methacholine challenge (procedure)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -1203,7 +1203,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"
           ]
         },
         "category": [
@@ -1225,9 +1225,9 @@
             },
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "271625008",
-              "display": "Rate of spontaneous respiration (observable entity)"
+              "display": "Rate of spontaneous respiration (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -1316,7 +1316,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
           ]
         },
         "category": [
@@ -1337,14 +1337,14 @@
         "code": {
           "coding": [
             {
-              "code": "59328004",
               "system": "http://snomed.info/sct",
+              "code": "59328004",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Forced expired volume in 1 second (observable entity)"
             },
             {
-              "code": "20150-9",
               "system": "http://loinc.org",
+              "code": "20150-9",
               "display": "FEV1"
             }
           ]
@@ -1424,18 +1424,17 @@
             }
           },
           {
+            "valueQuantity": {
+              "value": -1.9
+            },
             "code": {
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                   "code": "1078210003",
                   "display": "Z-score calculation technique (qualifier value)"
                 }
               ]
-            },
-            "valueQuantity": {
-              "value": -1.9
             }
           }
         ],
@@ -1494,7 +1493,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc"
           ]
         },
         "category": [
@@ -1515,14 +1514,14 @@
         "code": {
           "coding": [
             {
-              "code": "50834005",
               "system": "http://snomed.info/sct",
+              "code": "50834005",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Forced vital capacity (observable entity)"
             },
             {
-              "code": "19868-9",
               "system": "http://loinc.org",
+              "code": "19868-9",
               "display": "Forced vital capacity [Volume] Respiratory system by Spirometry"
             }
           ]
@@ -1657,7 +1656,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc"
           ]
         },
         "category": [
@@ -1678,14 +1677,14 @@
         "code": {
           "coding": [
             {
-              "code": "251944000",
               "system": "http://snomed.info/sct",
+              "code": "251944000",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Forced expired volume in one second/forced vital capacity ratio (observable entity)"
             },
             {
-              "code": "19926-5",
               "system": "http://loinc.org",
+              "code": "19926-5",
               "display": "FEV1/FVC"
             }
           ]
@@ -1800,7 +1799,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic"
           ]
         },
         "category": [
@@ -1822,13 +1821,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "29533001",
-              "display": "Inspiratory capacity (observable entity)"
+              "display": "Inspiratory capacity (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "19852-3",
               "system": "http://loinc.org",
+              "code": "19852-3",
               "display": "Inspiratory capacity by Spirometry"
             }
           ]
@@ -1951,7 +1950,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv"
           ]
         },
         "category": [
@@ -1972,14 +1971,14 @@
         "code": {
           "coding": [
             {
-              "code": "55532004",
               "system": "http://snomed.info/sct",
+              "code": "55532004",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Expiratory reserve volume (observable entity)"
             },
             {
-              "code": "19924-0",
               "system": "http://loinc.org",
+              "code": "19924-0",
               "display": "Expiratory reserve"
             }
           ]
@@ -2085,7 +2084,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef"
           ]
         },
         "category": [
@@ -2106,14 +2105,14 @@
         "code": {
           "coding": [
             {
-              "code": "251920002",
               "system": "http://snomed.info/sct",
+              "code": "251920002",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Maximum expiratory flow rate at 50 percent of vital capacity (observable entity)"
             },
             {
-              "code": "65822-9",
               "system": "http://loinc.org",
+              "code": "65822-9",
               "display": "Gas flow FEV 50%"
             }
           ]
@@ -2161,7 +2160,6 @@
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                   "code": "1078210003",
                   "display": "Z-score calculation technique (qualifier value)"
                 }
@@ -2217,7 +2215,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
           ]
         },
         "category": [
@@ -2238,14 +2236,14 @@
         "code": {
           "coding": [
             {
-              "code": "18491006",
               "system": "http://snomed.info/sct",
+              "code": "18491006",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Peak expiratory flow rate (observable entity)"
             },
             {
-              "code": "33452-4",
               "system": "http://loinc.org",
+              "code": "33452-4",
               "display": "Maximum expiratory gas flow Respiratory system airway"
             }
           ]
@@ -2371,7 +2369,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc"
           ]
         },
         "category": [
@@ -2392,14 +2390,14 @@
         "code": {
           "coding": [
             {
-              "code": "83411002",
               "system": "http://snomed.info/sct",
+              "code": "83411002",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Slow vital capacity (observable entity)"
             },
             {
-              "code": "19866-3",
               "system": "http://loinc.org",
+              "code": "19866-3",
               "display": "Vital capacity [Volume] Respiratory system by Spirometry"
             }
           ]
@@ -2525,7 +2523,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
           ]
         },
         "category": [
@@ -2547,13 +2545,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "65825000",
-              "display": "Functional residual capacity (observable entity)"
+              "display": "Functional residual capacity (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "19846-5",
               "system": "http://loinc.org",
+              "code": "19846-5",
               "display": "Functional residual capacity by Plethysmograph body box"
             }
           ]
@@ -2656,7 +2654,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
           ]
         },
         "category": [
@@ -2678,13 +2676,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "16162007",
-              "display": "Total airway resistance (observable entity)"
+              "display": "Total airway resistance (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "20083-2",
               "system": "http://loinc.org",
+              "code": "20083-2",
               "display": "Airway resistance mean by Plethysmograph body box"
             }
           ]
@@ -2787,7 +2785,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
           ]
         },
         "category": [
@@ -2809,13 +2807,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "1366667009",
-              "display": "Specific airway resistance (observable entity)"
+              "display": "Specific airway resistance (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "91980-3",
               "system": "http://loinc.org",
+              "code": "91980-3",
               "display": "Specific airway resistance by Plethysmograph body box"
             }
           ]
@@ -2918,7 +2916,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-effektiv"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-effektiv"
           ]
         },
         "category": [
@@ -2940,13 +2938,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "1366667009",
-              "display": "Specific airway resistance (observable entity)"
+              "display": "Specific airway resistance (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "98084-7",
               "system": "http://loinc.org",
+              "code": "98084-7",
               "display": "Specific effective resistance.airway mean Calculated"
             }
           ]
@@ -3049,7 +3047,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
           ]
         },
         "category": [
@@ -3071,9 +3069,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "79412009",
-              "display": "Specific airway conductance (observable entity)"
+              "display": "Specific airway conductance (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -3123,7 +3121,6 @@
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                   "code": "1078210003",
                   "display": "Z-score calculation technique (qualifier value)"
                 }
@@ -3144,9 +3141,9 @@
         "issued": "2025-02-18T12:00:00+01:00",
         "valueQuantity": {
           "value": 0.74,
-          "code": "/kPA.s",
+          "code": "/(kPa.s)",
           "system": "http://unitsofmeasure.org",
-          "unit": "/kPA*s"
+          "unit": "/(kPa.s)"
         },
         "method": {
           "coding": [
@@ -3179,7 +3176,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-tlc"
           ]
         },
         "category": [
@@ -3201,13 +3198,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "57566009",
-              "display": "Total lung capacity (observable entity)"
+              "display": "Total lung capacity (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "19859-8",
               "system": "http://loinc.org",
+              "code": "19859-8",
               "display": "Total lung capacity by Plethysmograph body box"
             }
           ]
@@ -3330,7 +3327,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv"
           ]
         },
         "category": [
@@ -3352,13 +3349,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "42457008",
-              "display": "Residual respiratory volume (observable entity)"
+              "display": "Residual respiratory volume (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "20146-7",
               "system": "http://loinc.org",
+              "code": "20146-7",
               "display": "Residual volume"
             }
           ]
@@ -3481,7 +3478,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rvl-tlc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-rv-tlc"
           ]
         },
         "category": [
@@ -3503,13 +3500,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "1366666000",
-              "display": "Residual volume/total lung capacity ratio (observable entity)"
+              "display": "Residual volume/total lung capacity ratio (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "81454-1",
               "system": "http://loinc.org",
+              "code": "81454-1",
               "display": "Residual volume/Total capacity --pre bronchodilation"
             }
           ]
@@ -3618,7 +3615,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlco"
           ]
         },
         "category": [
@@ -3640,13 +3637,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "1366665001",
-              "display": "Single breath carbon monoxide diffusing capacity (observable entity)"
+              "display": "Single breath carbon monoxide diffusing capacity (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "19911-7",
               "system": "http://loinc.org",
+              "code": "19911-7",
               "display": "Diffusion capacity.carbon monoxide"
             }
           ]
@@ -3667,8 +3664,8 @@
             "code": {
               "coding": [
                 {
-                  "code": "19910-9",
                   "system": "http://loinc.org",
+                  "code": "19910-9",
                   "display": "Diffusion capacity.carbon monoxide Predicted"
                 }
               ]
@@ -3684,8 +3681,8 @@
             "code": {
               "coding": [
                 {
-                  "code": "98130-8",
                   "system": "http://loinc.org",
+                  "code": "98130-8",
                   "display": "Diffusion capacity.carbon monoxide/Predicted"
                 }
               ]
@@ -3766,7 +3763,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dlcoc"
           ]
         },
         "category": [
@@ -3787,8 +3784,8 @@
         "code": {
           "coding": [
             {
-              "code": "19913-3",
               "system": "http://loinc.org",
+              "code": "19913-3",
               "display": "Diffusion capacity.carbon monoxide adjusted for hemoglobin"
             }
           ]
@@ -3838,9 +3835,9 @@
             "code": {
               "coding": [
                 {
+                  "code": "1078210003",
                   "system": "http://snomed.info/sct",
                   "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-                  "code": "1078210003",
                   "display": "Z-score calculation technique (qualifier value)"
                 }
               ]
@@ -3895,7 +3892,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kco"
           ]
         },
         "category": [
@@ -3917,13 +3914,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "251952002",
-              "display": "Transfer coefficient (respiratory measure) (observable entity)"
+              "display": "Transfer coefficient (respiratory measure) (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "19916-6",
               "system": "http://loinc.org",
+              "code": "19916-6",
               "display": "Diffusion capacity/Alveolar volume"
             }
           ]
@@ -4049,7 +4046,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-kcoc"
           ]
         },
         "category": [
@@ -4128,7 +4125,6 @@
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                   "code": "1078210003",
                   "display": "Z-score calculation technique (qualifier value)"
                 }
@@ -4184,7 +4180,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-va"
           ]
         },
         "category": [
@@ -4206,9 +4202,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "251953007",
-              "display": "Alveolar volume (observable entity)"
+              "display": "Alveolar volume (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -4255,7 +4251,6 @@
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                   "code": "1078210003",
                   "display": "Z-score calculation technique (qualifier value)"
                 }
@@ -4311,39 +4306,45 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb"
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab"
           ]
         },
+        "identifier": [
+          {
+            "assigner": {
+              "identifier": {
+                "system": "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
+                "value": "Charité"
+              }
+            },
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "OBI"
+                }
+              ]
+            },
+            "system": "https://www.charite.de/fhir/sid/lab-results",
+            "value": "LUFU_HB_000001"
+          }
+        ],
         "category": [
           {
             "coding": [
               {
-                "code": "procedure",
-                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              },
+              {
+                "code": "26436-6",
+                "system": "http://loinc.org",
+                "display": "Laboratory studies (set)"
               }
             ]
           }
         ],
-        "partOf": [
-          {
-            "reference": "Procedure/mii-exa-test-data-lungenfunktion-diffusion-messung-1"
-          }
-        ],
-        "code": {
-          "coding": [
-            {
-              "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-              "code": "38082009",
-              "display": "Hemoglobin (substance)"
-            },
-            {
-              "system": "http://loinc.org",
-              "code": "718-7",
-              "display": "Hemoglobin [Mass/volume] in Blood"
-            }
-          ]
-        },
         "interpretation": [
           {
             "coding": [
@@ -4359,21 +4360,16 @@
           {
             "low": {
               "value": 12,
-              "code": "g{Hemoglobin}/dL",
+              "code": "g/dL",
               "system": "http://unitsofmeasure.org",
-              "unit": "g{Hemoglobin}/dL"
+              "unit": "gram per deciliter"
             },
             "high": {
               "value": 15.5,
-              "code": "g{Hemoglobin}/dL",
+              "code": "g/dL",
               "system": "http://unitsofmeasure.org",
-              "unit": "g{Hemoglobin}/dL"
+              "unit": "gram per deciliter"
             }
-          }
-        ],
-        "derivedFrom": [
-          {
-            "reference": "DocumentReference/mii-exa-test-data-lungenfunktion-docref-rohdaten-1"
           }
         ],
         "hasMember": [
@@ -4381,23 +4377,36 @@
             "reference": "Observation/mii-exa-test-data-lungenfunktion-hb-2"
           }
         ],
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "value": 13.8,
+          "code": "g/dL",
+          "unit": "gram per deciliter"
+        },
         "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "718-7",
+              "system": "http://loinc.org",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ]
+        },
         "subject": {
           "reference": "Patient/mii-exa-test-data-lungenfunktion-patient-1"
         },
-        "issued": "2025-02-18T12:00:00+01:00",
-        "valueQuantity": {
-          "value": 13.8,
-          "code": "g{Hemoglobin}/dL",
-          "system": "http://unitsofmeasure.org",
-          "unit": "g{Hemoglobin}/dL"
+        "encounter": {
+          "reference": "Encounter/mii-exa-test-data-lungenfunktion-encounter-1"
         },
+        "effectiveDateTime": "2025-02-18T08:40:00+01:00",
+        "issued": "2025-02-18T08:55:00+01:00",
         "method": {
           "coding": [
             {
-              "code": "258104002",
+              "code": "83561000052101",
               "system": "http://snomed.info/sct",
-              "display": "Measured (qualifier value)"
+              "display": "Photometry technique (qualifier value)"
             }
           ]
         }
@@ -4422,39 +4431,45 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-hb"
+            "https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/ObservationLab"
           ]
         },
+        "identifier": [
+          {
+            "assigner": {
+              "identifier": {
+                "system": "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
+                "value": "Charité"
+              }
+            },
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "OBI"
+                }
+              ]
+            },
+            "system": "https://www.charite.de/fhir/sid/lab-results",
+            "value": "LUFU_HB_000002"
+          }
+        ],
         "category": [
           {
             "coding": [
               {
-                "code": "procedure",
-                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              },
+              {
+                "code": "26436-6",
+                "system": "http://loinc.org",
+                "display": "Laboratory studies (set)"
               }
             ]
           }
         ],
-        "partOf": [
-          {
-            "reference": "Procedure/mii-exa-test-data-lungenfunktion-diffusion-messung-1"
-          }
-        ],
-        "code": {
-          "coding": [
-            {
-              "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-              "code": "38082009",
-              "display": "Hemoglobin (substance)"
-            },
-            {
-              "system": "http://loinc.org",
-              "code": "718-7",
-              "display": "Hemoglobin [Mass/volume] in Blood"
-            }
-          ]
-        },
         "interpretation": [
           {
             "coding": [
@@ -4470,35 +4485,48 @@
           {
             "low": {
               "value": 12,
-              "code": "g{Hemoglobin}/dL",
+              "code": "g/dL",
               "system": "http://unitsofmeasure.org",
-              "unit": "g{Hemoglobin}/dL"
+              "unit": "gram per deciliter"
             },
             "high": {
               "value": 15.5,
-              "code": "g{Hemoglobin}/dL",
+              "code": "g/dL",
               "system": "http://unitsofmeasure.org",
-              "unit": "g{Hemoglobin}/dL"
+              "unit": "gram per deciliter"
             }
           }
         ],
+        "valueQuantity": {
+          "system": "http://unitsofmeasure.org",
+          "value": 13.6,
+          "code": "g/dL",
+          "unit": "gram per deciliter"
+        },
         "status": "final",
+        "code": {
+          "coding": [
+            {
+              "code": "718-7",
+              "system": "http://loinc.org",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ]
+        },
         "subject": {
           "reference": "Patient/mii-exa-test-data-lungenfunktion-patient-1"
         },
-        "issued": "2025-02-18T12:00:00+01:00",
-        "valueQuantity": {
-          "value": 13.6,
-          "code": "g{Hemoglobin}/dL",
-          "system": "http://unitsofmeasure.org",
-          "unit": "g{Hemoglobin}/dL"
+        "encounter": {
+          "reference": "Encounter/mii-exa-test-data-lungenfunktion-encounter-1"
         },
+        "effectiveDateTime": "2025-02-18T08:45:00+01:00",
+        "issued": "2025-02-18T08:58:00+01:00",
         "method": {
           "coding": [
             {
-              "code": "258104002",
+              "code": "83561000052101",
               "system": "http://snomed.info/sct",
-              "display": "Measured (qualifier value)"
+              "display": "Photometry technique (qualifier value)"
             }
           ]
         }
@@ -4523,7 +4551,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf"
           ]
         },
         "category": [
@@ -4545,9 +4573,9 @@
             },
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "271625008",
-              "display": "Rate of spontaneous respiration (observable entity)"
+              "display": "Rate of spontaneous respiration (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -4626,7 +4654,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
           ]
         },
         "category": [
@@ -4642,14 +4670,14 @@
         "code": {
           "coding": [
             {
-              "code": "59328004",
               "system": "http://snomed.info/sct",
+              "code": "59328004",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Forced expired volume in 1 second (observable entity)"
             },
             {
-              "code": "43253-4",
               "system": "http://loinc.org",
+              "code": "43253-4",
               "display": "FEV1 --pre dose methacholine"
             }
           ]
@@ -4707,7 +4735,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev"
           ]
         },
         "category": [
@@ -4723,14 +4751,14 @@
         "code": {
           "coding": [
             {
-              "code": "59328004",
               "system": "http://snomed.info/sct",
+              "code": "59328004",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Forced expired volume in 1 second (observable entity)"
             },
             {
-              "code": "43255-9",
               "system": "http://loinc.org",
+              "code": "43255-9",
               "display": "FEV1 --post dose methacholine"
             }
           ]
@@ -4788,7 +4816,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef"
           ]
         },
         "category": [
@@ -4804,14 +4832,14 @@
         "code": {
           "coding": [
             {
-              "code": "18491006",
               "system": "http://snomed.info/sct",
+              "code": "18491006",
               "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "display": "Peak expiratory flow rate (observable entity)"
             },
             {
-              "code": "33452-4",
               "system": "http://loinc.org",
+              "code": "33452-4",
               "display": "Maximum expiratory gas flow Respiratory system airway"
             }
           ]
@@ -4869,7 +4897,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r"
           ]
         },
         "category": [
@@ -4886,13 +4914,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "16162007",
-              "display": "Total airway resistance (observable entity)"
+              "display": "Total airway resistance (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "20083-2",
               "system": "http://loinc.org",
+              "code": "20083-2",
               "display": "Airway resistance mean by Plethysmograph body box"
             }
           ]
@@ -4950,7 +4978,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-r-spezifisch"
           ]
         },
         "category": [
@@ -4967,13 +4995,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "1366667009",
-              "display": "Specific airway resistance (observable entity)"
+              "display": "Specific airway resistance (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "91980-3",
               "system": "http://loinc.org",
+              "code": "91980-3",
               "display": "Specific airway resistance by Plethysmograph body box"
             }
           ]
@@ -5031,7 +5059,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-frc"
           ]
         },
         "category": [
@@ -5048,13 +5076,13 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "65825000",
-              "display": "Functional residual capacity (observable entity)"
+              "display": "Functional residual capacity (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             },
             {
-              "code": "19846-5",
               "system": "http://loinc.org",
+              "code": "19846-5",
               "display": "Functional residual capacity by Plethysmograph body box"
             }
           ]
@@ -5112,7 +5140,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-schwellwert"
           ]
         },
         "category": [
@@ -5130,21 +5158,6 @@
             "reference": "MedicationAdministration/mii-exa-test-data-lungenfunktion-dosis-gabe-2"
           }
         ],
-        "code": {
-          "coding": [
-            {
-              "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-              "code": "1376040001",
-              "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
-            },
-            {
-              "system": "http://loinc.org",
-              "code": "65866-6",
-              "display": "Methacholine [Mass] of Dose"
-            }
-          ]
-        },
         "interpretation": [
           {
             "coding": [
@@ -5156,6 +5169,16 @@
             ]
           }
         ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "1376040001",
+              "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
+            }
+          ]
+        },
         "status": "final",
         "subject": {
           "reference": "Patient/mii-exa-test-data-lungenfunktion-patient-1"
@@ -5188,7 +5211,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-kumuliert"
           ]
         },
         "category": [
@@ -5206,21 +5229,6 @@
             "reference": "MedicationAdministration/mii-exa-test-data-lungenfunktion-dosis-gabe-2"
           }
         ],
-        "code": {
-          "coding": [
-            {
-              "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-              "code": "1376040001",
-              "display": "Dose of methacholine to achieve maximal drop of forced expired volume in 1 second (observable entity)"
-            },
-            {
-              "system": "http://loinc.org",
-              "code": "65866-6",
-              "display": "Methacholine [Mass] of Dose"
-            }
-          ]
-        },
         "interpretation": [
           {
             "coding": [
@@ -5232,6 +5240,15 @@
             ]
           }
         ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "65866-6",
+              "display": "Methacholine [Mass] of Dose"
+            }
+          ]
+        },
         "status": "final",
         "subject": {
           "reference": "Patient/mii-exa-test-data-lungenfunktion-patient-1"
@@ -5264,7 +5281,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-co2-konzentration"
           ]
         },
         "category": [
@@ -5281,9 +5298,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "250780004",
-              "display": "Carbon dioxide concentration (observable entity)"
+              "display": "Carbon dioxide concentration (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -5335,7 +5352,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
           ]
         },
         "category": [
@@ -5352,9 +5369,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "250825003",
-              "display": "Ambient temperature (observable entity)"
+              "display": "Ambient temperature (observable entity)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -5406,7 +5423,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-luftfeuchtigkeit"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-luftfeuchtigkeit"
           ]
         },
         "category": [
@@ -5423,9 +5440,9 @@
           "coding": [
             {
               "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
               "code": "3525006",
-              "display": "Humidity (physical force)"
+              "display": "Humidity (physical force)",
+              "version": "http://snomed.info/sct/900000000000207008/version/20260701"
             }
           ]
         },
@@ -5461,239 +5478,6 @@
     {
       "request": {
         "method": "PUT",
-        "url": "Observation/mii-exa-test-data-lungenfunktion-gewicht-1"
-      },
-      "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-lungenfunktion-gewicht-1",
-      "resource": {
-        "resourceType": "Observation",
-        "id": "mii-exa-test-data-lungenfunktion-gewicht-1",
-        "meta": {
-          "security": [
-            {
-              "code": "HTEST",
-              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-              "display": "test health data"
-            }
-          ],
-          "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
-          "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-gewicht"
-          ]
-        },
-        "category": [
-          {
-            "coding": [
-              {
-                "code": "procedure",
-                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
-              }
-            ]
-          }
-        ],
-        "partOf": [
-          {
-            "reference": "Procedure/mii-exa-test-data-lungenfunktion-bodyplethysmographie-messung-1"
-          }
-        ],
-        "code": {
-          "coding": [
-            {
-              "code": "27113001",
-              "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-              "display": "Body weight (observable entity)"
-            },
-            {
-              "code": "29463-7",
-              "system": "http://loinc.org",
-              "display": "Body weight"
-            }
-          ]
-        },
-        "interpretation": [
-          {
-            "coding": [
-              {
-                "code": "N",
-                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
-                "display": "Normal"
-              }
-            ]
-          }
-        ],
-        "derivedFrom": [
-          {
-            "reference": "DocumentReference/mii-exa-test-data-lungenfunktion-docref-rohdaten-1"
-          }
-        ],
-        "hasMember": [
-          {
-            "reference": "Observation/mii-exa-test-data-lungenfunktion-gewicht-2"
-          }
-        ],
-        "component": [
-          {
-            "code": {
-              "coding": [
-                {
-                  "code": "50064-5",
-                  "system": "http://loinc.org",
-                  "display": "Ideal body weight"
-                }
-              ]
-            },
-            "valueQuantity": {
-              "value": 65,
-              "code": "ug",
-              "system": "http://unitsofmeasure.org",
-              "unit": "ug"
-            }
-          },
-          {
-            "code": {
-              "coding": [
-                {
-                  "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-                  "code": "1078210003",
-                  "display": "Z-score calculation technique (qualifier value)"
-                }
-              ]
-            },
-            "valueQuantity": {
-              "value": 0.3,
-              "code": "1",
-              "system": "http://unitsofmeasure.org",
-              "unit": "SD"
-            }
-          }
-        ],
-        "referenceRange": [
-          {
-            "low": {
-              "value": 55,
-              "code": "ug",
-              "system": "http://unitsofmeasure.org",
-              "unit": "ug"
-            },
-            "high": {
-              "value": 85,
-              "code": "ug",
-              "system": "http://unitsofmeasure.org",
-              "unit": "ug"
-            }
-          }
-        ],
-        "status": "final",
-        "subject": {
-          "reference": "Patient/mii-exa-test-data-lungenfunktion-patient-1"
-        },
-        "issued": "2025-02-18T12:00:00+01:00",
-        "valueQuantity": {
-          "value": 68,
-          "code": "ug",
-          "system": "http://unitsofmeasure.org",
-          "unit": "ug"
-        },
-        "method": {
-          "coding": [
-            {
-              "code": "39857003",
-              "system": "http://snomed.info/sct",
-              "display": "Weighing patient (procedure)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "request": {
-        "method": "PUT",
-        "url": "Observation/mii-exa-test-data-lungenfunktion-gewicht-2"
-      },
-      "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-lungenfunktion-gewicht-2",
-      "resource": {
-        "resourceType": "Observation",
-        "id": "mii-exa-test-data-lungenfunktion-gewicht-2",
-        "meta": {
-          "security": [
-            {
-              "code": "HTEST",
-              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-              "display": "test health data"
-            }
-          ],
-          "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
-          "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-gewicht"
-          ]
-        },
-        "category": [
-          {
-            "coding": [
-              {
-                "code": "procedure",
-                "system": "http://terminology.hl7.org/CodeSystem/observation-category"
-              }
-            ]
-          }
-        ],
-        "partOf": [
-          {
-            "reference": "Procedure/mii-exa-test-data-lungenfunktion-bodyplethysmographie-messung-1"
-          }
-        ],
-        "code": {
-          "coding": [
-            {
-              "code": "27113001",
-              "system": "http://snomed.info/sct",
-              "version": "http://snomed.info/sct/900000000000207008/version/20260701",
-              "display": "Body weight (observable entity)"
-            },
-            {
-              "code": "29463-7",
-              "system": "http://loinc.org",
-              "display": "Body weight"
-            }
-          ]
-        },
-        "interpretation": [
-          {
-            "coding": [
-              {
-                "code": "N",
-                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
-                "display": "Normal"
-              }
-            ]
-          }
-        ],
-        "status": "final",
-        "subject": {
-          "reference": "Patient/mii-exa-test-data-lungenfunktion-patient-1"
-        },
-        "issued": "2025-02-18T12:00:00+01:00",
-        "valueQuantity": {
-          "value": 68.4,
-          "code": "ug",
-          "system": "http://unitsofmeasure.org",
-          "unit": "ug"
-        },
-        "method": {
-          "coding": [
-            {
-              "code": "39857003",
-              "system": "http://snomed.info/sct",
-              "display": "Weighing patient (procedure)"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "request": {
-        "method": "PUT",
         "url": "Medication/mii-exa-test-data-lungenfunktion-methacholine-1"
       },
       "fullUrl": "https://www.medizininformatik-initiative.de/Medication/mii-exa-test-data-lungenfunktion-methacholine-1",
@@ -5710,7 +5494,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
           ]
         },
         "code": {
@@ -5718,7 +5502,7 @@
             {
               "system": "http://fhir.de/CodeSystem/ifa/pzn",
               "code": "00171345",
-              "display": "Provokit® 0,33%"
+              "display": "Provokit® 0,33% 10x2 Durchstechfl. N1"
             },
             {
               "system": "http://fhir.de/CodeSystem/bfarm/atc",
@@ -5735,9 +5519,9 @@
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                   "code": "109196007",
-                  "display": "Methacholine chloride (substance)"
+                  "display": "Methacholine chloride (substance)",
+                  "version": "http://snomed.info/sct/900000000000207008/version/20260701"
                 }
               ],
               "text": "Methacholinchlorid"
@@ -5758,10 +5542,10 @@
             },
             "extension": [
               {
-                "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+                "url": "http://fhir.de/StructureDefinition/WirkstofftypEX",
                 "valueCoding": {
-                  "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
                   "code": "IN",
+                  "system": "http://fhir.de/CodeSystem/WirkstofftypCS",
                   "display": "ingredient"
                 }
               },
@@ -5782,19 +5566,19 @@
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
-                  "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                   "code": "11713004",
-                  "display": "Water (substance)"
+                  "display": "Water (substance)",
+                  "version": "http://snomed.info/sct/900000000000207008/version/20260701"
                 }
               ],
               "text": "Wasser fuer Injektionszwecke"
             },
             "extension": [
               {
-                "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+                "url": "http://fhir.de/StructureDefinition/WirkstofftypEX",
                 "valueCoding": {
-                  "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
                   "code": "IN",
+                  "system": "http://fhir.de/CodeSystem/WirkstofftypCS",
                   "display": "ingredient"
                 }
               },
@@ -5820,7 +5604,8 @@
             }
           ],
           "text": "Loesung fuer einen Vernebler"
-        }
+        },
+        "status": "active"
       }
     },
     {
@@ -5842,7 +5627,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
           ]
         },
         "partOf": [
@@ -5960,7 +5745,7 @@
           ],
           "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
           "profile": [
-            "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
+            "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-dosis-gabe"
           ]
         },
         "partOf": [

@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-methacholine"
     ]
   },
   "code": {
@@ -19,7 +19,7 @@
       {
         "system": "http://fhir.de/CodeSystem/ifa/pzn",
         "code": "00171345",
-        "display": "Provokit® 0,33%"
+        "display": "Provokit® 0,33% 10x2 Durchstechfl. N1"
       },
       {
         "system": "http://fhir.de/CodeSystem/bfarm/atc",
@@ -36,9 +36,9 @@
         "coding": [
           {
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "code": "109196007",
-            "display": "Methacholine chloride (substance)"
+            "display": "Methacholine chloride (substance)",
+            "version": "http://snomed.info/sct/900000000000207008/version/20260701"
           }
         ],
         "text": "Methacholinchlorid"
@@ -59,10 +59,10 @@
       },
       "extension": [
         {
-          "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+          "url": "http://fhir.de/StructureDefinition/WirkstofftypEX",
           "valueCoding": {
-            "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
             "code": "IN",
+            "system": "http://fhir.de/CodeSystem/WirkstofftypCS",
             "display": "ingredient"
           }
         },
@@ -83,19 +83,19 @@
         "coding": [
           {
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "code": "11713004",
-            "display": "Water (substance)"
+            "display": "Water (substance)",
+            "version": "http://snomed.info/sct/900000000000207008/version/20260701"
           }
         ],
         "text": "Wasser fuer Injektionszwecke"
       },
       "extension": [
         {
-          "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+          "url": "http://fhir.de/StructureDefinition/WirkstofftypEX",
           "valueCoding": {
-            "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
             "code": "IN",
+            "system": "http://fhir.de/CodeSystem/WirkstofftypCS",
             "display": "ingredient"
           }
         },
@@ -121,5 +121,6 @@
       }
     ],
     "text": "Loesung fuer einen Vernebler"
-  }
+  },
+  "status": "active"
 }

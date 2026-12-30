@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-lufttemperatur"
     ]
   },
   "category": [
@@ -28,9 +28,9 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "250825003",
-        "display": "Ambient temperature (observable entity)"
+        "display": "Ambient temperature (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       }
     ]
   },

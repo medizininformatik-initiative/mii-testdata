@@ -58,13 +58,21 @@
   ],
   "referenceRange": [
     {
-      "text": "Reduced",
-      "high": {
-        "value": 40,
-        "code": "%",
+      "low": {
+        "value": 50,
+        "unit": "%",
         "system": "http://unitsofmeasure.org",
-        "unit": "%"
-      }
+        "code": "%"
+      },
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/referencerange-meaning",
+            "code": "normal"
+          }
+        ]
+      },
+      "text": "Normal"
     }
   ],
   "valueQuantity": {

@@ -6,7 +6,7 @@
 
 // Atemfrequenz (BF)
 Instance: mii-exa-test-data-lungenfunktion-bf-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-bf
 Usage: #example
 Description: "Lungenfunktion BF: Atemfrequenz 14/min"
 * insert TestDataLabel
@@ -36,7 +36,7 @@ Description: "Lungenfunktion BF: Atemfrequenz 14/min"
 
 // FEV1 (forciertes exspiratorisches Volumen in 1 Sekunde)
 Instance: mii-exa-test-data-lungenfunktion-fev-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev
 Usage: #example
 Description: "Lungenfunktion FEV1: 2.10 L (74 % vom Soll)"
 * insert LufuObsBase
@@ -47,13 +47,12 @@ Description: "Lungenfunktion FEV1: 2.10 L (74 % vom Soll)"
 * interpretation = $v3-ObservationInterpretation#L "Low"
 * method = $sct20260701#249862003 "Sitting upright (finding)"
 * referenceRange.low = 2.31 'L' "L"
-* component[predicted].code.coding[sct] = $sct20260701#310520004 "Expected forced expired volume in 1 second (observable entity)"
-* component[predicted].code.coding[loinc] = $loinc#20149-1 "FEV1 Predicted"
+* component[predicted].code.coding[+] = $sct20260701#310520004 "Expected forced expired volume in 1 second (observable entity)"
+* component[predicted].code.coding[+] = $loinc#20149-1 "FEV1 Predicted"
 * component[predicted].valueQuantity = 2.85 'L' "L"
-* component[percentPredicted].code.coding[sct] = $sct20260701#313223002 "Percent predicted forced expired volume in one second (observable entity)"
-* component[percentPredicted].code.coding[loinc] = $loinc#20152-5 "FEV1 measured/predicted"
+* component[percentPredicted].code.coding[+] = $sct20260701#313223002 "Percent predicted forced expired volume in one second (observable entity)"
+* component[percentPredicted].code.coding[+] = $loinc#20152-5 "FEV1 measured/predicted"
 * component[percentPredicted].valueQuantity = 74 '%' "%"
-* component[z-score].code.coding[sct] = $sct20260701#1078210003 "Z-score calculation technique (qualifier value)"
 * component[z-score].valueQuantity.value = -1.9
 * derivedFrom[+] = Reference(mii-exa-test-data-lungenfunktion-docref-rohdaten-1)
 * hasMember[+] = Reference(mii-exa-test-data-lungenfunktion-fev-prov-1)
@@ -62,7 +61,7 @@ Description: "Lungenfunktion FEV1: 2.10 L (74 % vom Soll)"
 
 // FVC (forcierte Vitalkapazitaet)
 Instance: mii-exa-test-data-lungenfunktion-fvc-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fvc
 Usage: #example
 Description: "Lungenfunktion FVC: 3.10 L (86 % vom Soll)"
 * insert LufuObsBase
@@ -72,11 +71,11 @@ Description: "Lungenfunktion FVC: 3.10 L (86 % vom Soll)"
 * valueQuantity = 3.10 'L' "L"
 * interpretation = $v3-ObservationInterpretation#N "Normal"
 * method = $sct20260701#249862003 "Sitting upright (finding)"
-* component[predicted].code.coding[sct] = $sct20260701#310521000 "Expected forced vital capacity (observable entity)"
-* component[predicted].code.coding[loinc] = $loinc#19869-7 "Forced vital capacity [Volume] Respiratory system Predicted"
+* component[predicted].code.coding[+] = $sct20260701#310521000 "Expected forced vital capacity (observable entity)"
+* component[predicted].code.coding[+] = $loinc#19869-7 "Forced vital capacity [Volume] Respiratory system Predicted"
 * component[predicted].valueQuantity = 3.60 'L' "L"
-* component[percentPredicted].code.coding[sct] = $sct20260701#445210000 "Percentage of predicted forced vital capacity (observable entity)"
-* component[percentPredicted].code.coding[loinc] = $loinc#19872-1 "FVC measured/predicted"
+* component[percentPredicted].code.coding[+] = $sct20260701#445210000 "Percentage of predicted forced vital capacity (observable entity)"
+* component[percentPredicted].code.coding[+] = $loinc#19872-1 "FVC measured/predicted"
 * component[percentPredicted].valueQuantity = 86 '%' "%"
 * derivedFrom[+] = Reference(mii-exa-test-data-lungenfunktion-docref-rohdaten-1)
 * referenceRange.low = 2.90 'L' "L"
@@ -87,7 +86,7 @@ Description: "Lungenfunktion FVC: 3.10 L (86 % vom Soll)"
 
 // FEV1/FVC (Tiffeneau-Index)
 Instance: mii-exa-test-data-lungenfunktion-fev-fvc-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-fev-fvc
 Usage: #example
 Description: "Lungenfunktion FEV1/FVC: 67.7 % (leichte Obstruktion)"
 * insert LufuObsBase
@@ -99,8 +98,8 @@ Description: "Lungenfunktion FEV1/FVC: 67.7 % (leichte Obstruktion)"
 * valueQuantity = 67.7 '%' "%"
 * interpretation = $v3-ObservationInterpretation#L "Low"
 * method = $sct20260701#249862003 "Sitting upright (finding)"
-* component[predicted].code.coding[sct] = $sct20260701#310360002 "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
-* component[predicted].code.coding[loinc] = $loinc#19925-7 "FEV1/FVC Predicted"
+* component[predicted].code.coding[+] = $sct20260701#310360002 "Expected forced expiratory volume in one second/Forced vital capacity ratio (observable entity)"
+* component[predicted].code.coding[+] = $loinc#19925-7 "FEV1/FVC Predicted"
 * component[predicted].valueQuantity = 78 '%' "%"
 * hasMember[+] = Reference(mii-exa-test-data-lungenfunktion-fev-1)
 * hasMember[+] = Reference(mii-exa-test-data-lungenfunktion-fvc-1)
@@ -109,7 +108,7 @@ Description: "Lungenfunktion FEV1/FVC: 67.7 % (leichte Obstruktion)"
 
 // IC (inspiratorische Kapazitaet)
 Instance: mii-exa-test-data-lungenfunktion-ic-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-ic
 Usage: #example
 Description: "Lungenfunktion IC: 2.40 L"
 * insert LufuObsBase
@@ -119,9 +118,9 @@ Description: "Lungenfunktion IC: 2.40 L"
 * valueQuantity = 2.40 'L' "L"
 * interpretation = $v3-ObservationInterpretation#N "Normal"
 * method = $sct20260701#249862003 "Sitting upright (finding)"
-* component[predicted].code.coding[loinc] = $loinc#19851-5 "Inspiratory capacity Predicted"
+* component[predicted].code.coding[+] = $loinc#19851-5 "Inspiratory capacity Predicted"
 * component[predicted].valueQuantity = 2.60 'L' "L"
-* component[percentPredicted].code.coding[loinc] = $loinc#19855-6 "Inspiratory capacity measured/predicted by Spirometry"
+* component[percentPredicted].code.coding[+] = $loinc#19855-6 "Inspiratory capacity measured/predicted by Spirometry"
 * component[percentPredicted].valueQuantity = 92 '%' "%"
 * derivedFrom[+] = Reference(mii-exa-test-data-lungenfunktion-docref-rohdaten-1)
 * referenceRange.low = 2.10 'L' "L"
@@ -132,7 +131,7 @@ Description: "Lungenfunktion IC: 2.40 L"
 
 // ERV (exspiratorisches Reservevolumen, Profil IRV/ERV)
 Instance: mii-exa-test-data-lungenfunktion-irv-erv-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-irv-erv
 Usage: #example
 Description: "Lungenfunktion ERV: 0.90 L"
 * insert LufuObsBase
@@ -142,7 +141,7 @@ Description: "Lungenfunktion ERV: 0.90 L"
 * valueQuantity = 0.90 'L' "L"
 * interpretation = $v3-ObservationInterpretation#N "Normal"
 * method = $sct20260701#249862003 "Sitting upright (finding)"
-* component[predicted].code.coding[loinc] = $loinc#19923-2 "Expiratory reserve Predicted"
+* component[predicted].code.coding[+] = $loinc#19923-2 "Expiratory reserve Predicted"
 * component[predicted].valueQuantity = 1.10 'L' "L"
 * derivedFrom[+] = Reference(mii-exa-test-data-lungenfunktion-docref-rohdaten-1)
 * referenceRange.low = 0.70 'L' "L"
@@ -153,7 +152,7 @@ Description: "Lungenfunktion ERV: 0.90 L"
 
 // MEF50 (maximaler exspiratorischer Fluss bei 50 % der VC)
 Instance: mii-exa-test-data-lungenfunktion-mef-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-mef
 Usage: #example
 Description: "Lungenfunktion MEF50: 1.90 L/s (deutlich reduziert)"
 * insert LufuObsBase
@@ -170,12 +169,11 @@ Description: "Lungenfunktion MEF50: 1.90 L/s (deutlich reduziert)"
 * hasMember = Reference(mii-exa-test-data-lungenfunktion-fvc-1)
 // Z-Score (GLI). predicted/percentPredicted sind blockiert: ihre
 // code.coding[sct|loinc] tragen im Profil ein patternCoding mit code = "TODO".
-* component[z-score].code.coding[sct] = $sct20260701#1078210003 "Z-score calculation technique (qualifier value)"
 * component[z-score].valueQuantity = -2.1 '1' "SD"
 
 // PEF (Peak Exspiratory Flow)
 Instance: mii-exa-test-data-lungenfunktion-pef-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-pef
 Usage: #example
 Description: "Lungenfunktion PEF: 5.20 L/s (75 % vom Soll)"
 * insert LufuObsBase
@@ -185,10 +183,10 @@ Description: "Lungenfunktion PEF: 5.20 L/s (75 % vom Soll)"
 * valueQuantity = 5.20 'L/s' "L/s"
 * interpretation = $v3-ObservationInterpretation#L "Low"
 * method = $sct20260701#249862003 "Sitting upright (finding)"
-* component[predicted].code.coding[sct] = $sct20260701#313192007 "Expected peak expiratory flow rate (observable entity)"
-* component[predicted].code.coding[loinc] = $loinc#69974-4 "Maximum expiratory gas flow Respiratory system airway Predicted"
+* component[predicted].code.coding[+] = $sct20260701#313192007 "Expected peak expiratory flow rate (observable entity)"
+* component[predicted].code.coding[+] = $loinc#69974-4 "Maximum expiratory gas flow Respiratory system airway Predicted"
 * component[predicted].valueQuantity = 6.90 'L/s' "L/s"
-* component[percentPredicted].code.coding[loinc] = $loinc#69977-7 "Maximum expiratory gas flow/Predicted maximum expiratory gas flow Respiratory system airway --pre bronchodilation"
+* component[percentPredicted].code.coding[+] = $loinc#69977-7 "Maximum expiratory gas flow/Predicted maximum expiratory gas flow Respiratory system airway --pre bronchodilation"
 * component[percentPredicted].valueQuantity = 75 '%' "%"
 * derivedFrom[+] = Reference(mii-exa-test-data-lungenfunktion-docref-rohdaten-1)
 * hasMember = Reference(mii-exa-test-data-lungenfunktion-pef-prov-1)
@@ -197,7 +195,7 @@ Description: "Lungenfunktion PEF: 5.20 L/s (75 % vom Soll)"
 
 // VC (Vitalkapazitaet, langsam)
 Instance: mii-exa-test-data-lungenfunktion-vc-1
-InstanceOf: https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc
+InstanceOf: https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-vc
 Usage: #example
 Description: "Lungenfunktion VC: 3.30 L (89 % vom Soll)"
 * insert LufuObsBase
@@ -208,10 +206,10 @@ Description: "Lungenfunktion VC: 3.30 L (89 % vom Soll)"
 * valueQuantity = 3.30 'L' "L"
 * interpretation = $v3-ObservationInterpretation#N "Normal"
 * method = $sct20260701#249862003 "Sitting upright (finding)"
-* component[predicted].code.coding[loinc] = $loinc#19865-5 "Vital capacity [Volume] Respiratory system Predicted"
+* component[predicted].code.coding[+] = $loinc#19865-5 "Vital capacity [Volume] Respiratory system Predicted"
 * component[predicted].valueQuantity = 3.70 'L' "L"
-* component[percentPredicted].code.coding[sct] = $sct20260701#445389005 "Percentage of predicted vital capacity (observable entity)"
-* component[percentPredicted].code.coding[loinc] = $loinc#98088-8 "Vital capacity/predicted VC Respiratory system by Spirometry"
+* component[percentPredicted].code.coding[+] = $sct20260701#445389005 "Percentage of predicted vital capacity (observable entity)"
+* component[percentPredicted].code.coding[+] = $loinc#98088-8 "Vital capacity/predicted VC Respiratory system by Spirometry"
 * component[percentPredicted].valueQuantity = 89 '%' "%"
 * derivedFrom[+] = Reference(mii-exa-test-data-lungenfunktion-docref-rohdaten-1)
 * referenceRange.low = 2.96 'L' "L"

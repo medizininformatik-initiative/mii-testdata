@@ -914,6 +914,26 @@
                 "display": "Malignant neoplasm of prostate"
               }
             ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/icd-o-3",
+                "code": "8140/3",
+                "version": "2019",
+                "display": "Adenokarzinom o.n.A."
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+                "code": "C61",
+                "version": "2024",
+                "display": "Bösartige Neubildung der Prostata"
+              }
+            ]
           }
         ],
         "text": {
@@ -1120,6 +1140,14 @@
             "reference": "ServiceRequest/mii-exa-test-data-patho-request-1"
           }
         ],
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+            "valueReference": {
+              "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+            }
+          }
+        ],
         "status": "final",
         "code": {
           "coding": [
@@ -1283,6 +1311,14 @@
         "note": [
           {
             "text": "Diagnose auf Basis von Mikroskopie und Immunhistochemie beider Stanzen."
+          }
+        ],
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+            "valueReference": {
+              "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+            }
           }
         ],
         "code": {
@@ -2373,6 +2409,14 @@
             "reference": "ImagingStudy/mii-exa-test-data-patho-imaging-study-1"
           }
         ],
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+            "valueReference": {
+              "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+            }
+          }
+        ],
         "code": {
           "coding": [
             {
@@ -2563,6 +2607,14 @@
           },
           {
             "reference": "ImagingStudy/mii-exa-test-data-patho-imaging-study-1"
+          }
+        ],
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+            "valueReference": {
+              "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+            }
           }
         ],
         "code": {
@@ -3197,6 +3249,14 @@
           },
           {
             "reference": "Observation/mii-exa-test-data-patho-morph-text-03"
+          }
+        ],
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+            "valueReference": {
+              "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+            }
           }
         ],
         "code": {
@@ -4931,6 +4991,14 @@
             "reference": "ImagingStudy/mii-exa-test-data-patho-imaging-study-1"
           }
         ],
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+            "valueReference": {
+              "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+            }
+          }
+        ],
         "code": {
           "coding": [
             {
@@ -5619,7 +5687,7 @@
             }
           },
           {
-            "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus",
+            "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level",
             "valueCodeableConcept": {
               "coding": [
                 {
@@ -7111,12 +7179,8 @@
         },
         "entry": [
           {
+            "fullUrl": "https://www.medizininformatik-initiative.de/Composition/mii-exa-test-data-patho-composition-1",
             "resource": {
-              "status": "final",
-              "text": {
-                "status": "extensions",
-                "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div id=\"befund-titel\"><b>Histopathologischer Befundbericht - Prostatabiopsie</b></div><table><tr id=\"befund-eingangsnummer\"><td>Eingangsnummer</td><td>E_24_001</td></tr><tr id=\"befund-status\"><td>Status</td><td>final</td></tr><tr id=\"befund-patient\"><td>Patient</td><td>Klaus Gewebeprobe (PATH-TEST-001)</td></tr><tr id=\"befund-datum\"><td>Datum</td><td>2024-01-20</td></tr></table></div>"
-              },
               "resourceType": "Composition",
               "id": "mii-exa-test-data-patho-composition-1",
               "meta": {
@@ -7132,6 +7196,10 @@
                 "profile": [
                   "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-composition"
                 ]
+              },
+              "text": {
+                "status": "extensions",
+                "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div id=\"befund-titel\"><b>Histopathologischer Befundbericht - Prostatabiopsie</b></div><table><tr id=\"befund-eingangsnummer\"><td>Eingangsnummer</td><td>E_24_001</td></tr><tr id=\"befund-status\"><td>Status</td><td>final</td></tr><tr id=\"befund-patient\"><td>Patient</td><td>Klaus Gewebeprobe (PATH-TEST-001)</td></tr><tr id=\"befund-datum\"><td>Datum</td><td>2024-01-20</td></tr></table></div>"
               },
               "extension": [
                 {
@@ -7410,6 +7478,7 @@
                   "title": "Zusätzliche Beobachtungen"
                 }
               ],
+              "status": "final",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
@@ -7421,8 +7490,7 @@
               "custodian": {
                 "reference": "Organization/mii-exa-test-data-patho-organization-1"
               }
-            },
-            "fullUrl": "https://www.medizininformatik-initiative.de/Composition/mii-exa-test-data-patho-composition-1"
+            }
           },
           {
             "fullUrl": "https://www.medizininformatik-initiative.de/Patient/mii-exa-test-data-patho-patient-1",
@@ -7488,8 +7556,19 @@
             }
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/ServiceRequest/mii-exa-test-data-patho-request-1",
             "resource": {
+              "intent": "order",
+              "category": [
+                {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "726007",
+                      "display": "Pathology consultation, comprehensive, records and specimen with report"
+                    }
+                  ]
+                }
+              ],
               "resourceType": "ServiceRequest",
               "id": "mii-exa-test-data-patho-request-1",
               "meta": {
@@ -7531,17 +7610,6 @@
                   },
                   "system": "https://www.charite.de/fhir/sid/patho/befundbericht",
                   "value": "E_24_001"
-                }
-              ],
-              "category": [
-                {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "726007",
-                      "display": "Pathology consultation, comprehensive, records and specimen with report"
-                    }
-                  ]
                 }
               ],
               "performer": [
@@ -7595,7 +7663,6 @@
                 "system": "https://www.charite.de/fhir/sid/patho/untersuchungsauftrag",
                 "value": "REQ-2024-001"
               },
-              "intent": "order",
               "status": "completed",
               "code": {
                 "coding": [
@@ -7615,11 +7682,20 @@
               "requester": {
                 "reference": "Practitioner/mii-exa-test-data-patho-practitioner-2"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/ServiceRequest/mii-exa-test-data-patho-request-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-01-block",
             "resource": {
+              "type": {
+                "coding": [
+                  {
+                    "system": "http://snomed.info/sct",
+                    "code": "706053007",
+                    "display": "General specimen container (physical object)"
+                  }
+                ]
+              },
               "resourceType": "Specimen",
               "id": "mii-exa-test-data-patho-specimen-01-block",
               "meta": {
@@ -7719,24 +7795,24 @@
                   }
                 }
               ],
-              "type": {
-                "coding": [
-                  {
-                    "system": "http://snomed.info/sct",
-                    "code": "706053007",
-                    "display": "General specimen container (physical object)"
-                  }
-                ]
-              },
               "status": "available",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-01-block"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-01-part",
             "resource": {
+              "type": {
+                "coding": [
+                  {
+                    "system": "http://snomed.info/sct",
+                    "code": "309134005",
+                    "display": "Prostate tru-cut biopsy sample"
+                  }
+                ]
+              },
               "resourceType": "Specimen",
               "id": "mii-exa-test-data-patho-specimen-01-part",
               "meta": {
@@ -7785,7 +7861,7 @@
                   }
                 },
                 {
-                  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-infektiositaetsstatus",
+                  "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level",
                   "valueCodeableConcept": {
                     "coding": [
                       {
@@ -7950,25 +8026,25 @@
                   "description": "Formalinfixierung"
                 }
               ],
-              "type": {
-                "coding": [
-                  {
-                    "system": "http://snomed.info/sct",
-                    "code": "309134005",
-                    "display": "Prostate tru-cut biopsy sample"
-                  }
-                ]
-              },
               "status": "available",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "receivedTime": "2024-01-15T16:00:00+01:00"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-01-part"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-01-slide",
             "resource": {
+              "type": {
+                "coding": [
+                  {
+                    "system": "http://snomed.info/sct",
+                    "code": "430856003",
+                    "display": "Tissue section (specimen)"
+                  }
+                ]
+              },
               "resourceType": "Specimen",
               "id": "mii-exa-test-data-patho-specimen-01-slide",
               "meta": {
@@ -8100,24 +8176,24 @@
                   }
                 }
               ],
-              "type": {
-                "coding": [
-                  {
-                    "system": "http://snomed.info/sct",
-                    "code": "430856003",
-                    "display": "Tissue section (specimen)"
-                  }
-                ]
-              },
               "status": "available",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-01-slide"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-03-block",
             "resource": {
+              "type": {
+                "coding": [
+                  {
+                    "system": "http://snomed.info/sct",
+                    "code": "706053007",
+                    "display": "General specimen container (physical object)"
+                  }
+                ]
+              },
               "resourceType": "Specimen",
               "id": "mii-exa-test-data-patho-specimen-03-block",
               "meta": {
@@ -8217,24 +8293,24 @@
                   }
                 }
               ],
-              "type": {
-                "coding": [
-                  {
-                    "system": "http://snomed.info/sct",
-                    "code": "706053007",
-                    "display": "General specimen container (physical object)"
-                  }
-                ]
-              },
               "status": "available",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-03-block"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-03-part",
             "resource": {
+              "type": {
+                "coding": [
+                  {
+                    "system": "http://snomed.info/sct",
+                    "code": "309134005",
+                    "display": "Prostate tru-cut biopsy sample"
+                  }
+                ]
+              },
               "resourceType": "Specimen",
               "id": "mii-exa-test-data-patho-specimen-03-part",
               "meta": {
@@ -8355,24 +8431,24 @@
                   }
                 }
               ],
-              "type": {
-                "coding": [
-                  {
-                    "system": "http://snomed.info/sct",
-                    "code": "309134005",
-                    "display": "Prostate tru-cut biopsy sample"
-                  }
-                ]
-              },
               "status": "available",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-03-part"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-03-slide",
             "resource": {
+              "type": {
+                "coding": [
+                  {
+                    "system": "http://snomed.info/sct",
+                    "code": "430856003",
+                    "display": "Tissue section (specimen)"
+                  }
+                ]
+              },
               "resourceType": "Specimen",
               "id": "mii-exa-test-data-patho-specimen-03-slide",
               "meta": {
@@ -8504,24 +8580,39 @@
                   }
                 }
               ],
-              "type": {
-                "coding": [
-                  {
-                    "system": "http://snomed.info/sct",
-                    "code": "430856003",
-                    "display": "Tissue section (specimen)"
-                  }
-                ]
-              },
               "status": "available",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Specimen/mii-exa-test-data-patho-specimen-03-slide"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/DiagnosticReport/mii-exa-test-data-patho-report-1",
             "resource": {
+              "identifier": [
+                {
+                  "type": {
+                    "coding": [
+                      {
+                        "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                        "code": "ACSN",
+                        "display": "Accession ID"
+                      }
+                    ]
+                  },
+                  "system": "https://www.charite.de/fhir/sid/patho/befundbericht",
+                  "value": "E_24_001"
+                }
+              ],
+              "code": {
+                "coding": [
+                  {
+                    "system": "http://loinc.org",
+                    "code": "60568-3",
+                    "display": "Pathology synoptic report"
+                  }
+                ]
+              },
               "resourceType": "DiagnosticReport",
               "id": "mii-exa-test-data-patho-report-1",
               "meta": {
@@ -8538,21 +8629,6 @@
                   "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-report"
                 ]
               },
-              "identifier": [
-                {
-                  "type": {
-                    "coding": [
-                      {
-                        "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
-                        "code": "ACSN",
-                        "display": "Accession ID"
-                      }
-                    ]
-                  },
-                  "system": "https://www.charite.de/fhir/sid/patho/befundbericht",
-                  "value": "E_24_001"
-                }
-              ],
               "category": [
                 {
                   "coding": [
@@ -8645,6 +8721,26 @@
                       "display": "Malignant neoplasm of prostate"
                     }
                   ]
+                },
+                {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/icd-o-3",
+                      "code": "8140/3",
+                      "version": "2019",
+                      "display": "Adenokarzinom o.n.A."
+                    }
+                  ]
+                },
+                {
+                  "coding": [
+                    {
+                      "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+                      "code": "C61",
+                      "version": "2024",
+                      "display": "Bösartige Neubildung der Prostata"
+                    }
+                  ]
                 }
               ],
               "text": {
@@ -8664,15 +8760,6 @@
                   "title": "Histopathologischer Befundbericht E_24_001 (PDF)"
                 }
               ],
-              "code": {
-                "coding": [
-                  {
-                    "system": "http://loinc.org",
-                    "code": "60568-3",
-                    "display": "Pathology synoptic report"
-                  }
-                ]
-              },
               "status": "final",
               "subject": {
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
@@ -8683,26 +8770,11 @@
               "effectiveDateTime": "2024-01-20T15:00:00+01:00",
               "issued": "2024-01-20T15:30:00+01:00",
               "conclusion": "Azinäres Adenokarzinom der Prostata, Gleason-Score 7a (3+4), ISUP-Gradgruppe 2, Nachweis in 1 von 2 Stanzen (Stanze 01, rechts lateral basal), perineurale Infiltration. Stanze 03 tumorfrei."
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/DiagnosticReport/mii-exa-test-data-patho-report-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-asap",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-asap",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -8721,6 +8793,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-asap",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -8729,6 +8816,14 @@
               "basedOn": [
                 {
                   "reference": "ServiceRequest/mii-exa-test-data-patho-request-1"
+                }
+              ],
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+                  "valueReference": {
+                    "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+                  }
                 }
               ],
               "status": "final",
@@ -8754,11 +8849,21 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-asap"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-conclusion-grouper-1",
             "resource": {
+              "category": [
+                {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                      "code": "laboratory"
+                    }
+                  ]
+                }
+              ],
               "resourceType": "Observation",
               "id": "mii-exa-test-data-patho-conclusion-grouper-1",
               "meta": {
@@ -8775,16 +8880,6 @@
                   "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-diagnostic-conclusion-grouper"
                 ]
               },
-              "category": [
-                {
-                  "coding": [
-                    {
-                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-                      "code": "laboratory"
-                    }
-                  ]
-                }
-              ],
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -8892,6 +8987,14 @@
                   "text": "Diagnose auf Basis von Mikroskopie und Immunhistochemie beider Stanzen."
                 }
               ],
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+                  "valueReference": {
+                    "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+                  }
+                }
+              ],
               "code": {
                 "coding": [
                   {
@@ -8926,26 +9029,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-conclusion-grouper-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-gleason-grading-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-gleason-grading-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -8964,6 +9052,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-gleason-grading-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "code": {
                 "coding": [
                   {
@@ -9004,27 +9107,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-gleason-grading-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-gleason-score-total",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-gleason-score-total",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "lastUpdated": "2024-01-20T16:00:00+01:00",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9043,6 +9130,22 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-gleason-score-total",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "lastUpdated": "2024-01-20T16:00:00+01:00",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "code": {
                 "coding": [
                   {
@@ -9134,26 +9237,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-gleason-score-total"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-grading-group-isup",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-grading-group-isup",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9172,6 +9260,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-grading-group-isup",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "code": {
                 "coding": [
                   {
@@ -9205,26 +9308,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-grading-group-isup"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-granulomatous-prostatitis",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-granulomatous-prostatitis",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9243,6 +9331,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-granulomatous-prostatitis",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9276,26 +9379,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-granulomatous-prostatitis"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-high-grade-pin",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-high-grade-pin",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9314,6 +9402,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-high-grade-pin",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9347,26 +9450,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-high-grade-pin"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histo-typ-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-histo-typ-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9385,6 +9473,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-histo-typ-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9426,26 +9529,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histo-typ-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histo-typ-03",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-histo-typ-03",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9464,6 +9552,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-histo-typ-03",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9504,26 +9607,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-03-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histo-typ-03"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histological-grade-who",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-histological-grade-who",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9542,6 +9630,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-histological-grade-who",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9576,26 +9679,11 @@
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "effectiveDateTime": "2024-01-20"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histological-grade-who"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histological-type-icdo-3",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-histological-type-icdo-3",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9614,6 +9702,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-histological-type-icdo-3",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9648,26 +9751,11 @@
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "effectiveDateTime": "2024-01-20"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-histological-type-icdo-3"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-icdo-version",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-icdo-version",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9686,6 +9774,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-icdo-version",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9719,26 +9822,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-icdo-version"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-intraductal-carcinoma",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-intraductal-carcinoma",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9757,6 +9845,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-intraductal-carcinoma",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9790,26 +9893,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-intraductal-carcinoma"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-intraop-befund-1",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-intraop-befund-1",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -9828,6 +9916,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-intraop-befund-1",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9864,11 +9967,21 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-part"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-intraop-befund-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-intraop-grouper-1",
             "resource": {
+              "category": [
+                {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                      "code": "laboratory"
+                    }
+                  ]
+                }
+              ],
               "resourceType": "Observation",
               "id": "mii-exa-test-data-patho-intraop-grouper-1",
               "meta": {
@@ -9885,16 +9998,6 @@
                   "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-intraoperative-grouper"
                 ]
               },
-              "category": [
-                {
-                  "coding": [
-                    {
-                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-                      "code": "laboratory"
-                    }
-                  ]
-                }
-              ],
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -9926,6 +10029,14 @@
                 },
                 {
                   "reference": "ImagingStudy/mii-exa-test-data-patho-imaging-study-1"
+                }
+              ],
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+                  "valueReference": {
+                    "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+                  }
                 }
               ],
               "code": {
@@ -9962,26 +10073,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-intraop-grouper-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-lymphovascular-invasion",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-lymphovascular-invasion",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10000,6 +10096,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-lymphovascular-invasion",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10033,11 +10144,21 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-lymphovascular-invasion"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macro-grouper-1",
             "resource": {
+              "category": [
+                {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                      "code": "laboratory"
+                    }
+                  ]
+                }
+              ],
               "resourceType": "Observation",
               "id": "mii-exa-test-data-patho-macro-grouper-1",
               "meta": {
@@ -10054,16 +10175,6 @@
                   "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-macroscopic-grouper"
                 ]
               },
-              "category": [
-                {
-                  "coding": [
-                    {
-                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-                      "code": "laboratory"
-                    }
-                  ]
-                }
-              ],
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10112,6 +10223,14 @@
                   "reference": "ImagingStudy/mii-exa-test-data-patho-imaging-study-1"
                 }
               ],
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+                  "valueReference": {
+                    "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+                  }
+                }
+              ],
               "code": {
                 "coding": [
                   {
@@ -10147,26 +10266,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-part"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macro-grouper-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-cylinder-count-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-macroscopic-cylinder-count-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10185,6 +10289,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-macroscopic-cylinder-count-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10227,26 +10346,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-cylinder-count-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-cylinder-count-03",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-macroscopic-cylinder-count-03",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10265,6 +10369,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-macroscopic-cylinder-count-03",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10307,26 +10426,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-cylinder-count-03"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-laterality-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-macroscopic-laterality-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10345,6 +10449,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-macroscopic-laterality-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10390,26 +10509,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-laterality-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-laterality-03",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-macroscopic-laterality-03",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10428,6 +10532,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-macroscopic-laterality-03",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10473,26 +10592,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-laterality-03"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-length-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-macroscopic-length-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10511,6 +10615,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-macroscopic-length-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10553,26 +10672,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-length-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-length-03",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-macroscopic-length-03",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10591,6 +10695,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-macroscopic-length-03",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10633,11 +10752,21 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-macroscopic-length-03"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-micro-grouper-1",
             "resource": {
+              "category": [
+                {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                      "code": "laboratory"
+                    }
+                  ]
+                }
+              ],
               "resourceType": "Observation",
               "id": "mii-exa-test-data-patho-micro-grouper-1",
               "meta": {
@@ -10654,16 +10783,6 @@
                   "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-microscopic-grouper"
                 ]
               },
-              "category": [
-                {
-                  "coding": [
-                    {
-                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-                      "code": "laboratory"
-                    }
-                  ]
-                }
-              ],
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10718,6 +10837,14 @@
                   "reference": "Observation/mii-exa-test-data-patho-morph-text-03"
                 }
               ],
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+                  "valueReference": {
+                    "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+                  }
+                }
+              ],
               "code": {
                 "coding": [
                   {
@@ -10753,26 +10880,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-micro-grouper-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-morph-text-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-morph-text-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10791,6 +10903,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-morph-text-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10823,26 +10950,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-morph-text-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-morph-text-03",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-morph-text-03",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10861,6 +10973,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-morph-text-03",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10893,26 +11020,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-03-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-morph-text-03"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-morphology-free-text",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-morphology-free-text",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10931,6 +11043,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-morphology-free-text",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -10956,26 +11083,11 @@
               },
               "effectiveDateTime": "2024-01-20",
               "valueString": "Konventionelles Adenokarzinom der Prostata mit prominenten azidophilen Nukleolen"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-morphology-free-text"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-p63-befund-1",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-p63-befund-1",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -10994,6 +11106,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-p63-befund-1",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11029,26 +11156,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-p63-befund-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-percentage-gleason-45",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-percentage-gleason-45",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11067,6 +11179,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-percentage-gleason-45",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11097,26 +11224,11 @@
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "effectiveDateTime": "2024-01-20"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-percentage-gleason-45"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-percentage-tumor-total",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-percentage-tumor-total",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11135,6 +11247,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-percentage-tumor-total",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11165,26 +11292,11 @@
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "effectiveDateTime": "2024-01-20"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-percentage-tumor-total"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-perineural-infiltration",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-perineural-infiltration",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11203,6 +11315,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-perineural-infiltration",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11236,26 +11363,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-perineural-infiltration"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-periprostatatic-fat-invasion",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-periprostatatic-fat-invasion",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11274,6 +11386,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-periprostatatic-fat-invasion",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11307,26 +11434,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-periprostatatic-fat-invasion"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-positive-cores-left",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-positive-cores-left",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11345,6 +11457,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-positive-cores-left",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11381,26 +11508,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-positive-cores-left"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-positive-cores-right",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-positive-cores-right",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11419,6 +11531,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-positive-cores-right",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11455,26 +11582,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-positive-cores-right"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-primaer-gleason-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-primaer-gleason-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11493,6 +11605,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-primaer-gleason-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "code": {
                 "coding": [
                   {
@@ -11538,26 +11665,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-primaer-gleason-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-primary-gleason-pattern",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-primary-gleason-pattern",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11576,6 +11688,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-primary-gleason-pattern",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "code": {
                 "coding": [
                   {
@@ -11619,32 +11746,17 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-primary-gleason-pattern"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-psa-1",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-psa-1",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-psa"
-                ]
-              },
               "category": [
                 {
                   "coding": [
                     {
-                      "code": "laboratory",
-                      "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                      "code": "laboratory"
                     }
                   ]
                 },
@@ -11667,6 +11779,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-psa-1",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-pr-onko-prostate-psa"
+                ]
+              },
               "valueQuantity": {
                 "unit": "ng/ml",
                 "system": "http://unitsofmeasure.org",
@@ -11700,26 +11827,11 @@
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "effectiveDateTime": "2024-01-10T08:00:00+01:00"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-psa-1"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-ratio-positive-cores",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-ratio-positive-cores",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11738,6 +11850,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-ratio-positive-cores",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -11772,26 +11899,11 @@
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "effectiveDateTime": "2024-01-20"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-ratio-positive-cores"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-secondary-gleason-pattern",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-secondary-gleason-pattern",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11810,6 +11922,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-secondary-gleason-pattern",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "code": {
                 "coding": [
                   {
@@ -11853,26 +11980,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-secondary-gleason-pattern"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-sekundaer-gleason-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-sekundaer-gleason-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11891,6 +12003,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-sekundaer-gleason-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "code": {
                 "coding": [
                   {
@@ -11936,26 +12063,11 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-sekundaer-gleason-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-seminal-vesicle-invasion",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-seminal-vesicle-invasion",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -11974,6 +12086,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-seminal-vesicle-invasion",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -12007,26 +12134,11 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-seminal-vesicle-invasion"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-tumor-length-total",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-tumor-length-total",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -12045,6 +12157,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-tumor-length-total",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -12075,26 +12202,11 @@
                 "reference": "Patient/mii-exa-test-data-patho-patient-1"
               },
               "effectiveDateTime": "2024-01-20"
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-tumor-length-total"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-tumoranteil-01",
             "resource": {
-              "resourceType": "Observation",
-              "id": "mii-exa-test-data-patho-tumoranteil-01",
-              "meta": {
-                "security": [
-                  {
-                    "code": "HTEST",
-                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
-                    "display": "test health data"
-                  }
-                ],
-                "source": "https://www.charite.de/fhir/kds-testdata",
-                "profile": [
-                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
-                ]
-              },
               "category": [
                 {
                   "coding": [
@@ -12113,6 +12225,21 @@
                   ]
                 }
               ],
+              "resourceType": "Observation",
+              "id": "mii-exa-test-data-patho-tumoranteil-01",
+              "meta": {
+                "security": [
+                  {
+                    "code": "HTEST",
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+                    "display": "test health data"
+                  }
+                ],
+                "source": "https://www.charite.de/fhir/kds-testdata",
+                "profile": [
+                  "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-finding"
+                ]
+              },
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -12150,11 +12277,21 @@
               "specimen": {
                 "reference": "Specimen/mii-exa-test-data-patho-specimen-01-slide"
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-tumoranteil-01"
           },
           {
-            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-zusatz-grouper-1",
             "resource": {
+              "category": [
+                {
+                  "coding": [
+                    {
+                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                      "code": "laboratory"
+                    }
+                  ]
+                }
+              ],
               "resourceType": "Observation",
               "id": "mii-exa-test-data-patho-zusatz-grouper-1",
               "meta": {
@@ -12171,16 +12308,6 @@
                   "https://www.medizininformatik-initiative.de/fhir/ext/modul-patho/StructureDefinition/mii-pr-patho-additional-specified-grouper"
                 ]
               },
-              "category": [
-                {
-                  "coding": [
-                    {
-                      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-                      "code": "laboratory"
-                    }
-                  ]
-                }
-              ],
               "performer": [
                 {
                   "reference": "Practitioner/mii-exa-test-data-patho-practitioner-1"
@@ -12212,6 +12339,14 @@
                 },
                 {
                   "reference": "ImagingStudy/mii-exa-test-data-patho-imaging-study-1"
+                }
+              ],
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Observation.bodyStructure",
+                  "valueReference": {
+                    "reference": "BodyStructure/mii-exa-test-data-patho-body-structure-1"
+                  }
                 }
               ],
               "code": {
@@ -12248,7 +12383,8 @@
                   }
                 ]
               }
-            }
+            },
+            "fullUrl": "https://www.medizininformatik-initiative.de/Observation/mii-exa-test-data-patho-zusatz-grouper-1"
           },
           {
             "fullUrl": "https://www.medizininformatik-initiative.de/Condition/mii-exa-test-data-patho-diagnose-verdacht-1",

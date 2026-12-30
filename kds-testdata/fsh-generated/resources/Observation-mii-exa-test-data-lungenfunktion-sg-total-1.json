@@ -11,7 +11,7 @@
     ],
     "source": "https://www.charite.de/fhir/lungenfunktion-messplatz",
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
+      "https://www.medizininformatik-initiative.de/fhir/modul-lungenfunktion/StructureDefinition/mii-pr-lungenfunktion-sg-total"
     ]
   },
   "category": [
@@ -33,9 +33,9 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701",
         "code": "79412009",
-        "display": "Specific airway conductance (observable entity)"
+        "display": "Specific airway conductance (observable entity)",
+        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       }
     ]
   },
@@ -85,7 +85,6 @@
         "coding": [
           {
             "system": "http://snomed.info/sct",
-            "version": "http://snomed.info/sct/900000000000207008/version/20260701",
             "code": "1078210003",
             "display": "Z-score calculation technique (qualifier value)"
           }
@@ -106,9 +105,9 @@
   "issued": "2025-02-18T12:00:00+01:00",
   "valueQuantity": {
     "value": 0.74,
-    "code": "/kPA.s",
+    "code": "/(kPa.s)",
     "system": "http://unitsofmeasure.org",
-    "unit": "/kPA*s"
+    "unit": "/(kPa.s)"
   },
   "method": {
     "coding": [

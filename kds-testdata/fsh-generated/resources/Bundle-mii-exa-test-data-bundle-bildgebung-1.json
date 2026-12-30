@@ -652,7 +652,7 @@
             "code": {
               "coding": [
                 {
-                  "system": "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701",
+                  "system": "http://snomed.info/sct",
                   "code": "410668003",
                   "display": "Length property (qualifier value)"
                 }
@@ -763,8 +763,8 @@
             "coding": [
               {
                 "system": "http://snomed.info/sct",
-                "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                 "code": "4201000179104",
+                "version": "http://snomed.info/sct/900000000000207008/version/20260701",
                 "display": "Imaging report (record artifact)"
               }
             ]
@@ -1286,6 +1286,7 @@
             {
               "system": "http://www.whocc.no/atc",
               "code": "V08AB05",
+              "version": "2023",
               "display": "iopromide"
             }
           ],
@@ -1421,6 +1422,7 @@
             {
               "system": "http://www.whocc.no/atc",
               "code": "B05XA03",
+              "version": "2023",
               "display": "sodium chloride"
             }
           ],
@@ -1837,10 +1839,10 @@
           {
             "extension": [
               {
-                "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstofftyp",
+                "url": "http://fhir.de/StructureDefinition/WirkstofftypEX",
                 "valueCoding": {
                   "code": "IN",
-                  "system": "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp",
+                  "system": "http://fhir.de/CodeSystem/WirkstofftypCS",
                   "display": "ingredient"
                 }
               },

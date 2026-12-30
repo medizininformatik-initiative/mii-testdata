@@ -81,10 +81,7 @@ Description: "Observation: Radiologische Messung (Durchmesser des Herdbefunds, 4
 * method = $sct#272391002 "Measurement technique (qualifier value)"
 * hasMember = Reference(mii-exa-test-data-radiologische-beobachtung)
 * derivedFrom = Reference(mii-exa-test-data-bildgebungsstudie)
-// component.code.coding.system ist im Profil per fixedUri auf den String
-// "http://snomed.info/sct|<version>" gepinnt (Pipe im fixedUri - Upstream-Bug,
-// Kandidat fuer Ballot-Feedback). Der Wert muss woertlich uebernommen werden.
-* component.code.coding[0].system = "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+* component.code.coding[0].system = "http://snomed.info/sct"
 * component.code.coding[0].code = #410668003
 * component.code.coding[0].display = "Length property (qualifier value)"
 * component.valueQuantity = 4.2 'mm' "millimeter"

@@ -148,6 +148,7 @@ Description: "Onkologie Test Prostata OP - Radikale Prostatektomie"
 * note.text = "Radikale retropubische Prostatovesikulektomie."
 * outcome = $mii-cs-onko-residualstatus#R0 "Kein Residualtumor"
 * partOf = Reference(mii-exa-test-data-onko-systemische-therapie-1)
+* code.coding[ops].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#B "beidseits"
 
 // Prostata OP Komplikation - Clavien-Dindo (replaces separate Inkontinenz/ED profiles)
 Instance: mii-exa-test-data-onko-prostata-komplikation-1

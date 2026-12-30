@@ -45,6 +45,14 @@
               "system": "http://fhir.de/CodeSystem/icd-10-gm-mehrfachcodierungs-kennzeichen",
               "display": "!"
             }
+          },
+          {
+            "url": "http://fhir.de/StructureDefinition/seitenlokalisation",
+            "valueCoding": {
+              "code": "L",
+              "system": "https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION",
+              "display": "links"
+            }
           }
         ],
         "system": "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
@@ -78,7 +86,7 @@
   "asserter": {
     "display": "Facharzt fuer Kardiologie"
   },
-  "onsetAge": {
+  "abatementRange": {
     "extension": [
       {
         "url": "http://fhir.de/StructureDefinition/lebensphase",
@@ -93,30 +101,18 @@
         }
       }
     ],
-    "value": 74,
-    "code": "a",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Jahre"
-  },
-  "abatementAge": {
-    "extension": [
-      {
-        "url": "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "271872005",
-              "system": "http://snomed.info/sct",
-              "display": "Old age (qualifier value)"
-            }
-          ]
-        }
-      }
-    ],
-    "value": 75,
-    "code": "a",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Jahre"
+    "low": {
+      "value": 75,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    },
+    "high": {
+      "value": 79,
+      "code": "a",
+      "system": "http://unitsofmeasure.org",
+      "unit": "Jahre"
+    }
   },
   "note": [
     {
@@ -154,6 +150,12 @@
   },
   "encounter": {
     "reference": "Encounter/mii-exa-test-data-kardiologie-encounter-1"
+  },
+  "onsetAge": {
+    "value": 74,
+    "code": "a",
+    "system": "http://unitsofmeasure.org",
+    "unit": "Jahre"
   },
   "recordedDate": "2025-03-10"
 }

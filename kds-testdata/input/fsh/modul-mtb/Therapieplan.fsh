@@ -248,8 +248,8 @@ Description: "Test instance for MTB research study"
 * extension[Eligibility].valueReference = Reference(mii-exa-test-data-mtb-studie-group-1)
 * extension[Akronym].valueString = "NSCLC-EGFR-III"
 * extension[Rekrutierung].extension[rekrutierungsstart].valueDate = "2024-01-01"
-* extension[Rekrutierung].extension[rekrutierungsziel].valueInteger = 300
-* extension[Rekrutierung].extension[rekrutierungsstand].valueInteger = 120
+* extension[Rekrutierung].extension[rekrutierungsziel].valueUnsignedInt = 300
+* extension[Rekrutierung].extension[rekrutierungsstand].valueUnsignedInt = 120
 * extension[Rekrutierung].extension[rekrutierungsstand-datum].valueDate = "2024-06-01"
 * extension[Finanzierung].valueString = "Industriefinanzierte Studie"
 * category.text = "Interventionelle Arzneimittelstudie"

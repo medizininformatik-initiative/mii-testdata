@@ -87,3 +87,6 @@ Description: "Bundle: Mikrobiologie Testdaten (Sepsis-Patient mit MRSA)"
 * insert AddBundleEntry(mii-exa-test-data-mikrobio-empfindlichkeit-sir-1, Observation)
 // DiagnosticReport (binds it all together)
 * insert AddBundleEntry(mii-exa-test-data-mikrobio-diagnostic-report-1, DiagnosticReport)
+* insert AddBundleEntry(mii-exa-test-data-mikrobio-resistenzkategorie-status-dar-1, Observation)
+* insert AddBundleEntry(mii-exa-test-data-mikrobio-substance-nacl-1, Substance)
+* insert AddBundleEntry(mii-exa-test-data-mikrobio-keimzahl-sq-1, Observation)

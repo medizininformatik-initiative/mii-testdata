@@ -42,6 +42,7 @@ Description: "DiagnosticReport: Molekulargenetischer Befundbericht mit BRAF-Muta
 * media.link = Reference(mii-exa-test-data-patient-3-molgen-media-igv-1)
 * conclusion = "BRAF p.V600E Mutation liegt vor. Bitte Therapieoption mit einem BRAF-Inhibitor pruefen."
 * conclusionCode = $sct#10828004 "Positive (qualifier value)"
+* extension[https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-massnahme].valueReference = Reference(mii-exa-test-data-patient-3-molgen-folgemassnahme-1)
 
 // Patient-4
 Instance: mii-exa-test-data-patient-4-molgen-befundbericht-1

@@ -69,7 +69,7 @@ Description: "Test instance for MTB primary tumor diagnosis with all MS elements
 * code.coding[icd10-gm].extension[Diagnosesicherheit].valueCoding = $diagnosesicherheit#G "gesicherte Diagnose"
 * code.coding[icd10-gm].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#R "rechts"
 * code.coding[icd10-gm].extension[Mehrfachcodierungs-Kennzeichen].valueCoding = $mehrfachcodierungs-kennzeichen#"!"
-* bodySite = $ICDO3#C34.1 "Lungenoberlappen"
+* bodySite = $ICDO3|2019#C34.1 "Lungenoberlappen"
 * bodySite.coding[snomed-ct] = $SCT#45653009 "Structure of upper lobe of lung (body structure)"
 * bodySite.coding[snomed-ct].version = "http://snomed.info/sct/900000000000207008/version/20240201"
 * stage[ErstdiagnoseZeitpunkt].assessment[+] = Reference(mii-exa-test-data-mtb-tumorausbreitung-1)
@@ -82,7 +82,7 @@ Description: "Test instance for MTB primary tumor diagnosis with all MS elements
 * note.text = "Erstdiagnose eines EGFR-mutierten NSCLC des rechten Oberlappens."
 * evidence.code = $SCT#49727002 "Cough (finding)"
 * evidence.detail = Reference(mii-exa-test-data-mtb-evidenz-liste-1)
-* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3#8140/3 "Adenokarzinom o.n.A."
+* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3|2019#8140/3 "Adenokarzinom o.n.A."
 * extension[morphology-behavior-icdo3].valueCodeableConcept.text = "Adenokarzinom o.n.A."
 * extension[dueTo].valueCodeableConcept = $SCT#77176002 "Smoker (finding)"
 * extension[occurredFollowing].valueCodeableConcept = $SCT#17097001 "Chronic disease of respiratory system"
@@ -107,7 +107,6 @@ Description: "Minimal-Variante fuer die MS-Choice-Alternativen abatementDateTime
 * code.coding[icd10-gm].version = "2018"
 * onsetAge = 46 'a'
 * onsetAge.unit = "Jahre"
-* onsetAge.extension[Lebensphase-Beginn].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 * abatementDateTime = "2019-06-30"
 
 // Variante: abgeschlossene Diagnose mit abatementAge (MS-Choice-Variante)
@@ -129,7 +128,6 @@ Description: "Minimal-Variante fuer die MS-Choice-Alternative abatementAge"
 * code.coding[icd10-gm].version = "2015"
 * abatementAge = 45 'a'
 * abatementAge.unit = "Jahre"
-* abatementAge.extension[Lebensphase-Ende].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 
 // Variante: histologische Transformation des EGFR-mutierten Adenokarzinoms in ein
 // kleinzelliges Lungenkarzinom unter TKI-Therapie (Condition.extension:transformationVon)
@@ -151,10 +149,10 @@ Description: "Kleinzellige Transformation des EGFR-mutierten Adenokarzinoms unte
 * code.coding[icd10-gm].version = "2024"
 * code.coding[icd10-gm].extension[Diagnosesicherheit].valueCoding = $diagnosesicherheit#G "gesicherte Diagnose"
 * code.coding[icd10-gm].extension[Seitenlokalisation].valueCoding = $seitenlokalisation#R "rechts"
-* bodySite = $ICDO3#C34.1 "Lungenoberlappen"
+* bodySite = $ICDO3|2019#C34.1 "Lungenoberlappen"
 * bodySite.coding[snomed-ct] = $SCT#45653009 "Structure of upper lobe of lung (body structure)"
 * bodySite.coding[snomed-ct].version = "http://snomed.info/sct/900000000000207008/version/20240201"
-* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3#8041/3 "Kleinzelliges Karzinom o.n.A."
+* extension[morphology-behavior-icdo3].valueCodeableConcept.coding = $ICDO3|2019#8041/3 "Kleinzelliges Karzinom o.n.A."
 * extension[morphology-behavior-icdo3].valueCodeableConcept.text = "Kleinzelliges Karzinom o.n.A."
 // Hervorgegangen aus dem EGFR-mutierten Adenokarzinom der Erstdiagnose
 * extension[transformationVon].valueReference = Reference(mii-exa-test-data-mtb-diagnose-primaertumor-1)

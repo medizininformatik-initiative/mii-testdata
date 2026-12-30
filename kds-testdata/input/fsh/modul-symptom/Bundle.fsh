@@ -25,3 +25,6 @@ Description: "Bundle: Symptom Testdaten Patient-1"
 * insert AddBundleEntry(mii-exa-test-data-symptom-specimen-1, Specimen)
 * insert AddBundleEntry(mii-exa-test-data-symptom-device-1, Device)
 * insert AddBundleEntry(mii-exa-test-data-symptom-questionnaireresponse-1, QuestionnaireResponse)
+* insert AddBundleEntry(mii-exa-test-data-symptom-condition-abat-1, Condition)
+* insert AddBundleEntry(mii-exa-test-data-symptom-condition-abat-2, Condition)
+* insert AddBundleEntry(mii-exa-test-data-symptom-condition-abat-3, Condition)
