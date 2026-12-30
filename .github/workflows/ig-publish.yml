@@ -55,6 +55,19 @@ jobs:
         mkdir -p ~/.fhir
         cp -r .fhir/* ~/.fhir/
 
+    # Pakete, die es nur auf dem BfArM-ZTS gibt (base ab 2027.0.0 verlangt
+    # kbv.all.terminology.allergyintolerance und bfarm.terminologien.icdo3).
+    # Gleiche Action und gleiche Variablen wie in den Modul-Repos. Muss nach dem
+    # Befuellen von ~/.fhir laufen. Die Pakete duerfen nicht weiterverteilt
+    # werden: nie in den fhir-package-store legen, ~/.fhir/packages nie cachen
+    # oder als Artefakt hochladen.
+    - name: Install ZTS-only FHIR packages
+      uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@24fb6aeb5fddf946405ec79d662286adc3ec95cc # v1.0.3
+      with:
+        accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+        packages: ${{ vars.ZTS_PACKAGES }}
+        sushi-config: kds-testdata/sushi-config.yaml
+
     - name: Stage unpublished packages for -packages
       # cache-store entpackt die Tarballs nach packages/; fuer -packages brauchen
       # wir die tgz-Datei selbst — sie liegt im main-Branch des Store-Repos.
