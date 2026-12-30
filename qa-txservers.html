@@ -1,0 +1,3536 @@
+<!DOCTYPE HTML>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <title>MIIKDSTestData : Terminology Server Report</title>
+  <link href="fhir.css" rel="stylesheet"/>
+  <meta charset="utf-8"/>
+  <style>
+    span.flip  { background-color: #4CAF50; color: white; border: solid 1px #a6d8a8; padding: 2px }
+    span.toggle  { background-color: #e6f2ff; color: black; border: solid 1px #0056b3; padding: 2px; font-size: 10px }
+    span.toggle  { font-size: 10px }
+  </style>
+</head>
+<body style="margin: 20px; background-color: #ffffff">
+ <h1>Terminology Server Report for MIIKDSTestData</h1>
+ <p>Generated Wed Dec 30 12:13:34 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.testdata#2027.0.0-ballot.rc2 (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/testdata">https://www.medizininformatik-initiative.de/fhir/testdata</a> (<a href="https://www.medizininformatik-initiative.de/fhir/testdata/history.html">history</a>))</p>
+<p>This page provides a report on which terminology servers were used while publishing this IG. Note that terminology caching reduces the server hit count - this page only reports content that wasn't cached</p>
+<h2>Terminology Parameters</h2>
+<ul>
+  <li>
+    <b>x-system-cache-id</b>
+:     <code>dc8fd4bc-091a-424a-8a3b-6198ef146891</code>
+  </li>
+  <li>
+    <b>defaultDisplayLanguage</b>
+:     <code>en</code>
+  </li>
+</ul>
+<h2>Tx Manager report for 'http://127.0.0.1:8090/tx-reg'</h2>
+<p>
+  <b>Decisions</b>
+</p>
+<table class="grid">
+  <tr>
+    <td>
+      <b>Message</b>
+    </td>
+    <td>
+      <b>Server</b>
+    </td>
+    <td>
+      <b>ValueSet</b>
+    </td>
+    <td>
+      <b>Systems</b>
+    </td>
+    <td>
+      <b>Choices</b>
+    </td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://bwhc.de/mtb/genetics-copy-number-variant: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://unitsofmeasure.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://unitsofmeasure.org</td>
+    <td>[http://unitsofmeasure.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://unitsofmeasure.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://unitsofmeasure.org</td>
+    <td>[http://unitsofmeasure.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://bwhc.de/mtb/genetics-copy-number-variant: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://bwhc.de/mtb/genetics-copy-number-variant: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://unitsofmeasure.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://unitsofmeasure.org</td>
+    <td>[http://unitsofmeasure.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://snomed.info/sct</td>
+    <td>[http://snomed.info/sct]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION</td>
+    <td>[https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.whocc.no/atc: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://standardterms.edqm.eu</td>
+    <td>[http://standardterms.edqm.eu]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for urn:ietf:rfc:3986</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:ietf:rfc:3986</td>
+    <td>[urn:ietf:rfc:3986]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for urn:ietf:bcp:13</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>urn:uuid:ed951d64-5edc-484d-b7f2-246bc8bb38c0|1</td>
+    <td>urn:ietf:bcp:13</td>
+    <td>[urn:ietf:bcp:13]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.whocc.no/atc: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://purl.obolibrary.org/obo/clo.owl</td>
+    <td>[http://purl.obolibrary.org/obo/clo.owl]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.genenames.org</td>
+    <td>[http://www.genenames.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://purl.obolibrary.org/obo/pato.owl</td>
+    <td>[http://purl.obolibrary.org/obo/pato.owl]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL3837-3</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for urn:ietf:bcp:13</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>urn:uuid:ed951d64-5edc-484d-b7f2-246bc8bb38c0|1</td>
+    <td>urn:ietf:bcp:13</td>
+    <td>[urn:ietf:bcp:13]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://dgai.de: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://dgai.de</td>
+    <td>[http://dgai.de]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://dgai.de</td>
+    <td>[http://dgai.de]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://dgai.de</td>
+    <td>[http://dgai.de]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701</td>
+    <td>[http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_DIAGNOSESICHERHEIT</td>
+    <td>[https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_DIAGNOSESICHERHEIT]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:iso:std:iso:11073:10101|2024-12-05</td>
+    <td>[urn:iso:std:iso:11073:10101|2024-12-05]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-procedure|2027.0.0-ballot.1</td>
+    <td>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701</td>
+    <td>[http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-procedure|2027.0.0-ballot.1</td>
+    <td>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701</td>
+    <td>[http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-procedure|2027.0.0-ballot.1</td>
+    <td>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701</td>
+    <td>[http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-lungenfunktion/ValueSet/mii-vs-lufu-sct-procedure|2027.0.0-ballot.1</td>
+    <td>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701</td>
+    <td>[http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://loinc.org|2.80</td>
+    <td>[http://loinc.org|2.80]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250401</td>
+    <td>[http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20250401]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL4049-4</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL1971-2</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL4048-6</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.genenames.org/geneId</td>
+    <td>[http://www.genenames.org/geneId]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:2.16.840.1.113883.6.335: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>[urn:oid:2.16.840.1.113883.6.335]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://sequenceontology.org</td>
+    <td>[http://sequenceontology.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL1040-6</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL378-1</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL4050-2</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL1037-2</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL4049-4</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL1037-2</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://human-phenotype-ontology.org</td>
+    <td>[http://human-phenotype-ontology.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for urn:ietf:bcp:13</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>urn:uuid:ed951d64-5edc-484d-b7f2-246bc8bb38c0|1</td>
+    <td>urn:ietf:bcp:13</td>
+    <td>[urn:ietf:bcp:13]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL1971-2</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for urn:ietf:bcp:13</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>urn:uuid:ed951d64-5edc-484d-b7f2-246bc8bb38c0|1</td>
+    <td>urn:ietf:bcp:13</td>
+    <td>[urn:ietf:bcp:13]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL381-5</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL2938-0</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://terminology.hl7.org/CodeSystem/icd-o-3</td>
+    <td>[http://terminology.hl7.org/CodeSystem/icd-o-3]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html</td>
+    <td>[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html</td>
+    <td>[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html</td>
+    <td>[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://data.mskcc.org/ontologies/oncotree: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://data.mskcc.org/ontologies/oncotree</td>
+    <td>[http://data.mskcc.org/ontologies/oncotree]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://data.mskcc.org/ontologies/oncotree</td>
+    <td>[http://data.mskcc.org/ontologies/oncotree]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://data.mskcc.org/ontologies/oncotree</td>
+    <td>[http://data.mskcc.org/ontologies/oncotree]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html</td>
+    <td>[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html</td>
+    <td>[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html</td>
+    <td>[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://bwhc.de/mtb/genetics-copy-number-variant: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>[http://bwhc.de/mtb/genetics-copy-number-variant]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>urn:uuid:7a9cc242-3785-4a17-a3f9-c9e8566165b8|1</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.sequenceontology.org</td>
+    <td>[http://www.sequenceontology.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>urn:uuid:411cc168-32e3-4b58-80fe-baa168b6719c|1</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>urn:uuid:d67f1859-d5aa-465b-9455-b9480f62168a|1</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-mmr-proficiency|2027.0.0-ballot.1</td>
+    <td>[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html, http://loinc.org]</td>
+    <td>[[https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html]: authoritative = , candidates=http://127.0.0.1:8090/fhir, [http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir]</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund: no usable copy of the code system found there</td>
+    <td></td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung|2027.0.0-ballot.1</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/ValueSet/mii-vs-mtb-follow-up-grund-nicht-umsetzung|2027.0.0-ballot.1</td>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>[https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20240201</td>
+    <td>[http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20240201]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://fhir.de/CodeSystem/bfarm/ops|2021</td>
+    <td>[http://fhir.de/CodeSystem/bfarm/ops|2021]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://unitsofmeasure.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://ig.fhir.de/igs/medication/ValueSet/DosageDoseQuantityDE|1.0.7</td>
+    <td>[https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_BMP_DOSIEREINHEIT, http://standardterms.edqm.eu, http://unitsofmeasure.org]</td>
+    <td>[[https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_BMP_DOSIEREINHEIT]: authoritative = , candidates=http://127.0.0.1:8090/fhir, [http://standardterms.edqm.eu]: authoritative = , candidates=http://127.0.0.1:8090/fhir, [http://unitsofmeasure.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir]</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026</td>
+    <td>[http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/clinvar: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/clinvar</td>
+    <td>[http://www.ncbi.nlm.nih.gov/clinvar]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/clinvar</td>
+    <td>[http://www.ncbi.nlm.nih.gov/clinvar]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/clinvar</td>
+    <td>[http://www.ncbi.nlm.nih.gov/clinvar]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://loinc.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://loinc.org/vs/LL5489-1</td>
+    <td>http://loinc.org</td>
+    <td>[http://loinc.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://fhir.de/sid/destatis/ags: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://fhir.de/sid/destatis/ags</td>
+    <td>[http://fhir.de/sid/destatis/ags]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://fhir.de/sid/destatis/ags</td>
+    <td>[http://fhir.de/sid/destatis/ags]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://fhir.de/sid/destatis/ags</td>
+    <td>[http://fhir.de/sid/destatis/ags]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.whocc.no/atc: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:iso:std:iso:11073:10101</td>
+    <td>[urn:iso:std:iso:11073:10101]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgvs-vs--0|3.0.0</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.whocc.no/atc: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.whocc.no/atc: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.whocc.no/atc</td>
+    <td>[http://www.whocc.no/atc]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for urn:oid:1.2.276.0.76.3.1.131.1.5.153: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>urn:oid:1.2.276.0.76.3.1.131.1.5.153</td>
+    <td>[urn:oid:1.2.276.0.76.3.1.131.1.5.153]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:1.2.276.0.76.3.1.131.1.5.153</td>
+    <td>[urn:oid:1.2.276.0.76.3.1.131.1.5.153]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>urn:oid:1.2.276.0.76.3.1.131.1.5.153</td>
+    <td>[urn:oid:1.2.276.0.76.3.1.131.1.5.153]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://terminologien.bfarm.de/fhir/CodeSystem/icf-q-ausmass-der-schaedigung</td>
+    <td>[https://terminologien.bfarm.de/fhir/CodeSystem/icf-q-ausmass-der-schaedigung]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://snomed.info/sct</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://snomed.info/sct</td>
+    <td>[http://snomed.info/sct]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://purl.obolibrary.org/obo/hp.owl: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://purl.obolibrary.org/obo/hp.owl</td>
+    <td>[http://purl.obolibrary.org/obo/hp.owl]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://purl.obolibrary.org/obo/hp.owl</td>
+    <td>[http://purl.obolibrary.org/obo/hp.owl]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://purl.obolibrary.org/obo/hp.owl</td>
+    <td>[http://purl.obolibrary.org/obo/hp.owl]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for https://www.cebm.ox.ac.uk/resources/levels-of-evidence: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>https://www.cebm.ox.ac.uk/resources/levels-of-evidence</td>
+    <td>[https://www.cebm.ox.ac.uk/resources/levels-of-evidence]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.cebm.ox.ac.uk/resources/levels-of-evidence</td>
+    <td>[https://www.cebm.ox.ac.uk/resources/levels-of-evidence]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>https://www.cebm.ox.ac.uk/resources/levels-of-evidence</td>
+    <td>[https://www.cebm.ox.ac.uk/resources/levels-of-evidence]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Found candidate server http://127.0.0.1:8090/fhir</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>http://fhir.de/ValueSet/bfarm/ops|1.5.4</td>
+    <td>[http://fhir.de/CodeSystem/bfarm/ops|2026, http://fhir.de/CodeSystem/bfarm/ops|*]</td>
+    <td>[[http://fhir.de/CodeSystem/bfarm/ops|2026]: authoritative = , candidates=http://127.0.0.1:8090/fhir, [http://fhir.de/CodeSystem/bfarm/ops|*]: authoritative = , candidates=http://127.0.0.1:8090/fhir]</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/projects/SNP: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>[http://www.ncbi.nlm.nih.gov/projects/SNP]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Candidate server(s) http://127.0.0.1:8090/fhir dropped for http://www.ncbi.nlm.nih.gov/refseq: no usable copy of the code system found there</td>
+    <td></td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>System not handled by any servers. Using primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Fallback: primary server</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>[http://www.ncbi.nlm.nih.gov/refseq]: authoritative = , candidates=</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+  <tr>
+    <td>Use primary server for http://varnomen.hgvs.org</td>
+    <td>http://127.0.0.1:8090/fhir</td>
+    <td>null</td>
+    <td>http://varnomen.hgvs.org</td>
+    <td>[http://varnomen.hgvs.org]: authoritative = , candidates=http://127.0.0.1:8090/fhir</td>
+  </tr>
+</table>
+<h2>Primary Server: http://127.0.0.1:8090/fhir</h2>
+<a href="http://127.0.0.1:8090/fhir"></a>
+<p>Use Count: 299. Code Systems used: </p>
+<table class="grid">
+  <tr>
+    <th>
+      <b>System</b>
+    </th>
+    <th>
+      <b>#Exp.</b>
+    </th>
+    <th>
+      <b>#Val.</b>
+    </th>
+    <th>
+      <b>Details</b>
+    </th>
+  </tr>
+  <tr>
+    <td>http://bwhc.de/mtb/genetics-copy-number-variant</td>
+    <td>0</td>
+    <td>4</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://data.mskcc.org/ontologies/oncotree</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://dgai.de</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://fhir.de/CodeSystem/bfarm/ops|*</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://fhir.de/CodeSystem/bfarm/ops|2021</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://fhir.de/CodeSystem/bfarm/ops|2026</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://fhir.de/sid/destatis/ags</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://human-phenotype-ontology.org</td>
+    <td>0</td>
+    <td>1</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-HPO.html">Human Phenotype Ontology</a>
+    </td>
+  </tr>
+  <tr>
+    <td>http://purl.obolibrary.org/obo/clo.owl</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://purl.obolibrary.org/obo/hp.owl</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://purl.obolibrary.org/obo/pato.owl</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://sequenceontology.org</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://standardterms.edqm.eu</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://terminology.hl7.org/CodeSystem/icd-o-3</td>
+    <td>0</td>
+    <td>1</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-icd-o-3.html">International Classification of Diseases for Oncology, version 3.</a>
+    </td>
+  </tr>
+  <tr>
+    <td>http://www.genenames.org</td>
+    <td>0</td>
+    <td>1</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-hgnc.html">HUGO Gene Nomenclature Committee Genes</a>
+    </td>
+  </tr>
+  <tr>
+    <td>http://www.genenames.org/geneId</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>http://www.ncbi.nlm.nih.gov/clinvar</td>
+    <td>0</td>
+    <td>1</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-ClinVarV.html">ClinVar Variant ID</a>
+    </td>
+  </tr>
+  <tr>
+    <td>http://www.ncbi.nlm.nih.gov/projects/SNP</td>
+    <td>0</td>
+    <td>16</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-dbSNP.html">Genetic Sequence polymorphism database</a>
+    </td>
+  </tr>
+  <tr>
+    <td>http://www.ncbi.nlm.nih.gov/refseq</td>
+    <td>0</td>
+    <td>44</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-refSeq.html">Gene Reference Sequence Collection</a>
+    </td>
+  </tr>
+  <tr>
+    <td>http://www.sequenceontology.org</td>
+    <td>0</td>
+    <td>1</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-SO.html">Sequence Ontology</a>
+    </td>
+  </tr>
+  <tr>
+    <td>http://www.whocc.no/atc</td>
+    <td>0</td>
+    <td>5</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-WC.html">WHO ATC</a>
+    </td>
+  </tr>
+  <tr>
+    <td>https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_DIAGNOSESICHERHEIT</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>https://nih-ncpi.github.io/ncpi-fhir-ig/CodeSystem-ncit.html</td>
+    <td>0</td>
+    <td>2</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>https://terminologien.bfarm.de/fhir/CodeSystem/icf-q-ausmass-der-schaedigung</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>https://www.cebm.ox.ac.uk/resources/levels-of-evidence</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>https://www.medizininformatik-initiative.de/fhir/ext/modul-mtb/CodeSystem/mii-cs-mtb-systemische-therapie-status-grund</td>
+    <td>0</td>
+    <td>8</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>urn:iso:std:iso:11073:10101</td>
+    <td>0</td>
+    <td>1</td>
+    <td>
+      <a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-mdc.html">ISO/IEEE 11073 Medical Device Communication Nomenclature</a>
+    </td>
+  </tr>
+  <tr>
+    <td>urn:iso:std:iso:11073:10101|2024-12-05</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>urn:oid:1.2.276.0.76.3.1.131.1.5.153</td>
+    <td>0</td>
+    <td>1</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>urn:oid:2.16.840.1.113883.6.335</td>
+    <td>0</td>
+    <td>16</td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>
