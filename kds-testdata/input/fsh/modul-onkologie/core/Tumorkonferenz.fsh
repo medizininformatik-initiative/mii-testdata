@@ -144,12 +144,13 @@ Description: "Onkologie Test Therapieempfehlung Medikation - Paclitaxel"
 * medicationCodeableConcept.coding[atcClassDe] = $ATC_DE#L01CD01 "Paclitaxel"
 * medicationCodeableConcept.coding[atcClassDe].version = "2021"
 * priorPrescription = Reference(mii-exa-test-data-onko-therapieempfehlung-medikation-1)
-* dosageInstruction.text = "175 mg/m2 i.v. bei Bedarf nach Vertraeglichkeit"
+* note.text = "175 mg/m2 i.v. bei Bedarf nach Vertraeglichkeit"
 * dosageInstruction.asNeededCodeableConcept = $SCT#422587007 "Nausea (finding)"
 * dosageInstruction.timing.repeat.boundsDuration = 8 'wk'
 * dosageInstruction.timing.repeat.boundsDuration.unit = "Wochen"
 * dosageInstruction.timing.repeat.when[+] = #MORN
 * dosageInstruction.timing.repeat.offset = 30
+* dosageInstruction.doseAndRate.doseQuantity = 175 'mg/m2' "mg/m2"
 
 // Therapieempfehlung Kombinationstherapie (RequestGroup)
 Instance: mii-exa-test-data-onko-therapieempfehlung-kombi-1
@@ -226,10 +227,10 @@ Description: "Onkologie Test Therapieempfehlung Medikation - Niraparib"
 * reasonReference[Primaertumor] = Reference(mii-exa-test-data-onko-diagnose-1)
 * medicationCodeableConcept.coding[atcClassDe] = $ATC_DE#L01XK02 "Niraparib"
 * medicationCodeableConcept.coding[atcClassDe].version = "2022"
-* note.text = "Erhaltungstherapie bei BRCA1-positivem Ovarialkarzinom"
-* dosageInstruction.text = "Einschleichen über 2-4 Wochen"
+* note.text = "Erhaltungstherapie bei BRCA1-positivem Ovarialkarzinom; Einschleichen über 2-4 Wochen"
 * dosageInstruction.timing.repeat.boundsRange.low = 2 'wk'
 * dosageInstruction.timing.repeat.boundsRange.low.unit = "Wochen"
 * dosageInstruction.timing.repeat.boundsRange.high = 4 'wk'
 * dosageInstruction.timing.repeat.boundsRange.high.unit = "Wochen"
+* dosageInstruction.doseAndRate.doseQuantity = 200 'mg' "mg"
 

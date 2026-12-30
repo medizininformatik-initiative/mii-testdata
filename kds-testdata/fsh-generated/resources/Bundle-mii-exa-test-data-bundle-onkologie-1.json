@@ -6059,6 +6059,11 @@
             }
           ]
         },
+        "note": [
+          {
+            "text": "175 mg/m2 i.v. bei Bedarf nach Vertraeglichkeit"
+          }
+        ],
         "dosageInstruction": [
           {
             "timing": {
@@ -6075,7 +6080,16 @@
                 "offset": 30
               }
             },
-            "text": "175 mg/m2 i.v. bei Bedarf nach Vertraeglichkeit",
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 175,
+                  "code": "mg/m2",
+                  "system": "http://unitsofmeasure.org",
+                  "unit": "mg/m2"
+                }
+              }
+            ],
             "asNeededCodeableConcept": {
               "coding": [
                 {
@@ -6274,7 +6288,7 @@
         },
         "note": [
           {
-            "text": "Erhaltungstherapie bei BRCA1-positivem Ovarialkarzinom"
+            "text": "Erhaltungstherapie bei BRCA1-positivem Ovarialkarzinom; Einschleichen über 2-4 Wochen"
           }
         ],
         "dosageInstruction": [
@@ -6297,7 +6311,16 @@
                 }
               }
             },
-            "text": "Einschleichen über 2-4 Wochen"
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 200,
+                  "code": "mg",
+                  "system": "http://unitsofmeasure.org",
+                  "unit": "mg"
+                }
+              }
+            ]
           }
         ],
         "status": "active",
