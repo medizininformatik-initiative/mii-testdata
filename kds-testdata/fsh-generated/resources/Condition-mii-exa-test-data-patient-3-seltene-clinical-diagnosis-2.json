@@ -73,26 +73,6 @@
       ]
     }
   ],
-  "abatementAge": {
-    "extension": [
-      {
-        "url": "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "41847000",
-              "system": "http://snomed.info/sct",
-              "display": "Adulthood (qualifier value)"
-            }
-          ]
-        }
-      }
-    ],
-    "value": 29,
-    "code": "a",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Jahre"
-  },
   "note": [
     {
       "text": "Beidseitige Linsenluxation, operativ versorgt (Lensektomie mit IOL); seither behoben."
@@ -122,6 +102,12 @@
   },
   "onsetAge": {
     "value": 25,
+    "code": "a",
+    "system": "http://unitsofmeasure.org",
+    "unit": "Jahre"
+  },
+  "abatementAge": {
+    "value": 29,
     "code": "a",
     "system": "http://unitsofmeasure.org",
     "unit": "Jahre"

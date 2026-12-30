@@ -52,7 +52,6 @@ Description: "Onkologie Diagnose-Variante - abgeschlossen, onsetAge mit Lebensph
 * recordedDate = "2015-03-01"
 * onsetAge = 52 'a'
 * onsetAge.unit = "Jahre"
-* onsetAge.extension[Lebensphase-Beginn].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 * abatementDateTime = "2016-06-30"
 // Das invasive Mammakarzinom ist aus dem 2014 diagnostizierten DCIS hervorgegangen
 * extension[transformationVon].valueReference = Reference(mii-exa-test-data-onko-diagnose-4)
@@ -92,7 +91,6 @@ Description: "Onkologie Diagnose-Variante - abgeschlossen mit abatementAge"
 * recordedDate = "2010-05-01"
 * abatementAge = 48 'a'
 * abatementAge.unit = "Jahre"
-* abatementAge.extension[Lebensphase-Ende].valueCodeableConcept.coding = $SCT#41847000 "Adulthood (qualifier value)"
 
 // Previous Tumor Disease
 Instance: mii-exa-test-data-onko-fruehere-tumorerkrankung-1

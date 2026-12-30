@@ -180,46 +180,6 @@
         "asserter": {
           "display": "Facharzt fuer Kardiologie"
         },
-        "onsetAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "41847000",
-                    "system": "http://snomed.info/sct",
-                    "display": "Adulthood (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 51,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        },
-        "abatementAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "41847000",
-                    "system": "http://snomed.info/sct",
-                    "display": "Adulthood (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 51,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        },
         "note": [
           {
             "text": "Z.n. Vorderwandinfarkt 03/2020 mit PCI und Stentimplantation RIVA."
@@ -256,6 +216,18 @@
         },
         "encounter": {
           "reference": "Encounter/mii-exa-test-data-kardiologie-encounter-1"
+        },
+        "onsetAge": {
+          "value": 51,
+          "code": "a",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Jahre"
+        },
+        "abatementAge": {
+          "value": 51,
+          "code": "a",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Jahre"
         },
         "recordedDate": "2025-03-10"
       }
@@ -445,46 +417,6 @@
         "asserter": {
           "display": "Facharzt fuer Kardiologie"
         },
-        "onsetAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "271872005",
-                    "system": "http://snomed.info/sct",
-                    "display": "Old age (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 74,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        },
-        "abatementAge": {
-          "extension": [
-            {
-              "url": "http://fhir.de/StructureDefinition/lebensphase",
-              "valueCodeableConcept": {
-                "coding": [
-                  {
-                    "code": "271872005",
-                    "system": "http://snomed.info/sct",
-                    "display": "Old age (qualifier value)"
-                  }
-                ]
-              }
-            }
-          ],
-          "value": 75,
-          "code": "a",
-          "system": "http://unitsofmeasure.org",
-          "unit": "Jahre"
-        },
         "note": [
           {
             "text": "Echokardiographisch hochgradige Aortenklappenstenose (AOeF 0,9 cm2), nach Klappenersatz 03/2025 behoben."
@@ -521,6 +453,18 @@
         },
         "encounter": {
           "reference": "Encounter/mii-exa-test-data-kardiologie-encounter-1"
+        },
+        "onsetAge": {
+          "value": 74,
+          "code": "a",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Jahre"
+        },
+        "abatementAge": {
+          "value": 75,
+          "code": "a",
+          "system": "http://unitsofmeasure.org",
+          "unit": "Jahre"
         },
         "recordedDate": "2025-03-10"
       }

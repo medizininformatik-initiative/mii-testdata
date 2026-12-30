@@ -82,26 +82,6 @@
       "valueDateTime": "2024-02-21"
     }
   ],
-  "abatementAge": {
-    "extension": [
-      {
-        "url": "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "41847000",
-              "system": "http://snomed.info/sct",
-              "display": "Adulthood (qualifier value)"
-            }
-          ]
-        }
-      }
-    ],
-    "value": 33,
-    "code": "a",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Jahre"
-  },
   "clinicalStatus": {
     "coding": [
       {
@@ -122,5 +102,11 @@
     "reference": "Patient/mii-exa-test-data-patient-1"
   },
   "recordedDate": "2024-02-21",
-  "onsetDateTime": "2024-02-21"
+  "onsetDateTime": "2024-02-21",
+  "abatementAge": {
+    "value": 33,
+    "code": "a",
+    "system": "http://unitsofmeasure.org",
+    "unit": "Jahre"
+  }
 }

@@ -72,46 +72,6 @@
       ]
     }
   ],
-  "onsetAge": {
-    "extension": [
-      {
-        "url": "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "255407002",
-              "system": "http://snomed.info/sct",
-              "display": "Neonatal (qualifier value)"
-            }
-          ]
-        }
-      }
-    ],
-    "value": 2,
-    "code": "wk",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Wochen"
-  },
-  "abatementAge": {
-    "extension": [
-      {
-        "url": "http://fhir.de/StructureDefinition/lebensphase",
-        "valueCodeableConcept": {
-          "coding": [
-            {
-              "code": "3658006",
-              "system": "http://snomed.info/sct",
-              "display": "Infancy (qualifier value)"
-            }
-          ]
-        }
-      }
-    ],
-    "value": 9,
-    "code": "mo",
-    "system": "http://unitsofmeasure.org",
-    "unit": "Monate"
-  },
   "note": [
     {
       "text": "Anamnestisch transienter neonataler Diabetes mellitus, unter Insulintherapie im Saeuglingsalter remittiert."
@@ -138,6 +98,18 @@
   },
   "encounter": {
     "reference": "Encounter/mii-exa-test-data-seltene-encounter-1"
+  },
+  "onsetAge": {
+    "value": 2,
+    "code": "wk",
+    "system": "http://unitsofmeasure.org",
+    "unit": "Wochen"
+  },
+  "abatementAge": {
+    "value": 9,
+    "code": "mo",
+    "system": "http://unitsofmeasure.org",
+    "unit": "Monate"
   },
   "recordedDate": "2025-04-15"
 }

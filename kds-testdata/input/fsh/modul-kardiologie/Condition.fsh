@@ -30,12 +30,8 @@ Description: "Kardio Diagnose: Akuter transmuraler Myokardinfarkt der Vorderwand
 * asserter.display = "Facharzt fuer Kardiologie"
 // onsetAge-Variante mit Lebensphase-Beginn (statt onsetDateTime)
 * onsetAge = 51 'a' "Jahre"
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 // abatementAge-Variante mit Lebensphase-Ende
 * abatementAge = 51 'a' "Jahre"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 * recordedDate = "2025-03-10"
 * note.text = "Z.n. Vorderwandinfarkt 03/2020 mit PCI und Stentimplantation RIVA."
 
@@ -99,11 +95,7 @@ Description: "Kardio Klappenvitium: hoehergradige Aortenklappenstenose"
 * asserter.display = "Facharzt fuer Kardiologie"
 // onsetAge-Variante mit Lebensphase-Beginn (statt onsetDateTime)
 * onsetAge = 74 'a' "Jahre"
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#271872005 "Old age (qualifier value)"
 // abatementAge-Variante mit Lebensphase-Ende
 * abatementAge = 75 'a' "Jahre"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#271872005 "Old age (qualifier value)"
 * recordedDate = "2025-03-10"
 * note.text = "Echokardiographisch hochgradige Aortenklappenstenose (AOeF 0,9 cm2), nach Klappenersatz 03/2025 behoben."

@@ -24,8 +24,6 @@ Description: "Condition: Masern mit Otitis für Patient 1"
 // Abatement-Variante Age: Otitis ausgeheilt (con-4: clinicalStatus resolved)
 * clinicalStatus = $condition-clinical#resolved
 * abatementAge = 33 'a' "Jahre"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 
 Instance: mii-exa-test-data-patient-1-diagnose-2
 InstanceOf: https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose
@@ -82,8 +80,6 @@ Description: "Condition: Bösartige Neubildung des Magens nicht näher bezeichne
 * insert AddDiagnose(C16.9, 2022, mii-exa-test-data-patient-4, 2022-11-30, Bösartige Neubildung des Magens nicht näher bezeichnet)
 // onsetAge-Variante mit Lebensphase-Beginn
 * onsetAge = 61 'a' "Jahre"
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 
 // Patient-5
 Instance: mii-exa-test-data-patient-5-diagnose-1

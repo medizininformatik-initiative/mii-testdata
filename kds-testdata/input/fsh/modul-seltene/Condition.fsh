@@ -42,8 +42,6 @@ Description: "Clinical Diagnosis: Marfan syndrome - maximum MS element coverage"
 * onsetAge.unit = "years"
 * onsetAge.system = $ucum
 * onsetAge.code = #a
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 * recordedDate = "2025-03-10"
 * recorder = Reference(mii-exa-test-data-practitioner-physician-1)
 * asserter = Reference(mii-exa-test-data-practitioner-physician-2)
@@ -85,8 +83,6 @@ Description: "Clinical Diagnosis: Ectopia lentis bei Marfan-Syndrom, nach Lensek
 * encounter = Reference(mii-exa-test-data-seltene-encounter-1)
 * onsetAge = 25 'a' "Jahre"
 * abatementAge = 29 'a' "Jahre"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 * recordedDate = "2023-05-04"
 * note.text = "Beidseitige Linsenluxation, operativ versorgt (Lensektomie mit IOL); seither behoben."
 
@@ -130,8 +126,6 @@ Description: "Genetic Diagnosis: Marfan syndrome (FBN1 variant) - maximum MS ele
 * onsetAge.unit = "years"
 * onsetAge.system = $ucum
 * onsetAge.code = #a
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#41847000 "Adulthood (qualifier value)"
 * recordedDate = "2025-04-15"
 * recorder = Reference(mii-exa-test-data-practitioner-physician-1)
 * asserter = Reference(mii-exa-test-data-practitioner-physician-2)
@@ -168,11 +162,7 @@ Description: "Genetic Diagnosis: Transienter neonataler Diabetes mellitus (6q24)
 * evidence.code = $sct#106221001 "Genetic finding"
 * evidence.detail = Reference(mii-exa-test-data-seltene-molgen-befundbericht-1)
 * onsetAge = 2 'wk' "Wochen"
-* onsetAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* onsetAge.extension[0].valueCodeableConcept = $sct#255407002 "Neonatal (qualifier value)"
 * abatementAge = 9 'mo' "Monate"
-* abatementAge.extension[0].url = "http://fhir.de/StructureDefinition/lebensphase"
-* abatementAge.extension[0].valueCodeableConcept = $sct#3658006 "Infancy (qualifier value)"
 * recordedDate = "2025-04-15"
 * note.text = "Anamnestisch transienter neonataler Diabetes mellitus, unter Insulintherapie im Saeuglingsalter remittiert."
 
